@@ -6,7 +6,7 @@ description: >-
 
 # What the research establishes and what remains uncertain
 
-The argument of this resource rests on findings of different strength. Some are among the most consistent results in economics; others depend on models or a small number of cases.
+The argument rests on findings of different strength. Some are among the most consistent results in economics; others depend on models or a small number of cases.
 
 <br>
 

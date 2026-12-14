@@ -1,7 +1,7 @@
 ---
 description: >-
   What taxes pay for, and the three ideas of fairness used throughout the
-  resource.
+  documentation.
 ---
 
 # Why we tax
@@ -24,7 +24,7 @@ Taxes pay for things people rely on but cannot easily buy for themselves, and th
 
 ## Three ideas of fairness
 
-The resource uses three ideas of what makes a tax fair.
+This documentation uses three ideas of what makes a tax fair.
 
 1. **Ability to pay.** People with more income or wealth contribute more. This underlies progressive income tax. It also requires that people in similar positions pay similar amounts.
 2. **Benefit received.** People who gain from a public service contribute towards it. Road tolls and fuel duty follow this idea. So does land value taxation, because public spending on transport, schools and safety raises the value of nearby land.
