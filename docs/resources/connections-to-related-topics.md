@@ -1,4 +1,4 @@
-# Connections to related resources
+# Connections to related topics
 
 Tax reform sits alongside several other topics examining related economic, political and governance institutions. They share a concern with unearned income, self-government and rewarding contribution, and reading them alongside the proposals here fills in the deeper design and evidence behind each part of the system.
 
