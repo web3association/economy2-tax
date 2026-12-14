@@ -1,6 +1,6 @@
 # Sources and further reading
 
-These sources support the main claims in this resource and include competing views. Core reading comes first, followed by further reading by topic. Closely related sources are linked together in one entry.
+These sources support the main claims in this documentation and include competing views. Core reading comes first, followed by further reading by topic. Closely related sources are linked together in one entry.
 
 <br>
 
@@ -10,7 +10,7 @@ These sources support the main claims in this resource and include competing vie
 
 [**Tax by Design**](https://ifs.org.uk/books/tax-design) **(2011), James Mirrlees, Stuart Adam, Timothy Besley and others**
 
-The final report of the Mirrlees Review, and the most complete modern review of a whole tax system. It recommends broader bases, fewer reliefs, abolishing stamp duty and taxing the value of business and agricultural land. Published by the Institute for Fiscal Studies. It supports several steps in this resource, but keeps income tax and VAT at the centre of the system.
+The final report of the Mirrlees Review, and the most complete modern review of a whole tax system. It recommends broader bases, fewer reliefs, abolishing stamp duty and taxing the value of business and agricultural land. Published by the Institute for Fiscal Studies. It supports several steps in this documentation, but keeps income tax and VAT at the centre of the system.
 
 <br>
 
@@ -22,7 +22,7 @@ An OECD working paper that ranks taxes by their effect on long-run income, with 
 
 [**Progress and Poverty**](https://www.econlib.org/library/YPDBooks/George/grgPP.html) **(1879), Henry George**
 
-The foundational case for [land value taxation](../non-distortionary-taxes/land-value-taxation.md). George argued that rising land values absorb the gains of economic progress, and proposed a single tax on land value to replace all others. Historical theory that should be tested against modern evidence, which the [Land resource's reading list](https://land.economy2.org/resources/sources-and-further-reading) covers in depth.
+The foundational case for [land value taxation](../non-distortionary-taxes/land-value-taxation.md). George argued that rising land values absorb the gains of economic progress, and proposed a single tax on land value to replace all others. Historical theory that should be tested against modern evidence, which the [Land documentation's reading list](https://land.economy2.org/resources/sources-and-further-reading) covers in depth.
 
 <br>
 
@@ -164,8 +164,8 @@ Evaluates a congestion charge that began as a trial and was made permanent after
 
 <br>
 
-## Related resources
+## Related topics
 
-The [Land resource](https://land.economy2.org) covers land value taxation in depth. The Money resource develops [demurrage](https://money.economy2.org/money/demurrage), especially [why apply demurrage to the network coin](https://money.economy2.org/web3-network-coins/why-apply-demurrage-to-the-network-coin) and the [division of responsibilities](https://money.economy2.org/web3-networks/division-of-responsibilities). The [Treasuries resource](https://docs.web3treasuries.org) examines funding responsibilities.
+The [Land documentation](https://land.economy2.org) covers land value taxation in depth. The Money documentation develops [demurrage](https://money.economy2.org/money/demurrage), especially [why apply demurrage to the network coin](https://money.economy2.org/web3-network-coins/why-apply-demurrage-to-the-network-coin) and the [division of responsibilities](https://money.economy2.org/web3-networks/division-of-responsibilities). The [Treasuries documentation](https://docs.web3treasuries.org) examines funding responsibilities.
 
-The Nationalism resource covers self-government and plurality, in [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) and [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities).
+The Nationalism documentation covers self-government and plurality, in [devolution, federalism and regional autonomy](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) and [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities).

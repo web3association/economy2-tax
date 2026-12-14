@@ -6,7 +6,7 @@ description: >-
 
 # The long-term goal: replacing harmful taxes
 
-The goal of this resource is to remove, over time, the taxes that do most harm, and to raise public revenue instead from five core taxes on land, natural resources, money, network coins and harmful activities. The change is gradual, but its direction is fixed: keep going until the harmful taxes can be removed wherever the core taxes can carry the load.
+The goal is to remove, over time, the taxes that do most harm, and to raise public revenue instead from five core taxes on land, natural resources, money, network coins and harmful activities. The change is gradual, but its direction is fixed: keep going until the harmful taxes can be removed wherever the core taxes can carry the load.
 
 <br>
 
@@ -80,7 +80,7 @@ Only where the regions agree to share:
 
 [**Web3 network coin tax**](../non-distortionary-taxes/web3-network-coin-taxes.md)**: shared digital infrastructure and global public goods**
 
-A network serves users everywhere, so its tax funds infrastructure that no single nation or company should own. The network's treasury allocates the revenue, as the Treasuries resource's page on [funding responsibilities](https://docs.web3treasuries.org) describes.
+A network serves users everywhere, so its tax funds infrastructure that no single nation or company should own. The network's treasury allocates the revenue, as the Treasuries documentation's page on [funding responsibilities](https://docs.web3treasuries.org) describes.
 
 * Running nodes and securing the network
 * Developing and maintaining protocols, including security audits

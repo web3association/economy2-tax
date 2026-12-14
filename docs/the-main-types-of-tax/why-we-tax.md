@@ -1,7 +1,7 @@
 ---
 description: >-
   What taxes pay for, and the three ideas of fairness used throughout the
-  resource.
+  documentation.
 ---
 
 # Why we tax

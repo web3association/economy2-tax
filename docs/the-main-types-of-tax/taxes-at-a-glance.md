@@ -6,7 +6,7 @@ description: >-
 
 # Taxes at a glance
 
-The tables apply the [four questions](how-to-compare-taxes.md) to every tax covered in this resource, and show the long-term direction for each under the [goal of this resource](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md). They simplify: each tax's design and setting matter, and the linked pages give the detail.
+The tables apply the [four questions](how-to-compare-taxes.md) to every tax covered in this documentation, and show the long-term direction for each under the [overall goal](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md). They simplify: each tax's design and setting matter, and the linked pages give the detail.
 
 <br>
 
