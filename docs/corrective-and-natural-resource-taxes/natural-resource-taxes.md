@@ -75,7 +75,7 @@ Planning has risks of its own: capture by powerful users, poor information and r
 * **National** for scarce or strategic resources, such as oil, gas, critical minerals and spectrum, and for the limits, priorities and rules on waste that apply everywhere.
 * **Regional or local** for local resources, such as water, quarried stone, timber and local fisheries, within the national framework.
 
-Where a resource-rich region sits within a nation, the two need an agreed way to share the revenue. [The five core taxes](../introduction-and-scope/the-five-core-taxes.md) sets out how responsibilities divide between levels.
+Where a resource-rich region sits within a nation, the two need an agreed way to share the revenue. [The five core taxes](../introduction/the-five-core-taxes.md) sets out how responsibilities divide between levels.
 
 <br>
 

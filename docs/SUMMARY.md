@@ -1,14 +1,15 @@
 # Table of contents
 
 * [Overview](README.md)
+* [Scope](scope.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
-## Introduction <a href="#introduction-and-scope" id="introduction-and-scope"></a>
+## Introduction
 
-* [Taxation at a glance](introduction-and-scope/argument-and-scope.md)
-* [The five core taxes and who is responsible for them](introduction-and-scope/the-five-core-taxes.md)
-* [A simple worked example](introduction-and-scope/a-simple-worked-example.md)
-* [Common questions](introduction-and-scope/common-questions.md)
+* [The argument in brief](introduction/the-argument-in-brief.md)
+* [The five core taxes and who is responsible for them](introduction/the-five-core-taxes.md)
+* [A simple worked example](introduction/a-simple-worked-example.md)
+* [Common questions](introduction/common-questions.md)
 
 ## The main types of tax
 

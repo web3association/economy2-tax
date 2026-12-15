@@ -52,7 +52,7 @@ National tax policy can speed up this change. Keeping corporation tax on large i
 
 ## A globally beneficial tax
 
-The network crosses borders. Anyone with an internet connection can use it, pays the charge only on what they hold, and benefits from what it funds. Nations can run their own money on the same network as tokens with their own policies, and local communities can build their own services on it. The network coin tax therefore sits at the global level, alongside the other core taxes at local, regional and national levels, as [the five core taxes](../introduction-and-scope/the-five-core-taxes.md) describes.
+The network crosses borders. Anyone with an internet connection can use it, pays the charge only on what they hold, and benefits from what it funds. Nations can run their own money on the same network as tokens with their own policies, and local communities can build their own services on it. The network coin tax therefore sits at the global level, alongside the other core taxes at local, regional and national levels, as [the five core taxes](../introduction/the-five-core-taxes.md) describes.
 
 <br>
 
