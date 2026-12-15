@@ -1,11 +1,16 @@
 ---
-title: "Taxation at a glance"
-description: "The case for gradually replacing taxes on work and enterprise with five core taxes on land, natural resources, money, network coins and harm."
+description: >-
+  The case for gradually replacing taxes on work and enterprise with five core
+  taxes on land, natural resources, money, network coins and harm.
 ---
 
-Governments in OECD countries collected an average of [34 per cent of national income](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report.html) in tax in 2024. Most of it came from wages, profits and spending. This documentation asks one question of every tax: what does it discourage, and is that something we want less of? The answer leads to a long-term goal: gradually replace taxes on work, saving and enterprise with five core taxes on land, money, network coins, natural resources and harm.
+# The argument in brief
 
-## The argument
+Governments in OECD countries collected an average of [34 per cent of national income](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report.html) in tax in 2024. Most of it came from wages, profits and spending. The same question applies to every tax: what does it discourage, and is that something we want less of? The answer leads to a long-term goal: gradually replace taxes on work, saving and enterprise with five core taxes on land, money, network coins, natural resources and harm.
+
+<br>
+
+## The argument in eight steps
 
 1. Public services and shared insurance have to be paid for, and every tax falls on some base.
 2. Most revenue comes from bases that shrink when taxed. Income tax and payroll contributions discourage work, capital gains tax discourages saving and selling, corporation tax discourages investment, and stamp duty discourages moving. The activity lost is a real cost on top of the revenue raised.

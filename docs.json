@@ -12,21 +12,17 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Tax",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction-and-scope/argument-and-scope",
-          "introduction-and-scope/the-five-core-taxes",
-          "introduction-and-scope/a-simple-worked-example",
-          "introduction-and-scope/common-questions"
+          "introduction/the-argument-in-brief",
+          "introduction/the-five-core-taxes",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
         ]
       },
       {
@@ -126,19 +122,19 @@
     },
     {
       "source": "/docs/introduction-and-scope/argument-and-scope",
-      "destination": "/introduction-and-scope/argument-and-scope"
+      "destination": "/introduction/the-argument-in-brief"
     },
     {
       "source": "/docs/introduction-and-scope/the-five-core-taxes",
-      "destination": "/introduction-and-scope/the-five-core-taxes"
+      "destination": "/introduction/the-five-core-taxes"
     },
     {
       "source": "/docs/introduction-and-scope/a-simple-worked-example",
-      "destination": "/introduction-and-scope/a-simple-worked-example"
+      "destination": "/introduction/a-simple-worked-example"
     },
     {
       "source": "/docs/introduction-and-scope/common-questions",
-      "destination": "/introduction-and-scope/common-questions"
+      "destination": "/introduction/common-questions"
     },
     {
       "source": "/docs/the-main-types-of-tax/why-we-tax",

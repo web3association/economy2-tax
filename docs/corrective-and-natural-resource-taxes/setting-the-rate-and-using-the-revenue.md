@@ -58,4 +58,4 @@ Responsibility for a corrective tax is split between levels of government:
 * **Regional and local governments** decide how the revenue raised in their area is used, and try different ways to support people and reduce the harm. Successful approaches can then spread. They can also add their own levies above the national minimum, as some US cities have with sweetened drinks.
 * **International coordination** is needed where the harm crosses borders, as with carbon.
 
-Duties are usually collected where it is simplest, at import or manufacture, and passed to regions according to where the products are sold. See [the five core taxes](../introduction-and-scope/the-five-core-taxes.md).
+Duties are usually collected where it is simplest, at import or manufacture, and passed to regions according to where the products are sold. See [the five core taxes](../introduction/the-five-core-taxes.md).

@@ -34,7 +34,7 @@ Each part of the proposed mix falls on different people. Land and money charges 
 
 ## Who provides support
 
-Most support for people on low incomes, and for people who are unemployed or disabled, is provided by regions through their own support structures and funded from land value tax. Each region decides how generous that support is. A nation can add a small national minimum funded by the money tax, but it does not have to, so support can differ from one region to another. The tools on this page apply within each region. See [sharing between regions](../introduction-and-scope/the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee).
+Most support for people on low incomes, and for people who are unemployed or disabled, is provided by regions through their own support structures and funded from land value tax. Each region decides how generous that support is. A nation can add a small national minimum funded by the money tax, but it does not have to, so support can differ from one region to another. The tools on this page apply within each region. See [sharing between regions](../introduction/the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee).
 
 <br>
 

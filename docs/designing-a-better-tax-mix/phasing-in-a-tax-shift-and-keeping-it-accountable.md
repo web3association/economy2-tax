@@ -35,7 +35,7 @@ Regional and local communities can often move much faster than a nation. A regio
 * **Carbon.** Finland introduced the first carbon tax in 1990, and Sweden, Norway and Denmark followed within two years.
 * **Congestion.** Stockholm's congestion charge began as a trial in 2006 and became permanent in 2007, and Gothenburg introduced its own in 2013.
 
-A region can change only the taxes it controls. Income tax, corporation tax and VAT are usually set nationally, so the later stages depend on national decisions. A region that has already moved onto land value, and can show the results, makes those decisions easier and quicker. This is the role [the five core taxes](../introduction-and-scope/the-five-core-taxes.md#how-to-choose-the-level) gives lower levels: trying different approaches so that the successful ones can spread.
+A region can change only the taxes it controls. Income tax, corporation tax and VAT are usually set nationally, so the later stages depend on national decisions. A region that has already moved onto land value, and can show the results, makes those decisions easier and quicker. This is the role [the five core taxes](../introduction/the-five-core-taxes.md#how-to-choose-the-level) gives lower levels: trying different approaches so that the successful ones can spread.
 
 <br>
 
