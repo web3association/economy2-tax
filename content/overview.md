@@ -8,7 +8,7 @@ The long-term goal is to phase out the most harmful taxes, such as income tax, c
 
 The first three fall on bases that cannot shrink when taxed, discourage only idle holding and stop wealth concentrating in land and money. The last two are desirable distortions: they reduce use that society wants less of.
 
-## Outcomes
+## Desired outcomes
 
 * Work, saving, enterprise and moving home are not discouraged by the way public revenue is raised.
 * Public services have dependable funding at each level of government.
