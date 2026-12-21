@@ -10,7 +10,7 @@ The first three fall on bases that cannot shrink when taxed, discourage only idl
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * Work, saving, enterprise and moving home are not discouraged by the way public revenue is raised.
 * Public services have dependable funding at each level of government.
