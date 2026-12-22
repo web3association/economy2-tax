@@ -16,7 +16,7 @@ Yet someone could hold exactly the minimum and do every other transaction elsewh
 
 ## Revenue and household costs
 
-Suppose 10,000 residents place £500 each at a reduced 2% annual charge. The £5 million remains theirs. At constant balances £100,000 a year reaches the budget before costs. If the same money would otherwise have paid 5%, receipts fall by £150,000. Compare the [larger example](../designing-a-better-tax-mix/a-worked-tax-shift.md).
+Suppose 10,000 residents place £500 each at a reduced 2% annual charge. The £5 million remains theirs. At constant balances £100,000 a year reaches the budget before costs. If the same money would otherwise have paid 5%, receipts fall by £150,000. To recover that loss at 5% the rule must preserve another £3 million of ordinary liable balances, or an equivalent amount of purchasing power, after allowing for people who switch. Count only what would have left without the rule. Compare the [larger example](../designing-a-better-tax-mix/a-worked-tax-shift.md).
 
 A household borrowing £500 at 8% to qualify pays £40 a year in interest and £10 for holding the deposit. A household with the cash pays £10 and loses access to £500. An investment return might offset some of that cost. Ask who covers a loss or a delay when residents need the money back. Count a charge on [each qualifying balance once](../superintelligence-and-tax/holding-charge-revenue.md).
 

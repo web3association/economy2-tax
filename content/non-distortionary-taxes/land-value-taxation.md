@@ -20,7 +20,7 @@ Track annual rental value separately from selling prices. A site yielding £12,0
 
 ## Who pays
 
-If rents, financing terms and public services stay fixed, buyers can reduce their bids by the present value of future charges. The owner at announcement bears the loss in that case. Allow for existing leases, new supply and changes in the taxes being replaced before estimating [who pays](https://land.economy2.org/the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants).
+If rents, financing terms and public services stay fixed, buyers can reduce their bids by the present value of future charges. The owner at announcement bears the loss in that case. If bids hardly fall, the next buyer faces more of the annual cost. [Two analyses of Denmark](../objections-evidence-and-open-questions/tax-shifts-in-practice.md#denmark-and-pennsylvania) disagree about the size of that discount. A charge based on selling prices can also [reduce its own yield](../designing-a-better-tax-mix/after-the-first-revaluation.md). Allow for existing leases, new supply and changes in the taxes being replaced before estimating [who pays](https://land.economy2.org/the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants).
 
 ## How much should the public collect?
 
@@ -35,7 +35,7 @@ Take 100 privately owned plots, each with £12,000 of annual site rent. A £3,00
 * Keeping the charge at £3,000 leaves owners £9,000 per site. A payroll levy could raise £280,000 for the defences after its own costs. Workers or employers would pay towards a benefit that might further raise site rents.
 * Raising the charge to £6,000 brings in an extra £300,000. Allow £20,000 a year for the additional work of valuation, appeals and collection. The net surplus pays for the same defences while reducing the income owners can keep from the location alone.
 
-Half is an illustrative public choice. It takes £6,000 to secure that share, even if the defences eventually cost less. Put any remainder towards other public goods or services. If the only purpose were funding the defences and their cost fell to £180,000, £5,000 per site would now suffice, including the same £20,000 of extra costs.
+[Half is an illustrative public choice](../designing-a-better-tax-mix/how-much-should-we-collect.md#how-much-of-a-sites-rent). It takes £6,000 to secure that share, even if the defences eventually cost less. Put any remainder towards other public goods or services. If the only purpose were funding the defences and their cost fell to £180,000, £5,000 per site would now suffice, including the same £20,000 of extra costs.
 
 Before going further, ask what another pound would achieve. If a cheaper payroll levy funds the defences just as reliably, weigh its effect on work against extra valuation costs, errors and losses for existing owners. If the aim is to curb accumulation, check [how much of the next site the remaining rent can buy](preventing-wealth-from-concentrating-in-land-and-money.md#can-site-rent-still-buy-more-land). That test can overturn the case for a particular increase.
 

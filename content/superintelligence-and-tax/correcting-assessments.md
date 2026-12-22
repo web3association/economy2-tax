@@ -4,7 +4,7 @@ description: "How cheaper filing and checks could reduce burdens while spreading
 
 # Who corrects an automated tax mistake?
 
-The authority issuing an assessment should correct the first mistake and find everyone else affected by the same rule. People who never saw a notice need that protection too.
+An [ordinary bill](../accountability-and-correction/reading-and-challenging-a-bill.md) needs a route to independent review. The authority issuing an assessment should correct the first mistake and find everyone else affected by the same rule. People who never saw a notice need that protection too.
 
 ## A payment appears twice
 
@@ -23,6 +23,16 @@ Suppose only ten people complain. Correcting their assessments would leave 390 e
 If 20 of the 300 refunds fail because accounts have closed, £56,000 has reached people and £4,000 is still due. Keep that sum available. Trace former customers through an independent contact route, offer assisted collection and publish the outstanding count. The supplier's report of 300 payment instructions cannot close the case.
 
 Reverse the test. If a matching rule merges two legitimate payments, the authority must establish the missing liability and explain the correction. Allow a reasonable time to pay, and distinguish a system error from deliberate concealment. Keep the undisputed portion payable in either case.
+
+## What if nobody knows how many errors there were?
+
+Now suppose the supplier has closed. The authority has found the 400 duplicate bills, but some older files are missing. Correct those bills immediately. Establish the dates, offices and versions involved from change records, invoices and copies held by payers. Invite claims by post, phone and in person, including from former residents and estates. Accept independent evidence and fund assistance. People whose records the authority lost should have access to a reviewer empowered to accept other evidence and resolve doubt fairly.
+
+Suppose an independent team draws a random sample of 200 from another 10,000 returns processed under the rule and finds six further errors. That is 3% of the sample. Applying it to the 10,000 suggests about 300 cases including those six, with considerable uncertainty. It says nothing about people missing from the list. Recheck the whole group, look for omitted groups and publish how many records remain untraceable. A sample can reveal a problem. It cannot identify everyone owed a remedy.
+
+One historical example concerns pension rights. [HMRC and DWP](https://www.gov.uk/government/publications/home-responsibilities-protection-and-state-pension-entitlement/home-responsibilities-protection-correction-of-national-insurance-records-and-state-pension-entitlement) explain that Child Benefit records were no longer available for everyone who might qualify for Home Responsibilities Protection. [DWP's 2025–26 accounts](https://assets.publishing.service.gov.uk/media/6a4e3a53895317eadc35459e/dwp_annual_report_and_accounts_2025_to_2026.pdf#page=126) report over 370,000 letters to potentially affected people. The number contacted cannot establish how many people were missed. This is a lesson about evidence surviving across decades, whatever technology made the original decision.
+
+Keep the rule, dates, basis for each assessment and evidence of settlement under the authority's control for the period needed to protect claims. A pension entitlement may outlast a contractor and a routine tax return. Separate entitlement records from raw transactions. Restrict and log access, set deletion dates and give each person a durable copy. Test the transfer to a replacement supplier while the original is still available. Pay verified claims from public funds while pursuing any liability of the supplier.
 
 ## What if a service records a payment but rejects the filing?
 

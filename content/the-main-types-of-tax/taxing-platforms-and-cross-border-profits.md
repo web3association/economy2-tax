@@ -24,6 +24,14 @@ A group makes £100 million after real costs. Customers in one country account f
 
 A common minimum effective rate can reduce the saving from moving reported profit. It still leaves the division of taxing rights open. Compare the [OECD minimum tax framework](https://www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html) with a common allocation formula and enforcement under separate accounts. A formula can itself encourage moving staff or changing recorded sales. A small country may prefer a simpler rule it can actually enforce.
 
+## What if only one country acts?
+
+Return to the platform paying for a foreign brand. Suppose the domestic business earns £200,000 before a £150,000 licence payment. With a 20% profits tax and a full deduction it pays £10,000. If comparable independent firms would pay only £100,000 for those rights, disallowing the excess would raise another £10,000. A unique brand can make that comparison difficult. A mistaken adjustment can tax a genuine foreign cost twice.
+
+A country able to identify the payment could instead withhold 10% of £150,000 when it leaves. The domestic company sends £15,000 to the authority and £135,000 to the parent. With a full credit against an existing £30,000 foreign liability, the other country now collects £15,000 less. Without a credit the group pays more. A contract guaranteeing the parent £150,000 after withholding would require the subsidiary to pay about £166,667 before withholding, changing its own profit too. Check legal authority and existing agreements before relying on any transfer.
+
+Even a common floor need not fund the country where the users live. Suppose two jurisdictions agree a minimum of 15% on £100 million of covered profit. If one collects £5 million, a £10 million top-up reaches that floor. The home jurisdiction, the parent jurisdiction or others could receive it under different agreements. A sales levy in the customer's country would raise a separate question of overlap. This simplified example isolates the order of collection. The [OECD rules](https://www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html) have their own scope, adjustments and priorities.
+
 ## What would justify removing a charge?
 
 Check how much profit still escapes, who now bears the cost and whether sellers can challenge a refusal. If an enforceable profit rule now reaches the rent, remove a duplicative turnover charge even while the same firm leads the market. If an open platform wins but controls the only payment route, address the new concentration too. Keep the [same investment test](taxes-on-company-profits.md) for domestic and foreign firms.

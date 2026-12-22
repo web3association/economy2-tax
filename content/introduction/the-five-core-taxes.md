@@ -18,9 +18,23 @@ A town can decide where to build a school. A river basin can extend across sever
 
 A town need not wait for a new currency to share the rent of its sites. A country can protect a river without reforming company ownership. A network that lets people settle directly in national money may have no separate monetary balance to charge.
 
+## Who answers for the bill?
+
+One workable division of responsibilities is set out below. An agreement can share a valuation or collection service across towns without transferring the power to set the rate. Publish each delegation and how to withdraw it.
+
+| Charge | Who sets the rule and rate? | Who collects? | Who allocates the proceeds? |
+| --- | --- | --- | --- |
+| Sites | Town council within agreed assessment and appeal rules | Local revenue office using a shared register | Council and any partners under a published transfer agreement |
+| National money | The body accountable to users of the currency under public law | Issuer or designated payment providers, once per balance | National budget or participating countries under a shared currency agreement |
+| Network coins | Participants under a rule they can amend | Network operators applying that rule | Accountable network treasury |
+| Resources | Authority responsible for the stock, with affected communities | Licensing or revenue office | Communities under the settlement for restoration, public services and future use |
+| Harm | Representatives covering the affected area | The office able to verify production, sale or use | Public bodies responsible for prevention, care and other agreed services |
+
+Give the body that hears an appeal power to correct the record, require repayment and order a wider review. Keep it independent of collection targets. [Follow a site bill](../accountability-and-correction/reading-and-challenging-a-bill.md) from the original map to the school budget.
+
 ## What if every service already has funding?
 
-Ask what a lower rate would change. Would more site rent stay with people who contributed nothing to the increase? Could a buyer wait out a supplier again? Would a factory resume a damaging discharge? Compare the lowest rate that achieves the agreed purpose with other ways of securing it. [A public lease](../non-distortionary-taxes/land-value-taxation.md#what-if-the-town-already-pays-every-bill) can already collect the site's rent. A water limit can protect a river while leaving the holder of a scarce licence with all the financial gain.
+[Ask what a lower rate would change](../designing-a-better-tax-mix/how-much-should-we-collect.md). Would more site rent stay with people who contributed nothing to the increase? Could a buyer wait out a supplier again? Would a factory resume a damaging discharge? Compare the lowest rate that achieves the agreed purpose with other ways of securing it. [A public lease](../non-distortionary-taxes/land-value-taxation.md#what-if-the-town-already-pays-every-bill) can already collect the site's rent. A water limit can protect a river while leaving the holder of a scarce licence with all the financial gain.
 
 Keep each charge still needed, even if essential services now cost very little. Put surplus receipts towards other public goods or services. Show the public what each additional service costs and which receipts can reliably sustain it.
 

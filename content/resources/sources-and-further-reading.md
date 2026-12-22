@@ -6,7 +6,7 @@ These sources support the main claims in this documentation and include competin
 
 [**Tax by Design**](https://ifs.org.uk/books/tax-design) **(2011), James Mirrlees, Stuart Adam, Timothy Besley and others**
 
-The final report of the Mirrlees Review, and a detailed assessment of the UK tax system. It recommends broader bases, fewer reliefs, abolishing stamp duty and taxing the value of business and agricultural land. Published by the Institute for Fiscal Studies. It supports several steps in this documentation, but keeps income tax and VAT at the centre of the system.
+The final report of the Mirrlees Review, and a detailed assessment of the UK tax system. It recommends broader bases, fewer reliefs, abolishing stamp duty and taxing the value of business and agricultural land. Published by the Institute for Fiscal Studies. Read [chapter 16 on housing](https://ifs.org.uk/books/16-taxation-land-and-property) and [the recommendations](https://ifs.org.uk/books/20-conclusions-and-recommendations-reform) alongside the [comparison of five complete budgets](../designing-a-better-tax-mix/comparing-complete-tax-systems.md). The review keeps income tax and VAT at the centre of the system. The figures in the comparison are illustrative.
 
 [**Taxation and Economic Growth**](https://ideas.repec.org/p/oec/ecoaaa/620-en.html) **(2008), Åsa Johansson, Christopher Heady, Jens Arnold, Bert Brys and Laura Vartia**
 
@@ -48,7 +48,21 @@ The illustrative breakdown distinguishes avoidance from errors and tax that rema
 
 [**Revenue Statistics 2023, chapter 3 (2023), OECD**](https://www.oecd.org/en/publications/revenue-statistics-2023_9d0453d5-en/full-report/component-5.html)
 
-Tables 3.1, 3.2 and 3.8 to 3.13 give the common year and breakdown used in the [US revenue comparison](../designing-a-better-tax-mix/a-us-revenue-check.md). [Lars Doucet's land estimates](https://gameofrent.com/content/is-land-a-big-deal) cover sale values. The conversion to annual public receipts depends on separate assumptions.
+Tables 3.1 and 3.2 give the headline figures. [Chapter 5, table 5.38](https://www.oecd.org/en/publications/revenue-statistics-2023_9d0453d5-en/full-report/component-7.html) separates the US tax categories, with a qualification about state and local gains. See the [US revenue comparison](../designing-a-better-tax-mix/a-us-revenue-check.md). [Lars Doucet's land estimates](https://gameofrent.com/content/is-land-a-big-deal) cover sale values. The conversion to annual public receipts depends on separate assumptions.
+
+## Collection and accountability
+
+[**Unwilling or Unable to Cheat? (2010), Henrik Kleven and colleagues**](https://www.nber.org/papers/w15769)
+
+A Danish audit experiment finds a large difference between income with and without third-party reporting. See [the limits of applying that difference elsewhere](../accountability-and-correction/collecting-the-right-amount.md).
+
+[**Fiscal Exchange and Tax Compliance (2025), Laura Montenbruck**](https://www.crctr224.de/research/discussion-papers/archive/dp620/@@download/file/CRCTR224_2025_620.pdf)
+
+Tests what people pay after receiving information about local services in Freetown. Compare [what a public account should explain](../accountability-and-correction/reading-and-challenging-a-bill.md).
+
+[**Home Responsibilities Protection and State Pension entitlement, HMRC and DWP**](https://www.gov.uk/government/publications/home-responsibilities-protection-and-state-pension-entitlement/home-responsibilities-protection-correction-of-national-insurance-records-and-state-pension-entitlement)
+
+Read with [the 2025–26 accounts](https://assets.publishing.service.gov.uk/media/6a4e3a53895317eadc35459e/dwp_annual_report_and_accounts_2025_to_2026.pdf#page=126) for the practical difficulty of [identifying everyone affected](../superintelligence-and-tax/correcting-assessments.md) after records have disappeared.
 
 ## Public service fees and responsible use
 
@@ -144,7 +158,23 @@ Explains deductions, the different treatment of losses under ordinary and specia
 
 Estimates the response of purchase prices to changes in future bills. See [which outcomes this can explain](../objections-evidence-and-open-questions/tax-shifts-in-practice.md).
 
+[**The Incidence and Efficiency of Land Value Taxation (2024), Ulf Nielsson, Caleb Wroblewski and Anders Yding**](https://ckwroblewski.github.io/research/LVT_draft.pdf)
+
+Finds little change in residential sale prices. Appendix C investigates why [the same Danish reform](../objections-evidence-and-open-questions/tax-shifts-in-practice.md#denmark-and-pennsylvania) produced very different estimates.
+
+[**Management of petroleum revenues, Norwegian Petroleum**](https://www.norskpetroleum.no/en/economy/management-of-revenues/)
+
+Connects withdrawals to expected returns over time. Compare a [fund after losses](../corrective-and-natural-resource-taxes/natural-resource-taxes.md#after-the-last-extraction) and [Alaska's 2024 payment](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief) to eligible applicants.
+
 ## Money
+
+[**Household Behavior Below the Zero Lower Bound (2026), Asger Lau Andersen and colleagues**](https://www.ifo.de/DocDL/cesifo1_wp12732.pdf)
+
+Traces deposits, investment and inferred consumption in Denmark. Consider [how the alternatives available to depositors differ](../non-distortionary-taxes/holding-charges-on-money.md) under a general holding charge.
+
+[**The Rates and Revenue of Bank Transaction Taxes (2006), J. Baca-Campodónico, L. de Mello and A. Kirilenko**](https://www.oecd.org/en/publications/the-rates-and-revenue-of-bank-transaction-taxes_652416621832.html)
+
+Examines revenue over time in six Latin American countries. Compare [a tax on payments](../the-main-types-of-tax/taxes-on-payments-and-trades.md) with [Capelle-Blancard and Havrylchyk's study of French securities trades](https://ideas.repec.org/a/eee/finana/v47y2016icp166-178.html).
 
 [**The General Theory of Employment, Interest and Money, chapter 23**](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) **(1936), John Maynard Keynes**
 

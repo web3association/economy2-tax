@@ -2,16 +2,17 @@
 
 ## What is covered
 
-* **Introduction.** How the case for changing taxes follows from the choices people face and who sets, collects and spends each charge.
-* **The main types of tax.** How each works, who bears it and when to keep, repair or replace it, including taxes on platforms and international businesses.
-* **Public service fees and responsible use.** Which services users should help fund, how a company register could operate, how to prevent overuse and what general funding a fee can replace.
-* **Problems with distortionary taxes.** How useful activity can be lost, why rankings differ and what simpler existing taxes could achieve.
-* **Taxes on land, money and network coins.** How much of the next site an owner can buy, how to charge equivalent balances once and when a holding charge should end.
-* **Corrective and natural resource taxes.** When prices, duties, licences and physical limits can reduce harm or share the value of scarce rights.
-* **Tax and ownership.** Which claims can outlast a contribution, what to do if owners decline to change and how a tax credit, gradual transfer or legal limit affects a workshop and its successors.
-* **Designing a better tax mix.** Which charges to keep when services are funded, how to protect households and share revenue between regions in a weak year and how potential site receipts compare with US tax figures.
-* **Superintelligence.** What can fund services if paid work disappears, [what P = NP could change about public funding](superintelligence-and-tax/can-people-still-use-the-proceeds.md), when people can delegate rate decisions and how to remedy repeated errors.
-* **Evidence and open questions.** Which findings travel across countries, what would change a recommendation and how to investigate uncertainty.
+* **Introduction.** How a family, builder and clinic face different decisions under taxes that appear to raise the same amount.
+* **The main types of tax.** How taxes on income, employment, firms, gains, wealth, consumption, transactions and trade work, including international businesses and platforms.
+* **Keeping, repairing or replacing a tax.** How to identify lost opportunities, compare the biggest obstacles and see which problems a smaller repair could solve.
+* **Taxes on land, money and network coins.** What owners can still buy, how to protect reserves and how much each authority can reliably collect.
+* **Corrective and natural resource taxes.** How to reduce harm, protect essential uses, share rights and leave enough for future users.
+* **Tax and ownership.** What changes when an owner gives up income or control and what happens at a workshop when the team tries to buy it.
+* **Public service fees and responsible use.** When to charge for a service, finance a company register or protect access without a fee.
+* **Designing a better tax mix.** How to choose rates, protect households and finance common standards, with [five comparable budgets](designing-a-better-tax-mix/comparing-complete-tax-systems.md), [the same households under each plan](designing-a-better-tax-mix/the-same-households-under-each-plan.md), a revaluation, a national downturn and historical US receipts.
+* **Superintelligence.** What can still be taxed if work disappears, what happens when suppliers keep the savings and [how cheaper planning and disrupted payments would affect the budget](superintelligence-and-tax/can-people-still-use-the-proceeds.md), including safeguards for automated decisions.
+* **Accountability and correction.** Who sets and collects each charge, how to [read a bill](accountability-and-correction/reading-and-challenging-a-bill.md), choose a collection method and obtain corrections.
+* **Evidence and open questions.** What real reforms establish, why findings disagree and what could change the recommendations.
 * **Background.** How earlier arguments about rents, the cost of holding money and harm inform the proposals.
 * **Resources.** Related topics, key terms, research and competing views.
 

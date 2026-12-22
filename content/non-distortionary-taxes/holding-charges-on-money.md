@@ -6,13 +6,21 @@ description: "How demurrage affects the cost of waiting, the purchasing power of
 
 A national holding charge collects a percentage of qualifying currency balances over time. Its value as a tax depends on how much reaches the public budget, who bears the charge and which existing taxes the receipts could replace. Money explains [how demurrage changes the incentive to hold a balance](https://money.economy2.org/money/demurrage). A separate chapter covers [charges collected by Web3 networks](web3-network-coin-taxes.md).
 
+## What do people gain from keeping cash?
+
+A household that can pay for a repair today avoids borrowing. A worker with savings can leave a dangerous job. A firm can keep paying wages while waiting for an invoice. The same freedom to wait can help the weaker party refuse bad terms. Charging for it can make that party more dependent on a lender. Compare the cost of supporting reserves, access to credit when a provider withdraws it and the right to pay without disclosing every purchase.
+
+A finding about one balance need not hold for the whole economy. [Andersen and colleagues](https://www.ifo.de/DocDL/cesifo1_wp12732.pdf#page=5) compared Danish depositors exposed to negative rates above bank thresholds at different times. Those exposed earlier reduced deposits across banks relative to those exposed later. They invested more and the authors inferred higher consumption from income and wealth. Some spending may simply have come forward. Bank thresholds leave different alternatives from a charge on all equivalent claims. The study cannot establish which buyer gained bargaining power or how national wealth shares would change.
+
+Use [the distribution of returns and spending](preventing-wealth-from-concentrating-in-land-and-money.md#can-a-charge-shrink-a-balance-without-reducing-concentration) to judge that result. A charge that leaves the strongest buyer's options intact while exhausting a worker's reserve fails this test. Keep [a budget without the proceeds](../designing-a-better-tax-mix/a-national-budget.md#how-much-of-the-income-tax-cut-can-survive) available.
+
 ## Estimating receipts
 
 For a full year, multiply the average balance in each rate band by its annual rate, then add the receipts. For example, £1 million of qualifying balances at 5 per cent and £2 million at 2 per cent would yield about £90,000 before relief, collection costs or changes in behaviour. The figures illustrate the calculation.
 
 Moving £200,000 from the 5% band to the 2% band cuts annual receipts by £6,000, from £90,000 to £84,000. A transfer between holders both paying 5% leaves the total unchanged. Compare [holding decisions](https://money.economy2.org) with [what receipts buy](../superintelligence-and-tax/holding-charge-revenue.md).
 
-At 5 per cent a year, someone holding an average of £1,000 would pay about £50. Money spent within days or weeks incurs very little. Large balances left idle for years incur much more.
+A [tax on bank payments](../the-main-types-of-tax/taxes-on-payments-and-trades.md) would instead depend on how often money changed hands. At 5 per cent a year, someone holding an average of £1,000 would pay about £50. Money spent within days or weeks incurs very little. Large balances left idle for years incur much more.
 
 ## What changes even if the budget balances?
 
@@ -31,6 +39,12 @@ A lender who commits money for a year gives up access and can bear losses. Lendi
 Suppose instead that a provider offers immediate withdrawal, takes abundant collateral and passes every remaining loss to a public guarantee. A 4% annual reward takes £1,000 to £1,040. A 3% charge on that amount takes £31.20, leaving £1,008.80 before price changes. An owner could still compound a low-risk gain. Price the guarantee, remove the subsidy or include an equivalent spending claim in the charge. Check the result after fees, genuine losses and changes in purchasing power. Raising the rate on every household can leave the privileged route untouched.
 
 On those assumptions the charge would have to take £40 of the £1,040, about 3.85%, just to offset the reward in pounds. That figure describes one contract and one order of payment. It gives no general rate for the currency. If pricing the guarantee fairly ends the gain, test the remaining advantage of waiting. Prompt payment and an affordable credit line might let either party wait. If they do and no protected return remains, a general charge would need another justification.
+
+## What if two countries share a currency?
+
+Suppose a common charge raises £1 billion after costs. People in one country hold 70% of the liable balances but form 40% of the population. Allocating receipts by where balances are held gives its budget £700 million. Equal shares per person give it £400 million. Dividing by the location of payment providers might give most of the money to a financial centre even if its customers live elsewhere.
+
+Agree who sets the rate, which provider collects, where to appeal and whether the distribution rewards local provision or insures members against a loss of income. A charge introduced in just one country can drive customers to providers across the border. A residence rule can limit that movement only where balances can be identified fairly. If the countries cannot agree, keep the [other national taxes needed](../designing-a-better-tax-mix/a-national-budget.md#how-much-of-the-income-tax-cut-can-survive) rather than spending disputed receipts.
 
 ## Who holds the money after a transfer?
 
@@ -89,4 +103,4 @@ Keep a private way to pay. If reaching equivalent balances would require routine
 
 There is another reason to stop even if collection works perfectly. Suppose growers can now store fruit cheaply, workers have access to essential services without paying and an open workshop accepts orders from anyone. A large holder may still be able to withhold the only currency accepted by a parts exporter. Test whether others can settle in a different currency on comparable terms. If the holder can no longer dictate terms or secure a lasting low-risk gain and the remaining benefits fall short of the cost, end the charge.
 
-Look for a shift in power first. If the same buyer now controls all the cold stores, charging people to keep emergency cash does little for the grower. Compare enforceable storage access, an alternative store and public provision. Check how to meet [existing spending commitments](../superintelligence-and-tax/can-people-still-use-the-proceeds.md#could-the-country-live-on-charges-for-land-resources-and-harm) without relying on those receipts.
+Look for a shift in power first. If the same buyer now controls all the cold stores, charging people to keep emergency cash does little for the grower. Compare enforceable storage access, an alternative store and public provision. Check how to meet [existing spending commitments](../designing-a-better-tax-mix/when-pay-falls-before-costs.md#could-the-country-live-on-charges-for-land-resources-and-harm) without relying on those receipts.

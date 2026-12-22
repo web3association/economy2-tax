@@ -20,6 +20,22 @@ Apply an illustrative 3% charge at year end to the first owner's balance after t
 
 A [site charge](land-value-taxation.md) shares the value of access to a scarce location without charging the builder for an improvement. It can leave the same owner in possession. A charge on [network coins](web3-network-coin-taxes.md) can reduce an owner's share without ending a veto. Examine ownership, control and terms of access separately.
 
+## Can a charge shrink a balance without reducing concentration?
+
+Start again with £100,000 out of £1 million. This time the other £900,000 earns 1%, perhaps because small balances get worse terms. The larger owner still earns 2%. Both reinvest everything. Study the private wealth of these two groups of residents only. Assume stable prices, no other assets or debts and no saving apart from reinvestment. Before any charge the two groups have £102,000 and £909,000. The larger owner's share rises from 10% to about 10.09%.
+
+| Treatment after interest | Larger owner | Everyone else | Larger owner's share |
+| --- | ---: | ---: | ---: |
+| No charge | £102,000 | £909,000 | 10.09% |
+| Collect £1,000 from the larger account alone | £101,000 | £909,000 | 10% |
+| Collect 3% from all balances | £98,940 | £881,730 | 10.09% |
+
+Taking £1,000 from £102,000 means a rate of about 0.98%. It holds the share steady. Preventing any increase in the number of pounds takes £2,000, about 1.96%. Charging everyone the same proportion multiplies both the numerator and denominator of the share by 0.97. It can shrink every balance while leaving the faster-growing owner's relative gain intact.
+
+The table stops before anyone benefits from the £30,330 collected in the final row. Suppose the town buys services from an outside supplier, residents consume them this year and nobody changes their saving. The result stands. Now suppose the services replace expenses that let the smaller holders retain another £10,000 from income they would have spent outside the group. The larger share becomes £98,940 divided by £990,670, just under 10%. If instead the large owner supplies the service at negligible extra cost and saves the entire payment, that owner ends up with £129,270 of £1,011,000, nearly 12.8%. Track production costs, other suppliers and taxes before applying that last extreme to an actual contract.
+
+A protected allowance could narrow the difference. Splitting an account can defeat an allowance per account. An allowance per person needs a way to recognise multiple claims without exposing purchases. Equal access to the better return, or withdrawing a subsidy enjoyed only by large holders, can eliminate the difference directly. Repeat the comparison including houses, shares, loans and debts when [holders switch assets](holding-charges-on-money.md). A falling share of local money can accompany a rising share of everything valuable.
+
 ## Can site rent still buy more land?
 
 Take [the town's 100 plots](land-value-taxation.md#what-if-the-town-already-pays-every-bill). One owner holds 25 without debt. Assume constant rents, buyers requiring 4% a year and willing sellers. Ignore buildings, interest on savings and transaction costs.
@@ -30,6 +46,8 @@ Take [the town's 100 plots](land-value-taxation.md#what-if-the-town-already-pays
 | £6,000 | 25 × £6,000 = £150,000 | £6,000 ÷ 4% = £150,000 | 4% of a plot |
 
 The higher charge helps the newcomer saving from work. An owner saving every pound of rent can still buy one whole plot each year at first. After buying the 26th, the next year's rent covers 26 × 4% = 104% of the price of another. Any fixed percentage short of collecting the entire rent gives the same result if bids fall in proportion.
+
+What if prices hardly change? At the old £225,000 price, the new £150,000 of rent buys two thirds of a plot. The worker can still buy only 2.67%. The new buyer accepts about 2.67% rather than 4% on that price. [Evidence on buyers' bids](../objections-evidence-and-open-questions/tax-shifts-in-practice.md#denmark-and-pennsylvania) changes the prediction for both households and for [tax receipts](../designing-a-better-tax-mix/after-the-first-revaluation.md).
 
 Now let the owner spend £60,000 a year. Before the rise, £165,000 buys about 73% of a plot. Afterwards £90,000 buys 60%. The effect depends on what the owner can save and how far prices adjust. Collecting all the rent accurately removes that income, but leaves the existing owner able to refuse a sale. A right of access or a lease open to competing users can matter more where control of one site blocks entry.
 

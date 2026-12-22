@@ -20,6 +20,7 @@ Compare [the same revenue and services](how-to-compare-taxes.md) in each case. S
 | [Gains and other investment income](taxes-on-investment-income-and-capital-gains.md) | Savers and owners | Avoid discouraging sales and investment without turning earnings into untaxed gains |
 | [Wealth and transfers](taxes-on-wealth-inheritance-and-gifts.md) | Holders, estates and recipients | Target large unearned advantages left by other reforms |
 | [VAT and sales taxes](taxes-on-spending-vat-and-sales-taxes.md) | Consumers and suppliers | Prefer a broad base with reliable compensation where it beats taxing income |
+| [Bank payments and securities trades](taxes-on-payments-and-trades.md) | Frequent payers, customers, savers and firms raising funds | Compare withholding, fees and direct limits on the risk before taxing turnover |
 | [Tariffs](tariffs-and-excise-duties.md) | Importers, consumers, users of parts and exporters | Replace general protection where revenue and resilience can be secured directly |
 
 ## The five core taxes

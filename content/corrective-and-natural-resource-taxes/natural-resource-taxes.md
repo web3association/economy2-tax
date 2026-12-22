@@ -29,6 +29,14 @@ Suppose a meter and an enforceable cap already protect the aquifer. Giving the r
 
 If £8 already secures the agreed public share, charging the winner another £2 per unit for that same right may simply cut the next bid to £6. If ten units must instead stay in the aquifer, reduce the number offered to 30. Recheck the price and allow for a single buyer acquiring enough rights to exclude others. Limit holdings or reserve access where essential users could be outbid.
 
+## Who gives up water in a second dry season?
+
+Suppose safe withdrawals fall to 70 units next season. Essential users still need 60. A town that promised the other users 40 units permanently must recover 30 rights or find another safe supply. If it has to buy the rights back at £8 each for that season, it spends £240. In a drought the holders could demand more. Issuing annual rights with explicit drought terms avoids promising those units, but makes long investments in irrigation less secure. Compare a longer licence for a share of the available surplus with a fixed quantity.
+
+At 70 units, selling ten remaining rights at the old price brings in £80. At £32 each the town still receives £320. An unchanged budget would conceal a three-quarter fall in non-essential supply. A factory able to buy all ten can displace smaller users. Publish holdings and give affected users a way to challenge how essential needs were defined.
+
+Now suppose only 50 units are safe. Even cancelling the auction leaves ten essential units to find. Compare repairing leaks, importing water, giving priority to drinking supplies and compensating people who give up a use. If replacing each missing unit costs £20 delivered, at least £200 is needed and the £320 of former revenue has gone. The deterioration in the annual budget is £520 before collection savings. Neither a higher auction price nor a promise to restore the stock later supplies today's water.
+
 A charge per tonne of quarried stone can encourage builders to reuse materials. Check what they use instead and where damage occurs. Set a binding limit where ecosystems could collapse, require restoration and secure the cost of clean-up before an operator can leave. A levy on damage can still reward cleaner extraction within the limit.
 
 ## Who should receive the scarcity value?
@@ -57,3 +65,11 @@ The full deduction is of little use to a failed explorer with no later profits. 
 Put withdrawals under an authority covering the whole catchment. Give affected communities a say over local conditions, the information to challenge a permit and funding for damage and restoration. Publish licences, beneficial owners, payments and how a national or regional share is divided. A licence holder should have no power to relax its own limits. [Water and electricity for computing](../superintelligence-and-tax/land-resources-and-harm.md) show how demands can collide across boundaries.
 
 Extracting a non-renewable deposit converts an asset into cash. Compare saving the proceeds in a diversified fund, retiring costly debt and investing in services or infrastructure with lasting benefits. [Norway transfers net petroleum cash flow to a fund](https://www.norskpetroleum.no/en/economy/management-of-revenues/) and guides budget use over time by its expected real return. Protect the asset against politically connected investments and publish withdrawals. Count only sustainable spending from the fund when [promising recurring tax cuts](../non-distortionary-taxes/how-much-can-these-taxes-raise.md).
+
+## After the last extraction
+
+The [national budget](../designing-a-better-tax-mix/a-national-budget.md) uses £2 billion a year from a £100 billion fund. A net real return of 2% would finance that without reducing purchasing power. Suppose instead the fund loses 10% in real terms, then pays £2 billion. It starts the next year with £88 billion. At 2% that earns £1.76 billion. Paying another £2 billion leaves £87.76 billion. Simply returning to the assumed rate has not restored the original capital.
+
+Compare reducing withdrawals, drawing on a separately financed reserve and accepting less for future residents. Protect essential services against sudden cuts by explaining in advance who finances the difference. Reserve the money for restoration before calculating what belongs to the fund. If a £3 billion clean-up falls to taxpayers because a guarantee failed, that liability reduces their net wealth even if the fund reports excellent returns.
+
+A community facing expensive debt can gain more by repaying it. Retiring £1 billion of debt costing 4% in real terms saves £40 million a year while that debt would have remained. A fund returning 2% earns £20 million. Allow for repayment penalties, the value of readily saleable assets in a crisis and what a public investment could deliver. A restored river and a financial claim give future residents different choices.

@@ -42,4 +42,6 @@ If there was no agreement, compare a national service paid from national receipt
 
 A network treasury and an unapproved future dividend cannot close the gap. Trace [a complete national and local budget](a-worked-tax-shift.md#can-each-government-pay-its-own-bills) before announcing cuts.
 
+A similar choice arises when [two countries share a currency](../non-distortionary-taxes/holding-charges-on-money.md#what-if-two-countries-share-a-currency). A rule allocating receipts by balances can favour a different country from a rule based on population. A claim on a common treasury needs an agreement about payment dates as well as shares.
+
 The [national budget](a-national-budget.md#can-each-government-pay) illustrates a reversal. As site receipts rise, towns together move from receiving £20 billion to contributing £7 billion. A particular town can still require support after that change.

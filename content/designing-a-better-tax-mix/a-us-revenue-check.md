@@ -10,18 +10,20 @@ In 2020, US governments together collected about 26% of GDP in taxes. Applying t
 
 The [OECD's Revenue Statistics 2023, tables 3.1 and 3.2](https://www.oecd.org/en/publications/revenue-statistics-2023_9d0453d5-en/full-report/component-5.html) report 2020 tax revenue of 25.7% of GDP, or $5,419.8 billion. That includes social security contributions and federal, state and local receipts. It measures tax revenue. Government spending can also use other income and borrowing.
 
-Apply the rounded US shares in tables 3.8 to 3.13 of the same edition to that total. All amounts are in billions of US dollars. Each budget raises the same total. The last two are hypothetical and retain substantial taxes on work and consumption.
+Use the 2020 column of [the detailed US table 5.38](https://www.oecd.org/en/publications/revenue-statistics-2023_9d0453d5-en/full-report/component-7.html) in that edition. Divide millions by 1,000 for billions of dollars. The figures are on an accrual basis, recording revenue for the period to which it belongs. A treasury also needs a [cash schedule](phasing-in-a-tax-shift-and-keeping-it-accountable.md).
 
-| Source and 2020 share | Starting amount | Lower site income | Higher site income |
+| Annual revenue, $bn | US in 2020 | Lower site income | Higher site income |
 | --- | ---: | ---: | ---: |
-| Personal income, including taxable gains (41.0%) | 2,222.1 | 2,222.1 | 1,399.7 |
-| Social security contributions (24.5%) | 1,327.9 | 1,327.9 | 1,327.9 |
-| Goods and services (17.1%) | 926.8 | 926.8 | 926.8 |
-| Property taxes (12.2%) | 661.2 | 0 | 0 |
-| Corporate income (5.1%) | 276.4 | 169.6 | 0 |
-| Other payroll and workforce taxes (0.1%) | 5.4 | 5.4 | 5.4 |
-| Replacement site receipts | 0 | 768.0 | 1,760.0 |
-| **Total** (**100%**) | **5,419.8** | **5,419.8** | **5,419.8** |
+| Personal income including gains (1100) | 2,224.398 | 2,224.398 | 1,402.618 |
+| Social security contributions (2000) | 1,328.070 | 1,328.070 | 1,328.070 |
+| Goods and services (5000) | 925.756 | 925.756 | 925.756 |
+| Property taxes (4000) | 662.165 | 0 | 0 |
+| Corporate income including gains (1200) | 276.055 | 170.220 | 0 |
+| Other payroll and workforce taxes (3000) | 3.354 | 3.354 | 3.354 |
+| Replacement site receipts | 0 | 768.000 | 1,760.000 |
+| **Sum of rows** | **5,419.798** | **5,419.798** | **5,419.798** |
+
+The OECD total is $5,419.799 billion. Its published category figures sum to $1 million less. Keep that rounding difference unchanged. The extra digits allow the sums to be checked. The estimates of site income are far less precise.
 
 ## How were the two estimates made?
 
@@ -36,15 +38,29 @@ Suppose 80% of each gross estimate reaches the tax budget after all allowances, 
 
 The upper estimate includes a particularly uncertain amount. [Doucet describes the extrapolation](https://gameofrent.com/content/is-land-a-big-deal) of $6.6 trillion for federal land and mineral reserves. A federal agency paying another public body for land it already controls brings no new money into the combined budget. A mineral rent already counted as resource income cannot be counted again.
 
-Suppose this whole $6.6 trillion produces no additional public receipts. At 5% the remaining $37.4 trillion yields $1,870 billion before other losses. To get the same $1,760 billion now requires keeping 94.1% of that smaller amount. If instead 80% of the remainder reaches the budget, that gives $1,496 billion. After replacing $937.6 billion of property and corporate receipts, $558.4 billion remains. These are alternative allowances. Use the lower figure only if the other losses still take 20% after the exclusion.
+Suppose this whole $6.6 trillion produces no additional public receipts. At 5% the remaining $37.4 trillion yields $1,870 billion before other losses. To get the same $1,760 billion now requires keeping 94.1% of that smaller amount. If instead 80% of the remainder reaches the budget, that gives $1,496 billion. After replacing $938.220 billion of property and corporate receipts, $557.780 billion remains. These are alternative allowances. Use the lower figure only if the other losses still take 20% after the exclusion.
 
 ## What does the choice turn on?
 
-For a demanding comparison, replace the entire property category, including taxes on improvements and transfers. Some of those taxes serve other purposes. Give up the old receipts before crediting the new ones. That leaves $106.8 billion or $1,098.8 billion for further cuts. Apply it first to corporate income, then to personal income, just to show where the arithmetic stops.
+First give up all the old property receipts. That leaves $105.835 billion in the lower case and $1,097.835 billion in the higher case. Apply those amounts to corporate income first, then to personal income, to see where the arithmetic stops. Replacing both property and corporate receipts takes $938.220 billion, about 97.7% of the lower gross rent or 42.6% of the higher. The lower case still requires $170.220 billion of corporate or alternative revenue. The higher case allows another $821.780 billion off personal taxes.
 
-Replacing both property and corporate receipts takes $937.6 billion. That requires about 97.7% of the lower gross rent or 42.6% of the higher one. With 80% available, the lower case still needs $169.6 billion of corporate or alternative revenue. In the higher case a further $822.4 billion of personal tax could go. The income row includes capital gains. Removing them requires an estimate of the receipts within that row.
+Now keep the lower $24 trillion valuation and change only the assumed yield from 4% to 5%. At 80% collection that gives $960 billion. The answer depends on which taxes the government wants to give up.
 
-The two estimates change both sale values and yields. Keep the lower $24 trillion valuation and change only the yield from 4% to 5%. At 80% collection, $960 billion now reaches the budget, just $22.4 billion more than the two taxes combined. That small margin disappears if the estimate includes more than $560 billion of land generating no additional receipts at those rates. A tax paid by a federal agency to another public body adds nothing to consolidated government income.
+| What disappears? | 2020 receipts replaced, $bn | Balance from $960bn |
+| --- | ---: | ---: |
+| Recurrent taxes on immovable property and corporate taxes | 608.444 + 276.055 | 75.501 left |
+| All property and corporate taxes | 662.165 + 276.055 | 21.780 left |
+| Those two groups plus individual capital gains | 938.220 + 229.144 | 207.364 short |
+
+The narrow property category (4100) includes buildings as well as sites. The broader one also includes $25.277 billion in estate, inheritance and gift taxes, $17.539 billion on financial and capital transactions and $10.905 billion in other recurrent taxes. Ending a penalty on improving a home gives little reason by itself to remove a tax on large inheritances.
+
+In this middle case $544.5 billion of land yielding no additional public revenue would use up the whole $21.780 billion margin at 5% rent and 80% collection. Transfers between government bodies need to come out before making the comparison.
+
+## Can capital gains tax go too?
+
+[Table 5.38](https://www.oecd.org/en/publications/revenue-statistics-2023_9d0453d5-en/full-report/component-7.html) includes $36.106 billion of corporate gains (1220) in the corporate figure already. Counting it again would overstate the cost. The individual line (1120) lists $181.113 billion federal and $48.031 billion state and local. Its note says separate state and local gains estimates are unavailable even though the table prints them. Treat the split with caution.
+
+Replacing just the federal individual figure alongside the two broad groups still leaves $159.333 billion to find. In the higher site case the same broad groups and the entire printed individual gains figure would leave $592.636 billion for other reductions. These are comparisons with recorded receipts. Removing the tax changes when people sell and how much income they arrange to receive as gains.
 
 The example deliberately holds everything else fixed. A federal tax cut requires a [funding agreement](when-regions-cannot-cover-the-same-services.md) if towns collect the new income. Higher site bills can reduce taxable profits, and removing company tax can shift personal earnings into companies. A budget that loses another $100 billion through those channels has $100 billion less to return.
 

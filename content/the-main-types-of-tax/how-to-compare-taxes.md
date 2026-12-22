@@ -34,6 +34,12 @@ A permanent annual charge can reduce today's asset price. Count the owner's loss
 
 Compare equal net receipts after relief, collection costs and unpaid bills. Include compliance time and the [value of exchanges gained or lost](../problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of.md). Then check spending power, who can challenge a mistake and whether public and household budgets survive the worst month. Repeat for the whole package. If a £100 credit paid by one office reduces support from another by £40, the family gains £60 and the public budget loses £60 before costs. If the £100 arrives a month after support is cut, the family still needs £40 in the meantime.
 
+## What is a tax concession worth?
+
+A council can pay a builder £5,000 for adding an accessible home or reduce a £6,000 bill to £1,000. The immediate cash cost to the council is the same if both payments arrive together. A builder owing only £800 gets at most £800 from a non-refundable reduction. A [refundable credit](taxes-on-personal-income.md) or a grant can reach the full amount. State what the ordinary bill would have been. The estimated cost of an exception relative to that benchmark is often called a tax expenditure.
+
+Suppose 100 builders can use the full £5,000 and only ten extra accessible homes result. The council gives up £500,000, or £50,000 for each additional home. With 50 extra homes it costs £10,000 each. Compare a direct contract for the same homes, any projects displaced and who receives the gain if landowners raise their asking prices. Removing the concession may recover less than £500,000 if the ten projects disappear and other taxable receipts fall with them.
+
 ## What if the tax falls and a fee rises?
 
 A council cuts a levy by £20 for each of 100 businesses. It replaces £2,000 with a £10 fee on each of 200 applications. With unchanged behaviour and no extra collection costs, a firm making no applications gains £20. A firm making five pays £50 and loses £30 overall. A firm making two breaks even.

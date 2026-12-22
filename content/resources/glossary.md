@@ -5,9 +5,11 @@ These definitions explain how the terms are used here.
 | Term | Meaning |
 | --- | --- |
 | Ability to pay | The idea that people with more income or wealth should contribute more. See [why we tax](../the-main-types-of-tax/why-we-tax.md). |
+| Accrual basis | Recording income or expense in the period to which it belongs. The [cash for a service](../designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md) may arrive later. |
 | Administrative fee | A payment for a specific task such as checking an application or maintaining a public record. See [when a fee can count as tax](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md). |
 | Automatic stabiliser | A tax or payment that cushions a change in incomes without requiring a fresh policy decision. See [what current taxes protect](../problems-with-distortionary-taxes/what-existing-taxes-get-right.md). |
 | Average rate | Total tax divided by a stated amount, such as all earnings before allowances. |
+| Bank debit tax | A charge on money leaving an account. Compare [taxing payments with taxing balances](../the-main-types-of-tax/taxes-on-payments-and-trades.md). |
 | Benefit received | The idea that people who gain from a public service should contribute towards it. |
 | Capital gain | The rise in an asset's value over its cost. A [realised gain](../the-main-types-of-tax/taxes-on-investment-income-and-capital-gains.md) arises on disposal. |
 | Capitalisation | The effect of expected future charges or benefits on the price someone will pay for an asset. See [site prices](../non-distortionary-taxes/land-value-taxation.md). |
@@ -33,6 +35,7 @@ These definitions explain how the terms are used here.
 | Expensing | Deducting the cost of qualifying investment immediately when calculating taxable profit. |
 | Externality | A cost or benefit that falls on people outside a transaction. |
 | Fee waiver | A reduction or cancellation of a fee for someone who meets stated conditions. Where a charge would block access, offer [help before payment](../designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md). |
+| Housing services | The use of a home over time. A [tax on this use](../designing-a-better-tax-mix/comparing-complete-tax-systems.md) can include the value of improvements as well as the site. |
 | Incidence | Legal incidence identifies who is liable for a tax. Economic incidence describes whose income, prices or wealth ultimately change. See [comparing taxes](../the-main-types-of-tax/how-to-compare-taxes.md). |
 | Internality | A cost or benefit to the person making a choice that they fail to take fully into account. An informed preference for present enjoyment need involve no such error. |
 | Land value tax | An annual charge on the value of land alone, excluding buildings and improvements. See [land value taxation](../non-distortionary-taxes/land-value-taxation.md). |
@@ -46,6 +49,7 @@ These definitions explain how the terms are used here.
 | Normal return | The return needed to make an investment worthwhile given the alternatives, time, costs and risks involved. |
 | Open protocol | Publicly specified rules that independent providers can implement to exchange information or deliver compatible services. |
 | Perpetual claim | A right with no agreed end, which can continue after the original work or exposure has ended. Compare [expiry and gradual transfer](../tax-and-ownership/alternatives-to-perpetual-ownership.md). |
+| Personal expenditure tax | A tax on [what a person consumes](../the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes.md#could-households-declare-what-they-spend-instead), calculated from income, saving and withdrawals under defined rules. |
 | Platform rent | The surplus a platform can earn through control of access after covering costs and a normal return. See [platforms](../the-main-types-of-tax/taxing-platforms-and-cross-border-profits.md). |
 | Poll tax | A fixed charge per adult, regardless of income or wealth. |
 | Progressive tax | A tax that takes a larger share of income from people with higher incomes. A **regressive** tax takes a larger share from people with lower incomes. |
@@ -54,6 +58,7 @@ These definitions explain how the terms are used here.
 | Rate band | A category of balances or activities to which a particular rate applies. Changing category can change [total receipts](../superintelligence-and-tax/holding-charge-revenue.md). |
 | Refundable deposit | Money held as security and owed back unless a specified condition justifies a deduction. See [collateral](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md). |
 | Resource rent tax | A tax on the surplus from extracting natural resources, after costs and a normal return on investment. |
+| Revaluation | A new estimate of the taxable amount, for example [the price of a site after a tax change](../designing-a-better-tax-mix/after-the-first-revaluation.md). |
 | Ring-fencing | Reserving the revenue from a tax for a particular purpose. Also called hypothecation. |
 | Royalty | A payment for using a right. An extraction royalty can depend on output or sales even when there is [no profit](../corrective-and-natural-resource-taxes/natural-resource-taxes.md). |
 | Seigniorage | The profit a government or central bank makes from issuing money. |
@@ -64,8 +69,10 @@ These definitions explain how the terms are used here.
 | Surplus in a public budget | Receipts left after meeting commitments and costs over the stated period. Exclude [payments still owed](../superintelligence-and-tax/can-people-still-use-the-proceeds.md) even if the money remains in the treasury. |
 | Tax base | What a tax is charged on. |
 | Tax credit | A reduction in the tax due. A refundable credit can also pay someone whose bill is smaller than the credit. A [credit conditional on a sale](../tax-and-ownership/a-workshop-changes-hands.md) may change the offer a seller will accept. |
+| Tax expenditure | An estimate of the revenue forgone under [a concession relative to a stated tax rule](../the-main-types-of-tax/how-to-compare-taxes.md#what-is-a-tax-concession-worth). |
 | Tax wedge | The difference a tax creates between the cost to a buyer and receipts to the seller, or between employment costs and take-home pay. |
 | Usage limit | A rule restricting the number, frequency or duration of requests to protect [access for others](../public-service-fees-and-responsible-use/preventing-excessive-use.md). |
 | VAT | Value added tax. Registered businesses generally deduct tax on eligible purchases from tax charged on sales. [Who bears the cost](../the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes.md) depends on prices, margins and wages. |
+| Withholding | Deducting money at payment and sending it to the authority towards [the recipient's liability](../accountability-and-correction/collecting-the-right-amount.md). |
 
 [How to compare taxes](../the-main-types-of-tax/how-to-compare-taxes.md) shows how to use these distinctions. [Sources and further reading](sources-and-further-reading.md) links the arguments to research and competing views.

@@ -6,7 +6,9 @@ description: "Which taxes to reduce first, what each alternative could fund and 
 
 Look first at charges on scarce locations, spendable balances in national and network currencies, natural resources and harm. They address problems that can persist even if a government has enough income. Use the dependable receipts to remove taxes that obstruct useful work, building, saving, exchange and enterprise. Take the next pound from the place where doing so solves the most pressing problem at the least cost to people.
 
-For each continuing charge, ask what would happen at a lower rate once people adapted. If the lower rate protects the resource, limits the advantage of holding money or secures the agreed share of rent just as well, use it. If a [public lease already collects the rent](../non-distortionary-taxes/land-value-taxation.md#how-much-should-the-public-collect) or a [binding limit already protects the supply](../corrective-and-natural-resource-taxes/natural-resource-taxes.md), identify the remaining purpose before collecting more. Use any surplus after existing commitments and justified tax reductions for other public goods or services.
+For each continuing charge, ask what would happen at a lower rate once people adapted. If the lower rate [preserves the same stock](how-much-should-we-collect.md), limits the advantage of holding money or secures the agreed share of rent just as well, use it. If a [public lease already collects the rent](../non-distortionary-taxes/land-value-taxation.md#how-much-should-the-public-collect) or a [binding limit already protects the supply](../corrective-and-natural-resource-taxes/natural-resource-taxes.md), identify the remaining purpose before collecting more. Use any surplus after existing commitments and justified tax reductions for other public goods or services.
+
+Start from [what each charge achieves when services are paid for](how-much-should-we-collect.md). Then [compare complete budgets](comparing-complete-tax-systems.md) before deciding how much income to surrender. A town can choose a smaller change while its valuers learn to distinguish sites from improvements.
 
 ## What each core tax could fund
 

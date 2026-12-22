@@ -40,7 +40,7 @@ Give both plans the same household protection and Plan A leaves £98.5 billion. 
 
 ## Who gains and who loses
 
-Plan B reduces employee contributions by two percentage points on £75 billion of qualifying pay, holding insurance rights fixed. Each worker gets the cut on up to £15,000 of pay previously subject to contributions. Five million households receive £200 each, including eligible people without earnings. Assume no withdrawal of other support, no change in wages or rents and no change to an existing owner's property assessment.
+Plan B reduces employee contributions by two percentage points on £75 billion of qualifying pay, holding insurance rights fixed. Each worker gets the cut on up to £15,000 of pay previously subject to contributions. Those already at £15,000 gain £300 for the year but [nothing extra on their next shift](../the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions.md#will-the-next-saturday-shift-pay-more). Five million households receive £200 each, including eligible people without earnings. Assume no withdrawal of other support, no change in wages or rents and no change to an existing owner's property assessment.
 
 | Case under Plan B | Annual change in cash before deferral |
 | --- | --- |
@@ -50,7 +50,7 @@ Plan B reduces employee contributions by two percentage points on £75 billion o
 | Eligible pensioner with no qualifying pay and a £400,000 site | £6,000 plus £600 replaces £3,000. After the £200 payment the shortfall is £3,400 |
 | Owner of an empty £250,000 plot | £3,750 replaces £500. Building on it leaves the £3,750 site charge in place |
 
-The previous site schedule charged different effective rates. Its bills were £1,080 for the worker, £1,800 for the pensioner and £500 for the empty plot. The old building bills of £720 and £1,200 halve. The new site rate is uniform. The pensioner can defer £3,400 if eligible. The household still owes it. At 3% interest a single year's deferral costs £3,502 after one year. If that debt would force a move, compare an outright rebate or shared ownership and [price the protection](keeping-the-system-fair-to-low-incomes.md). Replacing £100 million of new deferrals with grants leaves the same cash today but removes £100 million of future principal.
+[Follow these households through five years](keeping-the-system-fair-to-low-incomes.md#can-the-country-afford-the-same-protection-for-everyone) to see how much of the cut survives when more people need help. The previous site schedule charged different effective rates. Its bills were £1,080 for the worker, £1,800 for the pensioner and £500 for the empty plot. The old building bills of £720 and £1,200 halve. The new site rate is uniform. The pensioner can defer £3,400 if eligible. The household still owes it. At 3% interest a single year's deferral costs £3,502 after one year. If that debt would force a move, compare an outright rebate or shared ownership and [price the protection](keeping-the-system-fair-to-low-incomes.md). Replacing £100 million of new deferrals with grants leaves the same cash today but removes £100 million of future principal.
 
 A family buying a home saves a one-off £5,000 if that was its transfer bill. If the seller can raise the price by £3,000 the family keeps £2,000 of that saving before the recurring bill and finance costs. Under Plan A a business previously paying 19% on £40,000 would save £7,600 at company level. Compare [an owner doing the same work for a salary](../the-main-types-of-tax/taxes-on-company-profits.md) before assuming the whole saving encourages investment.
 
@@ -92,7 +92,7 @@ Keeping the old property taxes leaves £840 million more for services if the inc
 
 ## Which plan should people choose?
 
-Prefer Plan B where moving and taking work are the main obstacles, residents can obtain the promised protection and the accounts can withstand the likely stresses. If assessments fall permanently by 10% and the other central assumptions hold, £0.9 billion of the £1.5 billion contribution cut needs another source. A cut of 0.8 percentage points on £75 billion would still fit. If receipts in the last row persist, cancelling the whole cut still leaves £0.91 billion to find. Use [a wider base](when-the-preferred-taxes-fall-short.md), revise commitments explicitly or narrow the property change.
+Prefer Plan B where moving and entry into work are the main obstacles, the [best repair to existing taxes](comparing-complete-tax-systems.md) leaves them in place, residents receive the promised protection and the accounts can withstand the likely stresses. Before announcing a permanent cut, check [how the bill changes the next assessment](after-the-first-revaluation.md). At 1.5% a valuation of £500 billion covers the other commitments exactly, leaving nothing for the contribution cut. If assessments fall permanently by 10% and the other central assumptions hold, £0.9 billion of the £1.5 billion contribution cut needs another source. A cut of 0.8 percentage points on £75 billion would still fit. If receipts in the last row persist, cancelling the whole cut still leaves £0.91 billion to find. Use [a wider base](when-the-preferred-taxes-fall-short.md), revise commitments explicitly or narrow the property change.
 
 A genuinely harmful activity should face an appropriate charge under either plan. If it independently justifies the extra £2 billion and receipts persist, give both plans the same extra funds. If a firm would otherwise abandon worthwhile machinery, compare [relief for investment](../the-main-types-of-tax/taxes-on-company-profits.md) with the contribution cut. The arithmetic alone cannot choose between them.
 
@@ -113,7 +113,7 @@ Keep that option outside the tables above. If the register was already self-fund
 
 ## What would a holding charge add?
 
-Compare the recommended charge with an alternative requiring a deposit for public services. Keep both figures outside the first stage. Its budget must stand even if these later receipts fall short.
+Compare a charge on ordinary balances with an alternative requiring a deposit for public services. Keep both figures outside the first stage. Its budget must stand even if these later receipts fall short.
 
 | Assumption about the chargeable stock | Calculation | Annual receipts |
 | --- | --- | --- |

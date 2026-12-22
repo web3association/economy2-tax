@@ -44,4 +44,6 @@ The new £1 billion household payment raises the sums still needed to £50.6 bil
 
 Reconcile assessments with cash received, timing, disputes and the services each authority pays for. Recalculate rents and earnings after the other taxes change. A rise in take-home pay can feed into rents where housing is scarce. Count that rent once, and check what the tenant retains. Publish the range and compare [ways to close a lasting gap](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) before promising the next reduction.
 
+Where the same policy both increases the bill and lowers its assessed base, [recalculate the selling price](../designing-a-better-tax-mix/after-the-first-revaluation.md). A separate [test of the public share and the money receipts](../designing-a-better-tax-mix/a-national-budget.md#how-much-of-the-income-tax-cut-can-survive) leaves a gap even after the country retains its original income tax. A government should know which charge it would keep before giving it up.
+
 A [calculation for the United States in 2020](../designing-a-better-tax-mix/a-us-revenue-check.md) compares two estimates of land value with taxes actually collected. It shows how much hinges on the annual rent and the share that can reach the budget.

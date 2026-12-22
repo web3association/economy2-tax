@@ -22,6 +22,12 @@ Assume annual bases measured before the additional charge, with the same complia
 
 Suppose the extra VAT costs £50 million to collect, the income supplement £20 million and the charge on rents £100 million. Net yields become £950 million, £980 million and £900 million. On the same bases, the rates needed are about 2.083%, 2.55% and 22%. If half the measured rents move out of reach, the last rate must rise to 44% on what remains even before the response to that higher rate. Do not promise that yield.
 
+## Could a combination cost less?
+
+Take the £1 billion target and the collection costs above. Raise £600 million before costs from rents at 12% of £5 billion. Raise another £520 million from an income supplement of 1.3% on £40 billion. Allow the full £100 million and £20 million of collection costs even though each rate is smaller. That leaves £1 billion. The mixed system needs no 22% rate on rents or 2.55% income supplement. It does need both sets of records.
+
+If half the rents prove unreachable, the combination is £300 million short. Another 0.75 percentage points on the same incomes closes that gap, bringing the combined supplement to 2.05%. If none of the rents are reachable, using income alone at 2.55% and avoiding the extra £100 million of collection costs is preferable on these assumptions. Where the same people control the rents and can relabel earnings, consider both responses together.
+
 ## Which way should the balance tip?
 
 * **Capture a clearly identified rent first.** A scarce licence sold well below value gives a stronger case for a competitive renewal or a rent charge than for taxing another shift. Honour existing terms. If there is no rent left after proper costs and risks, this option raises nothing.
@@ -43,7 +49,7 @@ Suppose spending before VAT falls from £60 billion to £54 billion. The combine
 
 Compare annual net receipts after costs with the full continuing bill, including the support that makes the package fair. Count the site charge once even if a public lease already collects some rent. Count no assumed share of a network treasury. Preserve the value of exhaustible assets and allow successful prevention to cut duty receipts. Repeat through a downturn with provision for recovery and compare [the cost of maintaining reserves](../non-distortionary-taxes/holding-charges-on-money.md).
 
-If that leaves enough at each level, remove the remaining taxes on work, improvements and ordinary investment as their other functions are replaced. A surplus alone leaves open how to prevent inherited control, reach monopoly rents and sustain demand when wages collapse. Conversely, eliminating passive gains would still leave schools to pay for. No general identity equates the two sums. The [same country after extensive automation](../superintelligence-and-tax/can-people-still-use-the-proceeds.md#could-the-country-live-on-charges-for-land-resources-and-harm) shows how the answer changes when some costs and receipts disappear together.
+If that leaves enough at each level, remove the remaining taxes on work, improvements and ordinary investment as their other functions are replaced. A surplus alone leaves open how to prevent inherited control, reach monopoly rents and sustain demand when wages collapse. Conversely, eliminating passive gains would still leave schools to pay for. No general identity equates the two sums. The [same country after extensive automation](when-pay-falls-before-costs.md#could-the-country-live-on-charges-for-land-resources-and-harm) shows how the answer changes when some costs and receipts disappear together.
 
 ## Can the same rates cover half a budget?
 

@@ -25,6 +25,14 @@ At a constant 5% discount rate a certain additional £1,000 every year starting 
 
 Compare a temporary credit for recent transfer duty with help based on debt and income. A credit can ease overlapping costs but miss someone who bought just before the cut-off. A cap on annual increases can freeze an advantage for long-standing owners and penalise newcomers. Price each protection and explain how it ends. Record the [debt remaining after deferral](keeping-the-system-fair-to-low-incomes.md) and honour accrued pension and insurance rights. If a lender's security weakens, protect viable repayments and arrange replacement finance before relying on new construction.
 
+## Which promise can the council make today?
+
+Publish indicative bills using both the old and proposed rules before payment is due. Invite corrections to the same register under both. Suppose [Plan B](after-the-first-revaluation.md) has a £540 billion valuation after those corrections. At 1.5% that permits a £600 million cut after the first £7.5 billion of commitments. If appeals could remove a further £20 billion of assessed value, only £300 million is secure on those assumptions. That is 0.4 percentage points on £75 billion of pay. A worker on £15,000 saves £60.
+
+Now let the provision for deferrals rise by £40 million as in [the pensioner example](keeping-the-system-fair-to-low-incomes.md#can-the-country-afford-the-same-protection-for-everyone). At the lower valuation this leaves £260 million. Reserving the full £300 million cut without pricing new claims would already put the budget £40 million short. Publish the supported amount and the date of the next review. A successful appeal must still be paid if the reserve runs out.
+
+Compare waiting with a smaller move now. A temporary exemption for verified new improvements could release work immediately while a permanent site assessment is disputed. State how the exemption ends and what happens to the same project under the new assessment. Delaying a bad bill helps. Delaying a sound reform can cost someone a home or a year of work.
+
 ## Can the treasury meet payroll in June?
 
 Suppose £1.5 billion of annual contribution cuts begins in January at £125 million a month, the matching receipts arrive on 30 June after six monthly payrolls and all other flows balance. The authority needs up to £750 million before collection. At 4% annual simple interest, borrowing £125 million at the start of each month for six, five, four, three, two and one months costs £8.75 million. Add that cost to the [annual account](a-worked-tax-shift.md) or move the dates. If the treasury holds back the £8.75 million from the December cut after financing those six payrolls, first-year relief falls to £1,491.25 million. If it postpones the whole cut until July, households lose £750 million of first-year relief. Compare those losses with the value of using a reserve elsewhere. An idle reserve may carry its own holding cost.

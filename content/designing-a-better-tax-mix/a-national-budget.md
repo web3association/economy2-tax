@@ -57,6 +57,8 @@ The first stage used an assessment of sale values. Here valuers estimate annual 
 
 Keep the [fund for past extraction](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) intact in real terms. For example, £100 billion earning a net real 2% can provide £2 billion a year if that return persists. Put new receipts for depletion into the fund. If its sustainable return falls to 1%, reduce the budget by another £1 billion. The harm calculation uses a common unit for illustration. In practice estimate each source separately and deduct costs already covered by permits.
 
+The [first revaluation](after-the-first-revaluation.md) shows why a tax on selling prices can change its own base. Under one set of assumptions the original sites command only £27 billion of annual rent. A change of assessment method alone cannot raise that to £41.25 billion.
+
 The monetary example uses a different stock and rate from the [alternative deposit calculations](a-worked-tax-shift.md#what-would-a-holding-charge-add). Selling money to another liable holder leaves the aggregate unchanged. The weak case requires fewer eligible balances. Without a national holding charge, for example, retain £17.6 billion of the original £28 billion of income tax in place of the £12.6 billion below, assuming the same taxable incomes. A country could still make the property changes. If the charge is absent and site rents reach only £30 billion, the two shortfalls add up to £14 billion. Keeping £26.6 billion of the original £28 billion would close that gap on the same assumptions. Test whether that income would still be earned and declared before relying on it.
 
 Suppose collection fits within existing budgets except for the extra site costs and £50 million needed to collect £450 million of [service fees](../public-service-fees-and-responsible-use/what-can-service-fees-fund.md). That £400 million saving includes the [register](a-worked-tax-shift.md#could-public-service-fees-reduce-the-amount-needed) if it charges. Counting it again would overstate the saving. After £50 billion from the five sources and £0.4 billion from fees, the country still needs £49.6 billion for existing commitments plus £1 billion for household payments.
@@ -83,6 +85,8 @@ To see how the payroll figures fit together, start with 12.5% on £160 billion, 
 
 This mix keeps VAT steady and targets the largest cut at earnings. For a worker with £10,000 in the lower band also subject to contributions, the two charges on that sum come to £2,000. Before cutting the next pound of income tax, compare [a lower consumption tax or a larger household payment](when-the-preferred-taxes-fall-short.md) for someone below the income threshold. Equal revenue can leave very different people short of cash.
 
+When [pay falls before costs](when-pay-falls-before-costs.md), a country can fall short even if every payment arrives on time. Losing £3.9 billion in receipts from January while saving £3 billion a year only from July leaves £2.4 billion to finance in the first year and £900 million in the next. Separating timing from continuing losses changes which cuts can go ahead.
+
 The [four scenarios for P = NP](../superintelligence-and-tax/can-people-still-use-the-proceeds.md) return to the long-term budget and vary the cost of delivering services, the payroll and the ability to collect and distribute money. Test them separately from the weaker year. An unpaid household credit remains a commitment even when the payment service shows cash left over.
 
 ## Can each government pay?
@@ -105,6 +109,21 @@ Suppose instead that opening access alongside conversion removes up to £5 billi
 
 The loss arises from ending the privilege. A transfer alone produces none of it. A separate [£20,000 credit for each qualifying sale](../tax-and-ownership/a-workshop-changes-hands.md) would cost another £200 million in a year with 10,000 sales. If each replaces a higher-priced sale as in the workshop example, allow another £5,000 per sale in forgone tax. Postponing £250 million of income tax cuts would cover both effects for that year. Once the gains tax has gone there is no liability against which to offer that credit.
 
+## How much of the income tax cut can survive?
+
+A larger budget cannot justify taking more rent or charging more for holding money. Suppose the [case for the rates](how-much-should-we-collect.md) supports half the assumed rent and no dependable money receipts. Keep the same services, other cuts and £1 billion in site costs and deferrals. Start each row from the original rates for the other taxes in the long-term column.
+
+| Gross rent and public share | Net site income | Money | Available in all | Extra needed for £101bn |
+| --- | ---: | ---: | ---: | ---: |
+| £41.25bn at 80% | £32bn | £5bn | £101bn | £0 |
+| £41.25bn at 50% | £19.625bn | £5bn | £88.625bn | £12.375bn |
+| £41.25bn at 50% | £19.625bn | £0 | £83.625bn | £17.375bn |
+| £27bn at 50% | £12.5bn | £0 | £76.5bn | £24.5bn |
+
+Restoring the whole cut in personal income tax takes receipts from £12.6 billion back to £28 billion if the old base survives. In the third row that still leaves £1.975 billion. Collecting it from £160 billion of covered pay alone would require another 1.234375 percentage points above 10%. In the last row even restoring the original £20 billion in contributions adds just £4 billion more, leaving £5.1 billion. Compare retaining some tax on gains and profits, [other broad taxes](when-the-preferred-taxes-fall-short.md) and savings that preserve services.
+
+The order matters for the family near the school. A contribution cut worth £300 in Plan B pays nothing to a carer without earnings. Keeping the household payment but cutting contributions by less protects that carer. Restoring income tax can fall more heavily on a different group. Price [the protection actually promised](keeping-the-system-fair-to-low-incomes.md) again before choosing.
+
 ## What if the shortfall persists?
 
 Apply the weaker receipts above together. Keep the long-term rates and household protection unchanged. Taxes already abolished stay at zero.
@@ -126,7 +145,7 @@ Apply the weaker receipts above together. Keep the long-term rates and household
 | Household payments | 1 | 1 |
 | **Shortfall** | **0** | **17.1** |
 
-The preferred sources and fees still provide £38.4 billion. Of the £62.6 billion needed elsewhere, the four remaining taxes supply £45.5 billion. A reserve of £17.1 billion could carry one such year. The central budget leaves nothing over to build that reserve. Setting it aside in three equal instalments would require delaying £5.7 billion of annual cuts for three years, ignoring interest and assuming no earlier call on the funds. A [separate calculation](../superintelligence-and-tax/can-people-still-use-the-proceeds.md#could-the-country-live-on-charges-for-land-resources-and-harm) keeps just the receipts from sites, resources and harm and asks how cheaply the same services would have to be delivered.
+The preferred sources and fees still provide £38.4 billion. Of the £62.6 billion needed elsewhere, the four remaining taxes supply £45.5 billion. A reserve of £17.1 billion could carry one such year. The central budget leaves nothing over to build that reserve. Setting it aside in three equal instalments would require delaying £5.7 billion of annual cuts for three years, ignoring interest and assuming no earlier call on the funds. A [separate calculation](when-pay-falls-before-costs.md#could-the-country-live-on-charges-for-land-resources-and-harm) keeps just the receipts from sites, resources and harm and asks how cheaply the same services would have to be delivered.
 
 Would the reserve itself reduce receipts? Suppose the £100 billion eligible stock stays fixed, the state keeps its reserve in that same money and each year's addition arrives at year end. The state gains nothing by charging itself. Every £1 it sets aside reduces next year's external receipts by 5p. Hold the target of £17.1 billion fixed to isolate the cost of building the reserve.
 

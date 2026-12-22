@@ -2,37 +2,35 @@
 
 ![](../assets/images/tax-header.png)
 
-A town needs a school. It can tax the people who build it, the wages of the teachers or the value of nearby sites that families now want to live on. Each choice changes who gains from the school and what people can afford to do next.
+A family wants to move closer to a school. The town can tax the move, the new home a builder adds or the value of the location now that families want to live there. Each choice could pay the teachers. Which gives the family the best chance of finding a home?
 
-Shifting taxes away from work, building and enterprise can make room for more of each. The town can share in the rent the school helps create. But even a landlord who gives up half that rent might still buy another site just as quickly if its price also halves.
+Taxing the site can let the builder add another home without a higher bill. That depends on the town being able to separate the value of the location from the work done on it. Where it cannot, changing the tax on a sale could help families sooner. Even when the school is fully paid for, there is still a question of who should benefit from the rise in rent.
 
-If superintelligence makes the school cheaper to run, the town may still have good reasons to collect part of the rent. If taxable pay falls faster than costs, it may have to keep other taxes as well. The test is what each charge achieves, who bears it and whether the school can stay open.
+Superintelligence could make some services far cheaper to provide. It could also leave people without earnings long before the cost of care falls. Work out what each authority can reliably collect and when the money will reach the people who need it.
 
 ## Desired outcomes
 
-* People can take work, move home, build, save and invest without losing the benefit to avoidable tax costs.
+* People can work, move, build, trade, save, invest and start businesses with as few avoidable obstacles as possible.
 * Communities share in the value of locations and natural resources.
-* Ownership alone gives nobody a lasting advantage in acquiring an ever larger share of wealth or controlling access to what others need.
-* People who contribute to an organisation can share its gains and challenge those in control, even when the owners decline to sell.
-* People can keep money available for everyday needs and emergencies.
-* Communities can fund promised services through good years and bad, even if paid work becomes scarce.
-* People can obtain essential services and challenge mistakes even when money is tight or a few users make many requests.
-* People on low incomes can still afford essentials when bills change.
-* Less harm falls on others and scarce supplies remain available for essential and future uses.
-* People can see who sets each tax or fee, who ultimately pays, who benefits and what the money funds.
-* Everyone affected by an automated mistake gets it put right, including people who never appealed.
+* Ownership alone gives nobody a perpetual advantage in acquiring an ever larger share of wealth.
+* People can keep reserves, refuse unreasonable terms and gain access to what they need.
+* Communities reduce harm and protect essential supplies for present and future generations.
+* Public services and promised support remain available through downturns and changes in the cost of work.
+* People on low incomes can meet essential needs when bills change.
+* Everyone can see who sets each charge, who ultimately pays, what it funds and who benefits.
+* People can challenge bills and obtain corrections, including remedies for everyone affected by an automated error.
 
 ## Recommendations
 
-* **Site value.** Share [the rent a location commands](non-distortionary-taxes/land-value-taxation.md) where it can be separated reliably from improvements, credit public rent already paid and check [what the owner can still buy](non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money.md#can-site-rent-still-buy-more-land).
-* **National money.** Fund essential services first from a [holding charge](non-distortionary-taxes/holding-charges-on-money.md) where [curbing passive accumulation justifies the cost](non-distortionary-taxes/holding-charges-on-money.md#should-the-charge-survive-a-lasting-change-in-how-people-pay) and providers can [charge equivalent claims once](non-distortionary-taxes/holding-charges-on-money.md#can-banks-collect-once-under-existing-arrangements) while protecting privacy and emergency reserves.
-* **Network money.** Limit the advantage of passive ownership at reasonable cost by charging for [network coins that serve as money](non-distortionary-taxes/web3-network-coin-taxes.md) where holders can use and contest their balances, funding operation, maintenance and improvements to the network and its ecosystem before wider public goods.
-* **Natural resources.** Protect [essential uses and physical limits](corrective-and-natural-resource-taxes/natural-resource-taxes.md), charge for depletion where needed and share the surplus from extraction rights.
-* **Harm.** [Charge for the harm an extra unit causes](corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md) where a price improves decisions, use direct limits where needed and [fund continuing care](corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md) even if receipts disappear.
-* **Public service fees.** [Charge low fees](public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) where paying for the work or [discouraging excessive use](public-service-fees-and-responsible-use/preventing-excessive-use.md) justifies collection costs and preserves access to essential services and justice.
-* **Ownership.** [Protect earned claims and give people a say](tax-and-ownership/who-keeps-the-right-to-decide.md) even if owners refuse to sell, [limit claims on future work](tax-and-ownership/alternatives-to-perpetual-ownership.md) where this preserves access to finance and [tie relief to verified changes in rights](tax-and-ownership/a-workshop-changes-hands.md#which-terms-should-qualify-for-public-support) only where it enables a worthwhile, affordable transfer.
-* **Tax reductions.** [Phase out taxes on work, building, enterprise, investment and capital gains](designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md) as [lasting savings and receipts](superintelligence-and-tax/can-people-still-use-the-proceeds.md#could-the-country-live-on-charges-for-land-resources-and-harm) cover promises through a weak year and protections are replaced, retaining [charges on profits and gains](tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md) where needed to reach rents, disguised earnings or untaxed transfers.
-* **When services are fully funded.** Keep the [charges still needed](introduction/the-five-core-taxes.md#what-if-every-service-already-has-funding) at the lowest rates that serve their purposes and use any surplus for other public goods or services.
-* **Remaining costs.** [Balance the budget even if nobody changes ownership](designing-a-better-tax-mix/a-national-budget.md), collect identifiable rents first and [choose between compensated consumption taxes, progressive income taxes or a mix](designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) according to who pays and who can claim support.
-* **Local responsibility.** Give [each community](introduction/the-five-core-taxes.md) authority over the decisions it can make well and agree how to [fund shared standards](designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md) before promising them.
-* **Household protection.** Deliver [support before bills fall due](designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md) even when [digital payments fail](superintelligence-and-tax/can-people-still-use-the-proceeds.md), offer affordable deferral where repayment is realistic and correct automated errors for [everyone affected](superintelligence-and-tax/correcting-assessments.md).
+* **The tax mix.** [Compare systems that fund the same services](designing-a-better-tax-mix/comparing-complete-tax-systems.md) and prefer a simpler repair where it achieves the same results at lower cost.
+* **Land.** [Collect the rent attributable to the site](non-distortionary-taxes/land-value-taxation.md) where it can be distinguished reliably from improvements, credit public rent already paid and [allow for changes in prices](designing-a-better-tax-mix/after-the-first-revaluation.md).
+* **Money.** [Charge for holding money](non-distortionary-taxes/holding-charges-on-money.md) where this curbs an enduring advantage at lower cost than [other remedies](designing-a-better-tax-mix/how-much-should-we-collect.md#what-advantage-does-a-money-charge-remove), charging equivalent claims once, protecting reserves and privacy and funding essential national services first.
+* **Network coins.** Apply the same test to [coins used as money](non-distortionary-taxes/web3-network-coin-taxes.md) where users can access and dispute their balances, funding network operations and improvements first.
+* **Natural resources.** [Protect essential access and set safe limits](corrective-and-natural-resource-taxes/natural-resource-taxes.md), share the value of extraction rights and provide for restoration and future residents.
+* **Harm.** [Price the extra harm an activity causes](corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md) where this improves decisions, use binding limits where necessary and fund continuing care even when receipts disappear.
+* **Rates and surpluses.** Even with services fully funded, [keep each necessary charge at the lowest effective rate](designing-a-better-tax-mix/how-much-should-we-collect.md) and use surpluses for other public goods or services.
+* **Tax reductions.** [Phase out taxes that obstruct work, building, trade and investment](designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md) as dependable receipts and savings allow, retaining [taxes on rents, disguised earnings and gains](tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md) where their protections would otherwise be lost.
+* **Ownership.** [Tie relief to a real change of rights](tax-and-ownership/a-workshop-changes-hands.md) where it makes a worthwhile transfer possible and [protect participation](tax-and-ownership/who-keeps-the-right-to-decide.md) even if the owner refuses to sell.
+* **Reliable funding.** [Agree transfers between communities](designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md) and retain the [least costly combination of wider taxes](designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) where [pay falls before costs](designing-a-better-tax-mix/when-pay-falls-before-costs.md) or other income falls short.
+* **Access.** [Deliver support before bills fall due](designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md) and [charge service fees](public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) only where the benefits justify collection and people retain essential access.
+* **Accountability.** [Show how each bill and spending decision can be checked](accountability-and-correction/reading-and-challenging-a-bill.md), provide independent appeals and [correct every affected case](superintelligence-and-tax/correcting-assessments.md) even if nobody complained.

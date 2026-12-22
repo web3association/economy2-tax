@@ -40,6 +40,8 @@ Suppose the first £200,000 attracts no duty unless the sale exceeds that price,
 
 Australian Treasury modelling ranks stamp duty on property transfers among the [least efficient](https://treasury.gov.au/publication/understanding-the-economy-wide-efficiency-and-incidence-of-major-australian-taxes) of the country's major taxes, and the [Mirrlees Review](https://ifs.org.uk/books/tax-design) recommended abolishing it.
 
+For [bank debits and securities trades](taxes-on-payments-and-trades.md), compare a business that pays several suppliers with one that does the work internally. The number of payments can change even when the final product and profit are identical.
+
 ## Should registering the transfer be free?
 
 Recording a change of owner takes work and gives future buyers a reliable history. A low [administrative fee](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) for that work can survive the removal of transfer duty. If two changes take the same work, doubling the property's value alone gives little reason to double the fee. Where a charge leads owners to leave records out of date, fund the basic update together.

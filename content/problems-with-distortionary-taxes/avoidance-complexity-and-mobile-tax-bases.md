@@ -10,6 +10,8 @@ Two people can earn the same amount and face different bills if one can change t
 
 ## Avoidance and evasion
 
+Separate deliberate concealment, a disputed interpretation and [errors made by the collecting authority](../accountability-and-correction/collecting-the-right-amount.md). If records from a second payer can resolve a discrepancy, it may be cheaper to show both entries to the taxpayer than to demand a second full return.
+
 Concealing a sale or inventing an expense can be evasion. Arranging a transaction around a difference in rates can change the bill without concealing anything. Whether the arrangement is accepted depends on the applicable rules. The tax gap estimates the difference between what should have been paid under the rules and what the authority collected. [HM Revenue and Customs' illustrative breakdown for 2024 to 2025](https://www.gov.uk/government/statistics/measuring-tax-gaps/7-tax-gaps-illustrative-tax-gap-by-behaviour) attributed 16% of the UK gap to error, 10% to non-payment and 1% to avoidance under its definition. The classifications involve judgement and can change as information improves.
 
 Simplifying a return could prevent some mistakes. It cannot recover all debts from firms that have closed. Changing a rule that expressly permits a deduction can raise revenue even if every firm followed the old rule. Estimate what each reform could collect after costs separately from the size of the gap.

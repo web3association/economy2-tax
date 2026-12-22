@@ -8,6 +8,8 @@ Cut the tax doing most damage among those the budget can already afford to repla
 
 ## Reconstruct the first stage
 
+Begin with the [five ways of funding the same services](../designing-a-better-tax-mix/comparing-complete-tax-systems.md). Give each the same access to better administration and the same fall in taxable pay. Model [the interval before public costs fall](../designing-a-better-tax-mix/when-pay-falls-before-costs.md) explicitly. If the model omits a lost benefit or assumes instant access to a replacement provider, ask whose experience disappears from the calculation.
+
 In [the £100 billion example](../designing-a-better-tax-mix/a-worked-tax-shift.md), Plan B raises £6 billion more on sites. The reductions in transfer and building taxes cost £3 billion. Allow £0.3 billion for delayed collection, £0.2 billion for administration and £1 billion for households. That leaves £1.5 billion for a contribution cut.
 
 Delay the new valuations by a year. Keep the old site, building and transfer taxes for that year. Even if new support and administration can wait, starting the contribution cut alone leaves £1.5 billion to finance. If administration must start now, the gap becomes £1.7 billion. A forecast showing that a later year balances cannot pay today's bill.

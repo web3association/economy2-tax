@@ -4,7 +4,7 @@ description: "How a clinic could raise £1,000, who might lose access and what h
 
 # A simple worked example
 
-A town needs an extra £1,000 each year to keep its clinic open on Saturdays. Compare three taxes, then consider charging patients. The figures are illustrative. Assume the town can collect each bill without extra expense for now.
+The family moving near the school needs a Saturday appointment. One parent works at the clinic and could take an extra shift. The town needs another £1,000 each year to open on Saturdays. Compare three taxes, then consider charging patients. The figures are illustrative. Assume the town can collect each bill without extra expense for now.
 
 | Proposal | If nothing changes | What could change? |
 | --- | --- | --- |
@@ -33,5 +33,7 @@ If comparable rents justify the site bills, prefer them where losing shifts coul
 Now suppose checking site values and hearing appeals would cost an extra £80 each year, while the town could collect through the existing payroll at no extra cost. Only £920 reaches the clinic under the site plan. If the town can staff the clinic and the lost shifts are less valuable than the cost of replacing that £80, payroll can be the better choice. If neither option can keep the clinic open, identify another source or change the proposal.
 
 Choose [tobacco duty](../corrective-and-natural-resource-taxes/tobacco-duties-and-smoking.md) on its own merits. If the clinic still needs £200, that gap alone gives no reason to increase the duty. If the town lacks the spare £100 or cannot measure site rent fairly, compare [other ways to fill the gap](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) before it promises Saturday opening.
+
+If the family can spare only £8 today, even a refundable £10 booking fee can keep them away. Compare a reminder or [a way to release an unused place](../public-service-fees-and-responsible-use/preventing-excessive-use.md). A builder applying to register a company is a different case. A fee for checking the details can let everyone, including the school, search for free.
 
 The [larger example](../designing-a-better-tax-mix/a-worked-tax-shift.md) adds collection costs, support for households and a national government that could lose revenue while the town gains. Follow [the same country through a downturn](../designing-a-better-tax-mix/a-national-budget.md) to see which services it can keep paying for.

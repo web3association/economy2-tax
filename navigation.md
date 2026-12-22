@@ -7,9 +7,9 @@
 ## Introduction
 
 * [The argument in brief](content/introduction/the-argument-in-brief.md)
-* [The five core taxes and who is responsible for them](content/introduction/the-five-core-taxes.md)
 * [A simple worked example](content/introduction/a-simple-worked-example.md)
 * [Common questions](content/introduction/common-questions.md)
+* [The five core taxes and who is responsible for them](content/introduction/the-five-core-taxes.md)
 
 ## The main types of tax
 
@@ -23,17 +23,11 @@
 * [Taxes on spending: VAT and sales taxes](content/the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes.md)
 * [Taxes on property and transactions](content/the-main-types-of-tax/taxes-on-property-and-transactions.md)
 * [Taxes on wealth, inheritance and gifts](content/the-main-types-of-tax/taxes-on-wealth-inheritance-and-gifts.md)
+* [Should we tax payments or financial trades?](content/the-main-types-of-tax/taxes-on-payments-and-trades.md)
 * [Tariffs and excise duties](content/the-main-types-of-tax/tariffs-and-excise-duties.md)
 * [Taxes at a glance](content/the-main-types-of-tax/taxes-at-a-glance.md)
 
-## Public service fees and responsible use
-
-* [When should a public service charge a fee?](content/public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md)
-* [What should it cost to register a company?](content/public-service-fees-and-responsible-use/company-registration-and-annual-fees.md)
-* [How can public services prevent excessive use?](content/public-service-fees-and-responsible-use/preventing-excessive-use.md)
-* [What can service fees reliably fund?](content/public-service-fees-and-responsible-use/what-can-service-fees-fund.md)
-
-## Problems with distortionary taxes
+## Keeping, repairing or replacing a tax
 
 * [How taxes discourage what we want more of](content/problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of.md)
 * [Which distortions matter most](content/problems-with-distortionary-taxes/which-distortions-matter-most.md)
@@ -68,15 +62,27 @@
 * [A workshop changes hands](content/tax-and-ownership/a-workshop-changes-hands.md)
 * [When can taxes on profits and gains fall?](content/tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md)
 
+## Public service fees and responsible use
+
+* [When should a public service charge a fee?](content/public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md)
+* [What should it cost to register a company?](content/public-service-fees-and-responsible-use/company-registration-and-annual-fees.md)
+* [How can public services prevent excessive use?](content/public-service-fees-and-responsible-use/preventing-excessive-use.md)
+* [What can service fees reliably fund?](content/public-service-fees-and-responsible-use/what-can-service-fees-fund.md)
+
 ## Designing a better tax mix
 
 * [The long-term goal: replacing harmful taxes](content/designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md)
+* [How much should we collect when services are paid for?](content/designing-a-better-tax-mix/how-much-should-we-collect.md)
 * [What if regions cannot fund the same services?](content/designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md)
 * [Which tax should cover a lasting gap?](content/designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md)
 * [Keeping the system fair to low incomes](content/designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md)
 * [A gradual transition and keeping it accountable](content/designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md)
 * [A worked tax shift](content/designing-a-better-tax-mix/a-worked-tax-shift.md)
+* [Will the cut survive a revaluation?](content/designing-a-better-tax-mix/after-the-first-revaluation.md)
+* [Which tax system would you choose?](content/designing-a-better-tax-mix/comparing-complete-tax-systems.md)
+* [Can the same households afford each plan?](content/designing-a-better-tax-mix/the-same-households-under-each-plan.md)
 * [A national budget from start to finish](content/designing-a-better-tax-mix/a-national-budget.md)
+* [What if pay falls before services get cheaper?](content/designing-a-better-tax-mix/when-pay-falls-before-costs.md)
 * [How far could US site rents replace taxes?](content/designing-a-better-tax-mix/a-us-revenue-check.md)
 
 ## Superintelligence
@@ -88,6 +94,11 @@
 * [Which rates should track changing conditions?](content/superintelligence-and-tax/land-resources-and-harm.md)
 * [When may a rate change automatically?](content/superintelligence-and-tax/automatic-rate-changes.md)
 * [Who corrects an automated tax mistake?](content/superintelligence-and-tax/correcting-assessments.md)
+
+## Accountability and correction
+
+* [How can I check my bill?](content/accountability-and-correction/reading-and-challenging-a-bill.md)
+* [Who should collect the tax?](content/accountability-and-correction/collecting-the-right-amount.md)
 
 ## Evidence and open questions
 

@@ -14,6 +14,20 @@ Now let the same users settle directly in a currency of their choice. If coin ho
 
 If users only need a short reservation of computing capacity, compare charging for actual use, selling subscriptions and making providers post security against failure. The network may need no coin. A fee for using scarce capacity can also complement a holding charge where the coin has both roles. As with [a public register](../public-service-fees-and-responsible-use/preventing-excessive-use.md), a paying user can still occupy the whole queue. Give other users a turn. If usage fees cover half the cost of maintenance, allow for that income before drawing on the network treasury.
 
+## Which way of paying for the same work is cheapest?
+
+Suppose a network needs £120,000 a year to keep its record available. It has 10,000 users, six million transfers and an average of £12 million worth of coins. Assume constant prices and no collection costs at first.
+
+| Method | Price if use stays unchanged | What if users adjust? |
+| --- | --- | --- |
+| Subscription | £12 per user | Losing 2,000 users leaves £24,000 to find |
+| Transfer fee | 2p per transfer | Combining payments into four million transfers leaves £40,000 to find |
+| Annual holding charge | 1% of balances | A quarter fall in what the coins buy leaves £30,000 to find at the same supply |
+
+A person holding £20 and making ten transfers a year pays 20p under either variable charge. A business holding £100,000 and making 1,000 transfers pays £1,000 or £20. Ask whether the work is driven by access, the number of transfers or something else. A subscription may suit members with similar needs. Fee waivers can preserve light use. Price congestion separately where it arises. A holding charge needs its own case about passive ownership even if it balances the budget.
+
+If the network can process ordinary currency directly, include the cost of that service and the new reliance on its provider. If users can leave only by losing their trading history, they may have little real choice over any charge. Publish who receives the fees, whether a new operator can compete and [how the rule can be challenged or suspended](../superintelligence-and-tax/automatic-rate-changes.md).
+
 ## What determines the burden?
 
 Take an owner with 40% of a fixed supply. If the network collects 1% from every holder and spends the proceeds with others, the owner retains 39.6% of the total after a year. Returning 40% of receipts to that owner restores the full 40%. Proportionately cancelling every holder's coins also leaves the owner with 40% and funds no work.

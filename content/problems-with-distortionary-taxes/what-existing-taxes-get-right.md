@@ -23,6 +23,8 @@ Suppose revaluation plus a simple exemption for new rooms costs £40,000 a year.
 
 If the extra work enables ten additional renovations worth £4,000 each after costs, those gains alone fall £10,000 short of paying for the extra administration. At 15 renovations the gains exceed it by £10,000. Include residents' time, mistaken bills and how much of the location value each design shares before deciding. If the exemption already protects every worthwhile project, improved incentives to renovate can no longer justify the extra cost.
 
+The [comparison of five complete budgets](../designing-a-better-tax-mix/comparing-complete-tax-systems.md) puts prices on the smaller repair, an alternative based on consumption and two shifts towards site rents. A country can use elements of each. Count a saving from a simpler return only once, even if every proposal includes it.
+
 ## What happens when earnings collapse?
 
 A household loses £100 of gross pay. At a marginal income tax rate of 20%, its tax falls £20 and disposable income falls £80. If a fixed site charge has replaced that tax, the same loss can cut disposable income by £100 unless support adjusts. The [OECD comparison of automatic stabilisers](https://www.oecd.org/en/publications/how-effective-are-automatic-fiscal-stabilisers-in-the-oecd-countries_f1fb9d6a-en.html) examines how taxes and benefits cushion shocks.

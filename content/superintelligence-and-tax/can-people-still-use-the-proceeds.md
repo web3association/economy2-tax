@@ -60,31 +60,8 @@ Restore [a charge on money](../non-distortionary-taxes/holding-charges-on-money.
 
 ## Could the country live on charges for land, resources and harm?
 
-Start again from the [long-term national budget](../designing-a-better-tax-mix/a-national-budget.md). Keep the same population, purchasing power and service standards. Ask how far costs would have to fall for the country to give up every other receipt. This is a test of the limit, separate from the four scenarios above.
-
-The long-term column has £32 billion from sites after costs and deferrals, £6 billion from resources and £7 billion from harm. That makes £45 billion. Of the £6 billion, £2 billion a year comes from a fund built up from past extraction receipts. Leave the fund's capital intact. Set receipts from money, public service fees and all other taxes to zero. Assume any collection savings are already included in the new costs.
-
-Which costs can fall while people still receive what they were promised? The towns spend £25 billion on schools and local services. The country spends £25 billion on health and care and £15 billion on other services and administration. That makes £65 billion whose cost of provision could fall. Treat all £30 billion of pensions and social insurance as payments due to households. Protect the £5 billion of debt interest and the extra £1 billion of household support too. Faster administration leaves those £36 billion of payments due.
-
-| Savings on the £65 billion | Cost of providing services | Payments protected | Total needed | Gap at £45 billion | Gap at £35 billion |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| None | 65 | 36 | 101 | 56 | 66 |
-| Half | 32.5 | 36 | 68.5 | 23.5 | 33.5 |
-| Four fifths | 13 | 36 | 49 | 4 | 14 |
-| All | 0 | 36 | 36 | 9 spare | 1 |
-
-All amounts are illustrative annual billions of pounds. With £45 billion coming in, the authorities have £9 billion left to deliver £65 billion worth of services. Holding standards constant requires a saving of £56 billion, about 86.2%. If households need another £5 billion after losing earnings, even a four-fifths saving leaves a £9 billion gap.
-
-The weaker receipts of £27 billion from sites, £4 billion from resources and £4 billion from harm give the £35 billion column. Even if every service could be provided free, receipts would fall £1 billion short. With just the original £13 billion from resources and harm the minimum gap rises to £23 billion.
-
-**Would it matter if some insurance benefits were services?** Suppose £5 billion of the £30 billion pays for care provided directly, separate from the health and care budget. Keep that care available and reduce its cost at the same rate as other services. Now £70 billion can become cheaper and £31 billion remains payable. An 80% saving leaves £14 billion of costs plus £31 billion of payments. The £45 billion budget balances. With £35 billion the required saving is £66 billion, about 94.3% of £70 billion. Check what the insurance scheme actually owes before relying on either result.
-
-Identify which obligations end, which services people can obtain directly and who pays for scarce materials, repairs and the next generation of equipment. Transferring a cost to households can make the budget smaller while leaving the same work to do.
+With £45 billion from those three sources and £36 billion of protected payments, only £9 billion remains to provide services that used to cost £65 billion. [The full calculation](../designing-a-better-tax-mix/when-pay-falls-before-costs.md#could-the-country-live-on-charges-for-land-resources-and-harm) separates the cost of doing the work from what people are owed. It applies even when every payment works.
 
 ## What if success removes the receipts?
 
-Cheaper construction could raise rents near a busy station. Cheap remote services could lower them in an office district. If pollution falls to zero, a charge on it raises nothing. The [OECD's analysis of fuel taxation](https://www.oecd.org/en/publications/net-zero_da477dda-en/full-report/component-12.html) describes how more efficient vehicles and a change in technology can erode receipts. It illustrates the direction of one effect. It supplies none of the figures in this example.
-
-Set environmental limits and charges by damage and scarcity. Never preserve damage to protect the revenue. A higher site bill also needs actual rental value to support it. Re-estimate all three receipts together with the service bill. A public site can provide free premises or earn rent from another user. Count the benefit once.
-
-Remove broader taxes in stages as lasting savings reach the authorities responsible for the work. Check how poorer places will finance [common standards](../designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md), which other protections a tax provided and how a bad year will be financed. Where the balance fails, retain the least costly [combination of additional sources](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md). If the £9 billion surplus in the table materialises, review each remaining charge. Keep the lowest rates still needed to share site and resource values, protect supplies and prevent harm. Use the surplus they generate for other public goods or services. If pollution stops permanently, collecting that £7 billion is no longer possible. If it stops only because the charge remains in force, keep the rule while budgeting for zero receipts.
+When a new process eliminates pollution, receipts from it can disappear too. Keep [the deterrent where needed](../designing-a-better-tax-mix/when-pay-falls-before-costs.md#what-if-success-removes-the-receipts) and replace the lost revenue before promising a cut. A more efficient payment system cannot deliver a promise the budget no longer covers.

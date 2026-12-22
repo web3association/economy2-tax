@@ -14,11 +14,19 @@ Did buyers need less money? The [2020 evaluation, page 38](https://www.treasury.
 
 Consider an illustrative A$500,000 house. Saving A$7,500 of duty while paying A$10,000 more for the house raises the combined cost by A$2,500. If the lender finances 90% of the higher price but none of the duty, cash needed at purchase falls by A$6,500. The buyer borrows A$9,000 more. Easier entry can coexist with a higher cost, even before interest and recurring rates.
 
+The [2026–27 ACT Budget Outlook](https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf#page=176) forecasts residential conveyance duty at 9.1% of the territory's own tax revenue, against an average 17% before reform. The share can decline as other receipts grow. This forecast cannot tell us how many households moved because of the change.
+
 A recent buyer can pay much of the old duty and then face higher annual rates. A long-standing owner may face the higher bill without moving at all. Compare cumulative payments for each group, concessions, prices and service funding. An announced end date is no measure of how much duty has actually been replaced.
 
 ## Denmark and Pennsylvania
 
 [A Danish study](https://dors.dk/oevrige-publikationer/faglige-indlaeg/land-tax-changes-and-full-capitalisation) used local tax changes associated with the 2007 reform. Under plausible assumptions about discount rates the estimates were consistent with buyers reducing their bids by the full present value of future land tax changes. This matters for existing owners. It tells us much less about the number of new homes.
+
+[Nielsson, Wroblewski and Yding](https://ckwroblewski.github.io/research/LVT_draft.pdf) studied the same Danish reform. Their main estimates for residential prices were close to zero and precise enough to reject full capitalisation at the discount rates they considered. They also found little change in development or mobility. Under those conditions a buyer can pay almost the old price as well as the higher bill. Any burden on tenants depends on the rental market and the rules governing rents.
+
+Why disagree? Areas with more holiday homes tended to receive larger tax cuts. A change in demand for those homes could then look like a response to tax. The later authors exclude holiday homes and account for their local share. In [Appendix C](https://ckwroblewski.github.io/research/LVT_draft.pdf#page=61) they get much closer to the earlier estimates when they change both choices. Neither comparison determines what would happen under a much larger national shift. Local price trends, comparable sales, changes in services and the dates buyers learnt about the reform all matter.
+
+[Cost the same cut both ways](../designing-a-better-tax-mix/after-the-first-revaluation.md). A large price fall puts recent borrowers and receipts based on selling prices at risk. Little price movement leaves new buyers with more of the cost. Both cases warrant an appeal against bad valuations and a plan for owners with little cash.
 
 [Pennsylvania's split rates](https://www.lincolninst.edu/publications/articles/property-tax-reform-smart-growth/) put heavier charges on land than on buildings. Evidence about construction in Pittsburgh is suggestive. Other investment and local conditions changed too. Check planning consent, credit and demand before attributing a building boom to tax rates.
 

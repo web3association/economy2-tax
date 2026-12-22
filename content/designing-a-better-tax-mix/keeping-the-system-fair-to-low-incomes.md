@@ -6,6 +6,12 @@ description: "How to compare cash payments, deferral, changes in earnings and ac
 
 A low-income household may gain £200 over a year and still miss the rent in March. Check the largest bill before the next payment, the change in spending power over the year and any debt left at the end. A lower national average settles none of them.
 
+## What is the promise?
+
+Protect the ability to meet essential needs before every deadline. Name what the household must be able to obtain locally, including suitable housing, food, heating, care and travel. Price those needs for the people concerned. A household already going without care needs more than protection against a further loss. Publish any remaining reduction in income or wealth separately.
+
+A stronger promise would compensate every low-income household for every loss. It protects commitments made in good faith and can make a change possible. It can also ask a tenant to finance protection of a large inheritance for a neighbour on the same income. Give priority to secure access and reasonable time to adapt. Where a community also promises no loss, specify whether it covers spending power, asset values or both, and fund it explicitly.
+
 ## Start with people who may miss the benefit
 
 | Household | Why a tax cut can miss them | Protection to compare |
@@ -49,6 +55,31 @@ Test a separate way of collecting the money with households who cannot travel or
 ## Does a deferral solve the problem?
 
 Take the [pensioner with a £3,400 gap](a-worked-tax-shift.md). Five such bills deferred at each year end at 3% compound interest leave £18,051.06 immediately after the fifth. The authority needs £17,000 in cash over those five years. Show how interest is set, which claims rank first, how much equity must remain, what happens to a surviving partner and what is owed on sale. Protect someone whose home has too little equity for further borrowing. Delaying a forced sale until year six is a limited achievement.
+
+## Can the country afford the same protection for everyone?
+
+Follow the [households in Plan B](a-worked-tax-shift.md#who-gains-and-who-loses). Start with the full £300 contribution cut for each qualifying worker and the £200 payment for each eligible household. All figures are illustrative. Assume bills arrive after the promised help.
+
+| Household | First year | What changes by the fifth year? |
+| --- | --- | --- |
+| Renter earning qualifying pay | Gains £300 | With unchanged rent, gains £1,500 in all. An extra £25 a month from year two leaves only the first £300. |
+| Worker owning the £120,000 site | Loses £60 after the contribution cut | Loses £300 in all at unchanged bills. At refinancing, another £50 a month of interest would add £600 a year. Compare the rate obtainable without the reform. |
+| Pensioner on the £400,000 site | Defers the £3,400 still owed after support | Has £18,051.06 less equity after five deferrals, before any change in the price of the home |
+| Eligible carer without pay | Gains £200 | Gains £1,000 in all if every payment arrives and other benefits stay unchanged |
+
+A rent rise here is a sensitivity test. Look at comparable tenancies, new supply and the renewal date before attributing any increase to tax. A pensioner who can stay today may still leave a surviving partner facing collection. Check when the debt can be called in and what happens if the next buyer offers less. Record separately who used the Saturday clinic, who lost hours of care and who could reach the school. A national average cost per pupil cannot stand in for the value to each household.
+
+At £3,400 each the national provision of £300 million for new deferrals covers 88,235 such pensioners a year if nobody else defers. For 100,000 it takes £340 million. Five years of new principal require £1.7 billion before repayments and financing costs. Replacing the deferrals with grants has the same immediate cash cost and removes the future claim. If all the extra £40 million comes out of the £1.5 billion contribution cut, £1.46 billion remains. On £75 billion of qualifying pay that reduces the saving on £15,000 from £300 to £292.
+
+Run the household comparison again. The worker now loses £68. The renter facing a £300 rent rise loses £8 that year. If 100,000 low-income workers each need £68 and 100,000 renters each need £8 to meet a no-loss promise, those payments cost another £7.6 million. Funding these payments by shrinking the same cut again creates another round of claims. Taking £7.6 million from higher earners outside the guarantee would avoid that further loss to claimants.
+
+What if the cut itself has to pay? The 200,000 people being compensated account for £3 billion of the £75 billion qualifying pay. At every smaller cut they lose 4p of each pound withheld, all of which must be returned under this promise. Only 96p funds the existing shortfalls. Divide £7.6 million by 0.96. Withholding about £7.917 million more makes the final saving on £15,000 about £290.42. The two payments are now about £69.58 and £9.58. This works only while the same people qualify. [Compare the same families under the other four budgets](the-same-households-under-each-plan.md) before relying on a single remedy.
+
+## Should everyone get an equal share?
+
+An equal payment recognises a common claim to shared wealth and gives people discretion over how to spend it. With the same £1 billion, ten million eligible households would get £100 instead of five million receiving £200. A family £180 short could still miss the rent. Compare a universal £80 with a further £100 each for two million households at greatest risk. Together they cost £1 billion before administration. Check the date of payment, errors at the boundary and what remains for those who narrowly miss the supplement.
+
+[Alaska's 2024 payment](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief) combined a $1,403.83 dividend with $298.17 of one-off energy support for eligible applicants. Distinguish a recurring entitlement from temporary help even when both arrive together. Where the aim is access to a service with scarce places, compare paying people with supplying more places. Budget agreed income support before allocating any surplus to other public goods or services.
 
 ## Who should provide support?
 
