@@ -1,64 +1,59 @@
 ---
-description: >-
-  How to keep the whole package fair as income tax is phased out: dividends,
-  rebates, deferral and support.
+description: "How to compare cash payments, deferral, changes in earnings and access to essentials for households with little spare income."
 ---
 
 # Keeping the system fair to low incomes
 
-Each part of the proposed mix falls on different people. Land and money charges fall mostly on people with large holdings. Corrective taxes and VAT fall more heavily, as a share of income, on low-income households. Fairness has to be judged across the whole package, and the package designed so that low-income households do not lose at any stage.
+A low-income household may gain £200 over a year and still miss the rent in March. Check the largest bill before the next payment, the change in spending power over the year and any debt left at the end. A lower national average settles none of them.
 
-## Who bears each part
+## Start with people who may miss the benefit
 
-| Tax                          | Who bears it most                        | Risk for low incomes                                                                       |
-| ---------------------------- | ---------------------------------------- | ------------------------------------------------------------------------------------------ |
-| Land value tax               | Landowners, especially of valuable sites | Owners with valuable homes and low cash incomes                                            |
-| Holding charge on money      | Holders of large idle balances           | Small for working balances spent within weeks; the deposit can be funded from the dividend |
-| Corrective taxes             | Consumers of taxed products              | A larger share of low incomes                                                              |
-| VAT                          | Consumers                                | A larger share of low incomes                                                              |
-| Income tax, while it remains | Earners, progressively                   | Low, if allowances are generous                                                            |
+| Household | Why a tax cut can miss them | Protection to compare |
+| --- | --- | --- |
+| No taxable earnings | A personal allowance cannot increase take-home pay | Advance cash, a refundable credit or direct access to the service |
+| Parent offered an extra shift | Withdrawal of help and childcare can absorb extra pay | Smoother withdrawal, childcare or lower charges on the shift |
+| Tenant with high heating needs | Insulation depends on the landlord | A needs-based supplement and a funded improvement, with protection at renewal |
+| Owner with little income | A site bill arrives before a sale | Instalments, limited deferral or a grant for hardship |
+| New arrival, informal worker or carer | Records may be absent, wrong or out of date | Provisional payment, assisted application and [effective correction](../superintelligence-and-tax/correcting-assessments.md) |
 
-## Tools for keeping the package fair
+A payment to all residents avoids a means test and can reach someone whose income has just fallen. A targeted payment can buy more help for the same budget. Compare who actually receives it, what happens at the eligibility boundary and what repayment is demanded if an estimate is wrong. Allow a person to report a change before the next billing cycle.
 
-1. **Cut taxes on low earnings first.** Raising the personal allowance before cutting rates helps low earners soonest.
-2. **Pay a dividend.** Part of land and resource revenue can be returned as a payment to every resident of the region that raises it. It is equal within the region but need not be the same across the nation: a region whose community has made its land more valuable can pay a higher dividend. Thomas Paine proposed a ground-rent dividend in 1797, and Alaska has paid an annual dividend from oil revenue since 1982, to Alaska's residents only. A nation can also choose to add a small equal dividend for every resident from the money tax. The dividend can be paid first into each person's [public-services deposit](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) until it reaches the minimum, so nobody needs savings to meet it.
-3. **Rebate corrective taxes.** A rebate returns part of the revenue as a fixed payment, such as a tax credit or a top-up to the dividend, that does not depend on how much of the taxed product a household buys. Each purchase still carries the full tax, so the reason to cut down remains. Low-income households as a group get back roughly what they pay, and those who cut down come out ahead. See [how rebates work](keeping-the-system-fair-to-low-incomes.md#how-rebates-work).
-4. **Defer for the asset-rich and cash-poor.** Owners with valuable homes and low incomes, often retired, can defer the land charge. The unpaid amount accrues against the property, with interest at a published rate, and is settled when the property is sold or passes on. Eligibility and the treatment of heirs are set out in advance.
-5. **Pair corrective taxes with support.** Free help to stop smoking and access to healthier products give people a way to avoid the tax rather than pay it.
+Suppose a town has £100,000 and 1,000 households, 200 of whom need £300 before winter. Ignoring delivery costs, £100 for everyone leaves all 200 short. Spending £10,000 checking eligibility and paying £300 to 200 households costs £70,000. If 40 of those payments reach the wrong families, £12,000 of the remaining £30,000 would cover the 40 missed households. It helps only if the town can find and pay them in time. Where identification fails, compare a heating allowance available at the point of supply, including tenants whose landlord holds the account.
 
-## Who provides support
+## What if the fee is small but due today?
 
-Most support for people on low incomes, and for people who are unemployed or disabled, is provided by regions through their own support structures and funded from land value tax. Each region decides how generous that support is. A nation can add a small national minimum funded by the money tax, but it does not have to, so support can differ from one region to another. The tools on this page apply within each region. See [sharing between regions](../introduction/the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee).
+A £10 [registration fee](../public-service-fees-and-responsible-use/company-registration-and-annual-fees.md) can be a barrier to someone with £8 available and a deadline for a first contract. A £10 credit next month leaves today's £2 shortfall. Make assistance available when the person applies. Defer the bill if timing alone is the problem. Where repayment would displace essentials, waive it and budget for the lost receipt.
+
+Count the cost of travelling, producing evidence and waiting for a decision. Keep emergency help and a workable way to challenge an official error available without advance payment. Ask who never applied as well as who received a waiver.
 
 ## How rebates work
 
-A rebate pays part of a tax's revenue back to households as a fixed sum: a tax credit, a cash payment or a top-up to the dividend. The amount does not depend on how much of the taxed product the household buys, and that is what keeps the tax working. Every purchase still carries the full tax, so each extra unit still costs more, while the household's income is topped back up.
+Suppose a carbon charge adds £300 a year to heating and travel for a typical household. Give each eligible household £300 in advance, independent of what it buys. The table isolates the charge and the payment. It holds spending on energy before tax fixed to show that effect.
 
-**Example.** Suppose a carbon tax adds £300 a year to a low-income household's heating and fuel, and every low-income household receives a rebate of £300 a year.
+| Household | Added cost | Payment | Cash change |
+| --- | ---: | ---: | ---: |
+| Original use | £300 | £300 | £0 |
+| Cuts use by a third at no other cost | £200 | £300 | Gains £100 |
+| Needs twice as much heat and travel | £600 | £300 | Loses £300 |
 
-| Household                                         | Tax paid | Rebate | Net effect      |
-| ------------------------------------------------- | -------- | ------ | --------------- |
-| Changes nothing                                   | £300     | £300   | Breaks even     |
-| Insulates and drives less, cutting use by a third | £200     | £300   | £100 better off |
+The first two households together gain £100. Across all three the loss is £200. If the second household needs £180 of insulation to cut usage, it is £80 short in the first year before any saving on the underlying fuel bill. Saving more than £80 on fuel would turn the loss into a gain. Arrange finance for the improvement and check who keeps the lower bills. Base extra help for the third household on unavoidable needs such as disability or distance. Refunding every taxed purchase would remove the reason to conserve.
 
-Switzerland returns about two-thirds of its CO2 levy on heating fuels to every resident in equal shares, through reductions in health insurance premiums: [CHF 64.20 a person in 2024](https://www.bafu.admin.ch/bafu/en/home/topics/climate/reduction-measures/co2-abgabe/co2-abgabe-fuer-privatpersonen.html). British Columbia paid a [climate action tax credit](https://news.gov.bc.ca/releases/2025FIN0014-000280) to lower-income households to offset its carbon tax, until both ended in April 2025.
+For 10,000 households, a fixed £300 payment costs £3 million. Another £300 for 1,000 households with exceptional needs adds £300,000. Fund that addition or change the package. An average rebate is a poor basis for promising that every low-income household will be better off.
 
-Three limits shape how rebates are used:
+## When has an automatic payment reached the family?
 
-1. **They offset the cost for low-income households as a group, not for each heavy user.** A flat rebate goes to smokers and non-smokers alike, so a heavy smoker still pays more than they receive. That is deliberate: a rebate linked to how much someone buys would cancel the tax.
-2. **They suit some taxes better than others.** Rebates fit taxes on things that are hard to cut quickly, such as heating and fuel. For tobacco, alcohol and sugar, support does more: free help to quit, treatment and healthier alternatives, which help low-income households most.
-3. **Money paid as rebates is not spent on services.** Regions decide the balance between rebates and the services that deal with the harm, within the national framework.
+Count how many eligible households can buy the essentials by the due date. Compare that number with the number credited. Someone may be entitled to £200, have £200 showing in an account and still have to borrow the whole sum if the shop cannot accept it. Include people whose account details are in dispute and those who never received a notice.
 
-Rebates can be paid through the dividend or the benefits system, so no new payment system is needed.
+Test a separate way of collecting the money with households who cannot travel or depend on assistance. Budget for [unsettled instructions and replacement payments](../superintelligence-and-tax/can-people-still-use-the-proceeds.md) before relying on a rebate to make a tax increase affordable.
 
-## Progressivity after income tax
+## Does a deferral solve the problem?
 
-Income tax is the main progressive tax today, which is why it is the last of the harmful taxes to go. By the time it is removed, three things do its job:
+Take the [pensioner with a £3,400 gap](a-worked-tax-shift.md). Five such bills deferred at each year end at 3% compound interest leave £18,051.06 immediately after the fifth. The authority needs £17,000 in cash over those five years. Show how interest is set, which claims rank first, how much equity must remain, what happens to a surviving partner and what is owed on sale. Protect someone whose home has too little equity for further borrowing. Delaying a forced sale until year six is a limited achievement.
 
-* **Land and money charges** fall on the holdings that make people wealthy, and grow with them.
-* **The dividend** is worth most, as a share of income, to those with least.
-* **Rebates and support** offset the cost of corrective taxes for low-income households as a group, while each taxed purchase still costs more.
+## Who should provide support?
 
-## Measure the whole package
+A region can choose its own additions and dividend. Cover shared guarantees under an [explicit funding agreement](when-regions-cannot-cover-the-same-services.md). Publish outcomes by income, cash reserves, household size, disability and location, including those who never claimed. Before a bill falls due, make sure households can still obtain essentials and appeal. Where avoiding every loss conflicts with reducing a harmful activity, protect the person and access to alternatives while keeping the price of the next unit meaningful. If the commitment is to leave every low-income household at least as well off, fund a top-up or change the package for anyone still losing. Disclose whose circumstances remain unobserved. Never certify that promise from the average.
 
-Publish the effect of each stage on households at each income level, before and after behaviour changes. A package can include a regressive element, such as a sugar levy, and still be progressive overall if the revenue is used well. The [worked tax shift](a-worked-tax-shift.md) applies this test.
+## Could a tax cut for a sale leave workers worse off?
+
+A seller can accept a lower price while the workers still take on more debt than they can service. Protect pay, pensions and the right to refuse a personal guarantee. A worker losing a job and the savings used for a deposit at the same time can face a larger loss than a diversified investor. Compare the [weak year at the workshop](../tax-and-ownership/a-workshop-changes-hands.md#can-the-team-actually-pay) with gaining a say without a purchase.

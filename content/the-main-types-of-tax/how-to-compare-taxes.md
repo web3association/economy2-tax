@@ -1,5 +1,5 @@
 ---
-description: Base, rate and incidence, and the four questions asked of every tax.
+description: Base, rate and incidence, and the five questions asked of every tax.
 ---
 
 # How to compare taxes
@@ -8,37 +8,34 @@ Every tax has a base, a rate and an incidence. Comparing taxes means asking the 
 
 ## Base and rate
 
-The **base** is what is taxed: earnings, profits, sales, property, a product or an activity. The **rate** is the charge per unit of base. Revenue is the rate multiplied by the base, but the base often shrinks when the rate rises, because people work, buy or invest less. A tax whose base does not respond is a more reliable source of revenue.
+The **base** is the amount subject to tax. A **rate** of 10% on £1,000 of taxable earnings produces a £100 bill. Add the amounts for each rate band and deduct credits. Revenue depends on what people actually earn, spend or hold and whether the bills can be collected. A physically fixed supply of sites can have a changing rental value.
 
-The **average rate** is the total tax divided by the total base. The **marginal rate** is the tax on the next pound earned or spent. Decisions about whether to work an extra hour or make an extra investment depend on the marginal rate.
+An **average rate** divides the total bill by a stated amount, such as all earnings before an allowance. The **marginal rate** is the tax on the next pound earned or spent. Decisions about whether to work an extra hour or make an extra investment depend on the marginal rate.
 
-**Example: income tax.** Take someone in the UK earning £40,000 a year.
+Suppose a worker earns £40,000. In this illustrative schedule the first £12,570 is tax free and the remainder is taxed at 20%. The taxable amount is £27,430, tax is £5,486 and the average rate on earnings is about 13.7%. Dividing the same bill by £27,430 gives 20%, the rate on the taxable portion. Of the next £100 earned, £20 goes in income tax. At a rate of 25% the original bill would instead be £6,857.50 if earnings stayed fixed.
 
-* **Base:** their income of £40,000.
-* **Rate:** 0 per cent on the first £12,570, the personal allowance, and 20 per cent on income above it, up to £50,270.
-* **Tax:** 20 per cent of the £27,430 above the allowance, which is £5,486.
-* **Average rate:** £5,486 divided by £40,000, which is 13.7 per cent.
-* **Marginal rate:** 20 per cent. Of the next £100 they earn, £20 goes in tax, and this is the rate that matters when they decide whether to work extra hours.
-
-If the 20 per cent rate rose to 25 per cent, their tax would rise to £6,858 only if they still earned £40,000. If they worked fewer hours in response, the base would shrink and revenue would rise by less.
+A worker [losing income support](taxes-on-personal-income.md) as pay rises can keep far less than £80. Someone considering a job needs to compare the entire change in disposable income, including transport and care, with the value of the time the job takes.
 
 ## Who really pays
 
-The person who hands the money to the government is often not the one who bears its cost.
+A £2 tax per sale collected from sellers can raise the buyer's price by £1.50 and reduce the seller's net receipt by 50p. Starting at £10, the buyer pays £11.50 and the seller retains £9.50. The government receives £2. Adding the buyer's and seller's loss to the government's receipts as three separate costs would double count the transfer.
 
-1. A tax drives a wedge between what a buyer pays and what a seller receives.
-2. Each side tries to avoid the cost by changing what it does: buying less, selling less or moving elsewhere.
-3. The side that can least easily change what it does ends up bearing most of the tax.
+Where buyers and sellers compete, the side with fewer alternatives generally bears more. A landlord on a fixed lease, a retailer with a national pricing policy and a firm facing a wage floor have different room to adjust. Try a new contract, a sale and the departure of a competitor. Over time the burden can reach workers, suppliers and future entrants.
 
-Employer payroll contributions show the pattern. Employers pay them, but research such as [Gruber's study of a Chilean reform](https://www.nber.org/papers/w5053) finds that over time they are largely passed on to workers as lower wages. The legal payer and the economic payer differ.
-
-Taxes on long-lasting assets add a further effect. A permanent charge on land is reflected in its price. Whoever owns the land when the charge is announced bears most of the cost, and later buyers pay correspondingly less for it.
+A permanent annual charge can reduce today's asset price. Count the owner's loss in value or the stream of future charges it represents once in the comparison. A future buyer might pay those bills from the saving on the purchase price. [The date of the announcement](../designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md) and access to credit matter.
 
 ## The questions used on every tax page
 
-1. **Revenue:** how much does it raise, and how reliably?
-2. **Incidence:** who bears it, and does that match an idea of [fairness](why-we-tax.md)?
-3. **Behaviour:** what does it discourage, and is that change wanted?
-4. **Administration:** how hard is it to collect, and how easy to avoid?
+1. **Revenue.** How much does it raise, and how reliably?
+2. **Incidence.** Who bears it, and does that fit the chosen idea of [fairness](why-we-tax.md)?
+3. **Behaviour.** What does it discourage, and is that change wanted?
+4. **Administration.** How hard is it to collect and how easy to avoid?
+5. **Control.** After payment, who can still dictate terms, exclude others or pass a privilege to a successor? Compare [taxing a return with changing the underlying right](../tax-and-ownership/who-keeps-the-right-to-decide.md).
 
-The third question carries most of the argument. The activity a tax prevents is a cost on top of the revenue, explained in [how taxes discourage what we want more of](../problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of.md).
+Compare equal net receipts after relief, collection costs and unpaid bills. Include compliance time and the [value of exchanges gained or lost](../problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of.md). Then check spending power, who can challenge a mistake and whether public and household budgets survive the worst month. Repeat for the whole package. If a £100 credit paid by one office reduces support from another by £40, the family gains £60 and the public budget loses £60 before costs. If the £100 arrives a month after support is cut, the family still needs £40 in the meantime.
+
+## What if the tax falls and a fee rises?
+
+A council cuts a levy by £20 for each of 100 businesses. It replaces £2,000 with a £10 fee on each of 200 applications. With unchanged behaviour and no extra collection costs, a firm making no applications gains £20. A firm making five pays £50 and loses £30 overall. A firm making two breaks even.
+
+Check whose applications disappear once the fee applies. Saving a duplicate check can help everyone in the queue. Losing a worthwhile business can cost far more than £10. Compare [the cost of the service and access to it](../public-service-fees-and-responsible-use/what-can-service-fees-fund.md) alongside total public receipts.

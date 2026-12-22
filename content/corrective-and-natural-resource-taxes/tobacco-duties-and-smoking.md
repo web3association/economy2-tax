@@ -1,40 +1,25 @@
 ---
-description: >-
-  The evidence that higher tobacco prices reduce smoking, and how to support
-  people who keep smoking.
+description: "Why a duty can help prevent smoking and how to identify the costs for people who continue."
 ---
 
 # Tobacco duties and smoking
 
-Tobacco is the longest-standing and best-studied corrective tax. The evidence that higher prices reduce smoking is consistent across countries and decades. The [NCI and WHO review of tobacco economics](https://cancercontrol.cancer.gov/brp/tcrb/monographs/monograph-21) concludes that tax and price policy is the single most consistently effective tool for reducing tobacco use.
+A tobacco duty can discourage people from starting and help others who already want to stop. A smoker who continues to buy the same amount can lose money every week. A policy that succeeds on average can leave that household with less for food or heating.
 
-## The costs smoking imposes
+## Why use a duty?
 
-* **On others:** second-hand smoke causes illness in non-smokers, including children.
-* **On shared services:** smoking-related cancer, heart disease and lung disease are treated in publicly funded health systems.
-* **On smokers themselves:** smoking remains a leading cause of preventable death, and most smokers become addicted before adulthood.
+Smoke affects people who have no say over the purchase. Dependence can also make it hard to follow through on a decision to quit. [The National Cancer Institute and World Health Organization review](https://cancercontrol.cancer.gov/brp/tcrb/monographs/monograph-21) finds that higher prices reduce tobacco use, with young people particularly responsive. Evidence on [whether a young person starts smoking](https://cancercontrol.cancer.gov/sites/default/files/2020-08/m21_complete.pdf#page=180) is more mixed. Fewer cigarettes sold to young people can also mean that existing smokers buy less or stop. [WHO guidance on tobacco taxes](https://www.who.int/europe/health-topics/tobacco/promoting-taxation-on-tobacco-products) gives a benchmark for comparing systems. The same tax share can still leave cigarettes much more affordable in one country than another.
 
-## What the evidence shows
+Smoke-free spaces protect others more directly. They leave the incentive to start smoking elsewhere largely intact. Use both measures where those problems persist, alongside accessible help to quit. Protect people's access to that help even as duty revenue falls.
 
-The NCI and WHO review finds that:
+## Who pays after a rise?
 
-* A 10 per cent rise in cigarette prices reduces tobacco use by roughly 2.5–5 per cent in most countries.
-* Young people and people on low incomes respond more strongly to price than others.
-* Higher prices both encourage smokers to quit and deter young people from starting.
+If the price rises by £1 a pack, someone still buying four packs a week spends an extra £208 over 52 weeks. A household on £200 a week loses 2% of its income. Someone who quits no longer pays any of the duty. Counting only one household misses part of the result.
 
-The [WHO recommends](https://www.who.int/europe/health-topics/tobacco/promoting-taxation-on-tobacco-products) that taxes make up at least 75 per cent of the retail price of cigarettes.
+Track the prices people actually pay, including cheaper brands and rolling tobacco. Compare starting, quitting and continued use by income and age. An increase in the duty can change producers' margins as well as prices.
 
-## People who keep smoking
+## When to change course
 
-A higher duty is a heavier burden on those who do not quit, and among them heavily addicted smokers on low incomes pay the most as a share of their income. Two features of good design address this:
+A fall in duty-paid sales can reflect purchases across a border or an illicit supply. Compare sales with surveys of use and evidence about supply chains. The NCI and WHO review identifies enforcement and governance as important influences on illicit trade.
 
-1. **Support to quit alongside the tax.** Free stop-smoking services and cheaper, less harmful nicotine products give smokers a realistic way to respond to the price other than paying it.
-2. **Visible use of the revenue.** Funding cessation and prevention from the duty shows that the money serves the purpose the tax claims.
-
-## Smuggling and cross-border sales
-
-High duties create a reason to buy abroad or illegally. The NCI and WHO review finds that the scale of illicit trade depends more on enforcement and governance than on tax levels alone. Tracking systems, licensing and border controls keep the duty effective.
-
-## A shrinking base
-
-As smoking declines, so does tobacco revenue. That is the intended outcome, not a failure, but it means tobacco duty cannot be relied on to fund growing public spending. [Setting the rate and using the revenue](setting-the-rate-and-using-the-revenue.md) discusses how to plan for this.
+Where people switch suppliers and keep smoking, address the source of supply and access to support before raising the rate again. Where consumption falls, [plan separately for continuing treatment](setting-the-rate-and-using-the-revenue.md).

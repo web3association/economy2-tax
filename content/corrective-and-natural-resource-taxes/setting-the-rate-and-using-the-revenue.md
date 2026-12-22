@@ -1,51 +1,38 @@
 ---
-description: >-
-  Setting corrective rates by harm, revenue that rises and falls with use, and
-  linking it to the services that deal with the harm.
+description: "How to price the next unit of harm and fund treatment when receipts and the need for care move in different directions."
 ---
 
 # Setting the rate and using the revenue
 
-A corrective tax is set to reduce harm, not to hit a revenue target. Its revenue then rises and falls with use of the taxed product, which makes it well matched to funding the services that deal with that harm.
+Set a charge by the harm that a change in behaviour could prevent. Fund treatment by the care people need. The two can move in opposite directions.
 
-## Set the rate by the harm
+## Choosing and revising a rate
 
-**Charge in proportion to the harm.** The ideal rate equals the cost each unit imposes on others, plus an allowance for addiction where people cannot easily act on their own interests. Estimates are uncertain, so rates are usually set in steps and reviewed against results.
+1. Estimate the extra harm at the level of use expected after the change. Allow for existing taxes, permits and restrictions that already affect that decision.
+2. Choose a measure close to the cause, such as emissions, alcohol content or time on a crowded road. Check how easily people can switch to something equally harmful.
+3. Compare the gain from the next increase with the cost to households still exposed, including those with few choices. Make a separate case for intervening to protect people from their own choices.
+4. Publish what would lead to a rise, a reduction, a different base or a binding limit. Indexing a cash duty to prices preserves its real amount. Keeping it in line with rising incomes makes a different choice about affordability.
 
-**Tax what causes the harm.** Alcohol by strength, drinks by sugar content and fuel by carbon content target the harm more precisely than a charge on volume or price.
+A public decision can authorise a [scheduled adjustment](../superintelligence-and-tax/automatic-rate-changes.md) within stated limits. Worsening budget figures alone give no reason to raise a corrective rate.
 
-**Keep the rate up to date.** A duty fixed in cash terms loses value to inflation each year. Linking it to prices or incomes keeps the signal steady.
+Suppose £3 per unit of discharge is enough to make a cleaner process pay and £2 is not. Before choosing £3, check intermediate rates and other suppliers. If £2.40 has the same effect on every relevant decision, including whether to invest in still cleaner equipment, the extra 60p needs its own case. Use the lowest rate that achieves the agreed protection. Keep it even with services fully funded if the discharge would otherwise resume. Retire it if a permanent change in production rules out the harm.
 
-## Revenue that tracks the harm
+## Why receipts can mislead
 
-A corrective tax raises more when more people use the product, and less when fewer do.
+| Period | Taxed units | Duty per unit | Receipts |
+| --- | ---: | ---: | ---: |
+| Before a rise | 100 | £2 | £200 |
+| After the rise | 80 | £3 | £240 |
+| After further changes in use | 40 | £3 | £120 |
 
-1. If many people smoke, more people pay tobacco duty, and more money is available for the healthcare and prevention that smoking makes necessary.
-2. As smoking falls, both the revenue and the need fall together.
-3. The tax therefore adjusts itself to the scale of the problem it pays to address.
+Sales fall in both periods. Receipts rise first and then halve. Illness can appear years after exposure, businesses can reformulate, and the place where a product is sold may have few of the people who need treatment. Even at an unchanged rate, revenue and need can diverge.
 
-The UK soft drinks levy raised much less than first forecast because manufacturers cut sugar, and tobacco revenue falls as smoking declines. That is success, not failure. It does mean corrective revenue is a poor fit for unrelated permanent spending, which belongs on stable bases such as [land](../non-distortionary-taxes/land-value-taxation.md).
+## What should the money pay for?
 
-## Using the revenue
+Give priority to effective prevention, access to alternatives, care and [protection for households](../designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md) facing large unavoidable bills. Cost each commitment. A fixed payment can protect a household while it still saves the whole duty by switching. Put ongoing care in the ordinary service budget and cover it even if receipts fall to zero.
 
-| Use                                            | Strength                                                            | Weakness                                               |
-| ---------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------ |
-| **Linked to services that deal with the harm** | Funding rises and falls with need; shows the tax serves its purpose | Needs a clear link between the product and the service |
-| **Returned to households**                     | Offsets the burden on low incomes; visible                          | Less money for services                                |
-| **General funding**                            | Flexible                                                            | The link between tax and purpose is invisible          |
+Dedicating part of the receipts to a particular service can secure support and make spending visible. It can starve an effective service when sales fall or overfund a poor one when they rise. The [UK commitment to school sport](https://www.gov.uk/government/news/pe-and-sports-premium-doubles-to-320-million) illustrates a spending choice. A levy forecast alone cannot decide the value of school sport. Publish the money raised and the results. Count only dependable uncommitted receipts towards [replacing other taxes](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md). Once those changes and commitments are covered, use the surplus for other public goods or services.
 
-The UK initially linked its soft drinks levy to school sport and healthy-eating programmes. British Columbia returned its carbon tax revenue through tax cuts and rebates for lower-income households.
+## Who should decide?
 
-## A balanced approach
-
-Link most of the revenue to the services that deal with the harm: treatment, prevention and support to quit for tobacco and alcohol, and dental and diet programmes for sugar. Use part of it to offset the burden on low-income households. Publish how much is raised and where it goes, as [the transition page](../designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md) describes.
-
-## Who is responsible
-
-Responsibility for a corrective tax is split between levels of government:
-
-* **The national level** decides which products are taxed, sets minimum rates so that purchases do not simply move across local boundaries, and provides formal processes and guidance.
-* **Regional and local governments** decide how the revenue raised in their area is used, and try different ways to support people and reduce the harm. Successful approaches can then spread. They can also add their own levies above the national minimum, as some US cities have with sweetened drinks.
-* **International coordination** is needed where the harm crosses borders, as with carbon.
-
-Duties are usually collected where it is simplest, at import or manufacture, and passed to regions according to where the products are sold. See [the five core taxes](../introduction/the-five-core-taxes.md).
+A city can choose congestion charges around its roads. Where buyers can easily cross a boundary, consider a common duty across the trading area and collection at manufacture or import. Where damage crosses borders, agree the limits and measurement with the other communities affected. Allocate treatment budgets by need and exposure, even when another authority collects the money. [Unequal local budgets](../designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md) may require a separate settlement.

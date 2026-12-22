@@ -1,47 +1,36 @@
 ---
-description: >-
-  Why people whose choices raise the cost of shared services should contribute
-  more, while care stays available according to need.
+description: "Why pooled health costs, harm to other people and the interests of the buyer call for different judgements."
 ---
 
 # Personal choices and the fair funding of public services
 
-Public services are paid for together but used unequally. Some of that inequality comes from bad luck, and some from choices such as smoking, heavy drinking or a diet high in sugar. Corrective taxes ask people whose choices raise the cost of shared services to contribute more towards them, while care remains available to everyone according to need.
+People who never smoke can still breathe someone else's smoke. They can also help pay for treatment through a shared health service. These are different reasons to consider a charge, and they lead to different calculations.
 
-## The argument
+## What is fair to ask people to pay?
 
-1. Health systems and other public services are funded collectively and used according to need.
-2. Some choices raise the chance of needing those services: smoking, heavy drinking and high sugar consumption among them.
-3. When the extra cost is pooled, people who avoid those risks pay part of the cost of those who take them.
-4. A corrective tax collects more from the products linked to higher costs, in proportion to how much of them people consume.
-5. The pooled system then asks more of those whose choices draw on it more, which is fairer to everyone who pays into it.
+Keep treatment available according to need. A health service pools risks deliberately. Treating every difference in expected cost as a debt would also invite charges on a mountaineer, a night worker or a carer who loses sleep.
 
-This applies the [benefit-received and costs-imposed ideas of fairness](../the-main-types-of-tax/why-we-tax.md).
+Start with identifiable harm to other people. If a purchase also adds costs to a pooled service, compare the additional costs with what the purchaser already contributes through existing duties. Explain why charging for that particular risk would improve on sharing it. Take account of dependence, poverty, working conditions and the availability of safer alternatives.
 
-## Care stays available according to need
+## Which costs count?
 
-The tax changes who pays, not who is treated. Nobody is refused care or charged more for it because of how they became ill. Collecting at the point of purchase, rather than at the point of treatment, also means the cost falls when the choice is made, spread across the years of consumption, rather than on people when they are sick.
+| Question | What the answer can tell us |
+| --- | --- |
+| How much care do people with a condition need this year? | How many staff and facilities to provide |
+| How much extra spending does one more purchase cause over time? | Part of the possible public cost of the purchase |
+| Who is injured, loses time or dies earlier? | Harms that a health budget can miss |
+| What would change under a higher duty? | How much harm could be prevented, who still pays and what else they give up |
 
-## Three questions the evidence answers differently
+These numbers cannot simply be added. If a figure for harm already includes the cost of treatment, counting the hospital bill again overstates it.
 
-| Question                                                             | What it measures                                                                                  |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| What does smoking-related illness cost the health service each year? | Treatment of diseases attributable to smoking over a defined period                               |
-| What is the effect on lifetime health spending?                      | Spending on all conditions over a lifetime, allowing for differences in survival                  |
-| What harm does smoking cause beyond the health budget?               | Second-hand smoke, early death and reduced quality of life, including for people who do not smoke |
+Suppose an existing duty covers the expected extra cost to the health service exactly. If smoke still harms other people, the public accounts can balance while the case for prevention remains. Now give those people effective protection through smoke-free premises and suppose no further exposure occurs. The earlier estimate of harm cannot justify charging again for the exposure the rule has prevented. Check separately whether abolishing the duty would change exposure at home or elsewhere.
 
-The answers diverge. Smokers cost health services more each year than non-smokers. Over a lifetime the picture changes, because smokers die younger. Studies by [Barendregt and colleagues](https://pubmed.ncbi.nlm.nih.gov/9321534/) and [van Baal and colleagues](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050029) found lifetime health spending on smokers lower than on people who never smoked. An earlier US study by [Manning and colleagues](https://www.rand.org/pubs/notes/N2941.html) found that smokers roughly paid their way through existing taxes, while drinkers paid only about half of the costs they imposed on others.
+## Why lifetime spending can give a surprising answer
 
-The purely financial version of the argument is therefore strongest for alcohol and weaker for tobacco. The case does not rest on it alone.
+A [Dutch modelling study](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050029) estimated lower lifetime medical spending for smokers than for a healthy comparison group because smokers lived shorter lives. That finding challenges the inference that preventing smoking must save money over a lifetime. Earlier death is itself a serious harm. A longer life can be worth paying for even if it requires more care.
 
-## Why the case still holds
+The extra costs, survival patterns and existing duties in one country cannot settle the rate elsewhere. A [tobacco duty](tobacco-duties-and-smoking.md) can protect people from smoke and help people who want to quit without paying for itself in lower health bills.
 
-**Earlier deaths are not a saving.** Counting the lower lifetime cost of people who die younger as a benefit treats the main harm of smoking as a gain. The purpose of the tax is to prevent those deaths.
+## When the case is weak
 
-**Harm to others is not offset by early death.** Second-hand smoke, drink-driving and alcohol-related violence impose costs on people who made no choice at all.
-
-**Many of the choices are not fully free.** Most smokers start as teenagers and many later want to stop. Marketing, poverty and a lack of healthy alternatives shape diets. Where choice is constrained, the tax should come with support to change: cessation services, reformulation and access to alternatives.
-
-## What follows
-
-The fair-funding argument is strongest in this form: people whose consumption imposes costs on others and on shared services during their lives should contribute towards those costs, and the revenue should help others avoid the same harm. Combined with the evidence that these taxes reduce consumption, it gives corrective taxes a lasting place in the system. [Setting the rate and using the revenue](setting-the-rate-and-using-the-revenue.md) covers how to put this into practice.
+Where adults understand the risk, have a real choice, bear the consequences and impose little extra cost on others, leave the choice with them. Where the strongest concern is dependence, compare support, product rules and protection of children with a higher price. Include what happens to [people who cannot readily switch](regressivity-paternalism-and-other-limits.md) in that comparison.

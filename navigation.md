@@ -18,6 +18,7 @@
 * [Taxes on personal income](content/the-main-types-of-tax/taxes-on-personal-income.md)
 * [Payroll taxes and social insurance contributions](content/the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions.md)
 * [Taxes on company profits](content/the-main-types-of-tax/taxes-on-company-profits.md)
+* [How should platforms and cross-border profits be taxed?](content/the-main-types-of-tax/taxing-platforms-and-cross-border-profits.md)
 * [Taxes on investment income and capital gains](content/the-main-types-of-tax/taxes-on-investment-income-and-capital-gains.md)
 * [Taxes on spending: VAT and sales taxes](content/the-main-types-of-tax/taxes-on-spending-vat-and-sales-taxes.md)
 * [Taxes on property and transactions](content/the-main-types-of-tax/taxes-on-property-and-transactions.md)
@@ -25,14 +26,21 @@
 * [Tariffs and excise duties](content/the-main-types-of-tax/tariffs-and-excise-duties.md)
 * [Taxes at a glance](content/the-main-types-of-tax/taxes-at-a-glance.md)
 
+## Public service fees and responsible use
+
+* [When should a public service charge a fee?](content/public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md)
+* [What should it cost to register a company?](content/public-service-fees-and-responsible-use/company-registration-and-annual-fees.md)
+* [How can public services prevent excessive use?](content/public-service-fees-and-responsible-use/preventing-excessive-use.md)
+* [What can service fees reliably fund?](content/public-service-fees-and-responsible-use/what-can-service-fees-fund.md)
+
 ## Problems with distortionary taxes
 
 * [How taxes discourage what we want more of](content/problems-with-distortionary-taxes/how-taxes-discourage-what-we-want-more-of.md)
 * [Which distortions matter most](content/problems-with-distortionary-taxes/which-distortions-matter-most.md)
 * [Avoidance, complexity and mobile tax bases](content/problems-with-distortionary-taxes/avoidance-complexity-and-mobile-tax-bases.md)
-* [What existing taxes get right, and why adjusting them is not enough](content/problems-with-distortionary-taxes/what-existing-taxes-get-right.md)
+* [When is it better to repair an existing tax?](content/problems-with-distortionary-taxes/what-existing-taxes-get-right.md)
 
-## Non-distortionary taxes
+## Taxes on land, money and network coins
 
 * [What makes a tax non-distortionary](content/non-distortionary-taxes/what-makes-a-tax-non-distortionary.md)
 * [Land value taxation](content/non-distortionary-taxes/land-value-taxation.md)
@@ -53,12 +61,33 @@
 * [Setting the rate and using the revenue](content/corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md)
 * [Regressivity, paternalism and other limits](content/corrective-and-natural-resource-taxes/regressivity-paternalism-and-other-limits.md)
 
+## Tax and ownership
+
+* [Who keeps the right to decide?](content/tax-and-ownership/who-keeps-the-right-to-decide.md)
+* [Alternatives to perpetual ownership](content/tax-and-ownership/alternatives-to-perpetual-ownership.md)
+* [A workshop changes hands](content/tax-and-ownership/a-workshop-changes-hands.md)
+* [When can taxes on profits and gains fall?](content/tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md)
+
 ## Designing a better tax mix
 
 * [The long-term goal: replacing harmful taxes](content/designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md)
+* [What if regions cannot fund the same services?](content/designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md)
+* [Which tax should cover a lasting gap?](content/designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md)
 * [Keeping the system fair to low incomes](content/designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md)
 * [A gradual transition and keeping it accountable](content/designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md)
 * [A worked tax shift](content/designing-a-better-tax-mix/a-worked-tax-shift.md)
+* [A national budget from start to finish](content/designing-a-better-tax-mix/a-national-budget.md)
+* [How far could US site rents replace taxes?](content/designing-a-better-tax-mix/a-us-revenue-check.md)
+
+## Superintelligence
+
+* [Which tax bases withstand superintelligence?](content/superintelligence-and-tax/tax-bases-and-automation.md)
+* [Which taxes could be cut first?](content/superintelligence-and-tax/modelling-a-tax-shift.md)
+* [What can a holding charge reliably fund?](content/superintelligence-and-tax/holding-charge-revenue.md)
+* [What could P = NP change about public funding?](content/superintelligence-and-tax/can-people-still-use-the-proceeds.md)
+* [Which rates should track changing conditions?](content/superintelligence-and-tax/land-resources-and-harm.md)
+* [When may a rate change automatically?](content/superintelligence-and-tax/automatic-rate-changes.md)
+* [Who corrects an automated tax mistake?](content/superintelligence-and-tax/correcting-assessments.md)
 
 ## Evidence and open questions
 

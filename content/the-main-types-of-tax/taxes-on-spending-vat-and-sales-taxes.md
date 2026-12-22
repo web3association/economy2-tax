@@ -1,36 +1,29 @@
 ---
-description: >-
-  How VAT works, why it is hard to evade, and why exemptions are a poor way to
-  help low incomes.
+description: "How VAT credits work, when reduced rates help and how taxing consumption compares with taxing work."
 ---
 
 # Taxes on spending: VAT and sales taxes
 
-Value added tax is the most effective revenue raiser invented in the last century. It raises about a fifth of OECD tax revenue and is hard to evade. Its problems lie in how it is distributed and in the exemptions governments add to it.
+An invoice system can collect a large sum on spending, including spending from existing wealth. VAT supplied [20.5% of tax receipts on average across OECD countries in 2023](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en.html). Whether a broad tax on consumption improves on taxing earnings depends in part on who can obtain compensation.
 
-## How it works
+## Follow a loaf through two invoices
 
-VAT is charged at each stage of production on the value added at that stage. Businesses charge VAT on their sales and reclaim the VAT they paid on their inputs, so the full tax is borne on final sales to consumers. The UK standard rate is 20 per cent, with reduced and zero rates on items such as food, children's clothing and domestic energy.
+Assume a uniform 20% value added tax, full credits and no other inputs. The mill sells flour for £1 plus 20p tax. The baker sells bread for £2 plus 40p, deducts the 20p paid on flour and sends the remaining 20p to the authority. Total VAT is 40p. A retail sales tax collected on the final sale alone could raise the same amount if enforced equally well.
 
-A retail sales tax, used in most US states, is charged only on the final sale.
+| Treatment of the bakery | What becomes of the 20p on flour? |
+| --- | --- |
+| Normal VAT | Credited against the tax on bread |
+| Zero rate | The baker can reclaim it even though sales carry no VAT |
+| Exemption without input credit | The baker bears a 20p input cost to absorb or pass on |
 
-## What it does well
+Invoices can help enforce collection. [Two experiments in Chile](https://www.aeaweb.org/articles?id=10.1257%2Faer.20130393) found that warning firms of extra monitoring changed declarations less where transactions already left records with another firm. The result supports a deterrent effect from the invoice trail. Consumers usually have no input credit to claim. False refunds and unpaid tax on final sales still need attention. A threshold spares small firms reporting costs but can deter a last sale before registration. Compare simple returns and a smooth transition into the system.
 
-* **A broad base raises large sums at a single rate.**
-* **It enforces itself.** Each business has a reason to obtain invoices from its suppliers in order to reclaim tax, which leaves a paper trail.
-* **It does not tax saving.** A pound saved and spent later pays the same VAT as a pound spent now.
-* **It reaches spending from existing wealth**, including by retirees and people living on savings, not only spending from current earnings.
+## What does a higher rate change?
 
-## Its problems
+Someone who earns £120 can buy £100 of goods before tax at the illustrated rate. The same person receiving £100 after a £20 tax on earnings can also buy £100 of untaxed goods. Both bills are £20. One is 20% of a £100 price before VAT. The other is about 16.7% of £120 of earnings. Comparing two headline rates of 20% would give the wrong answer. At an unchanged uniform rate, postponing consumption lets savings earn a return before VAT is paid. A rate rise reaches previously accumulated savings too. A retired household spending them has no current wage tax to cut.
 
-**It takes a larger share of low incomes.** Poorer households spend a larger share of their income, so VAT is a larger share of their income. Measured over a lifetime, or against spending rather than income, it is closer to proportional.
+## Lower rates or direct payments?
 
-**Reduced rates are poorly targeted.** Zero rates on food and energy help poorer households, but richer households spend more on the same goods and receive more of the benefit in cash terms. The [Mirrlees Review](https://ifs.org.uk/books/tax-design) recommended taxing nearly everything at the standard rate and compensating low-income households through benefits instead.
+At full pass-through, a ten percentage point reduction on £1,000 of qualifying purchases saves £100. A household spending £4,000 saves £400. For the same £500, an equal £250 payment could leave the first household £150 ahead of the rate cut. If the first household never receives its payment, the rate cut helps it more. Across households spending £1,000 each, the £250 payment needs to reach more than 40% for the average gain to exceed £100. Even then every missed household loses the full price reduction. A lower price at purchase can reach someone outside the payment system, though sellers may keep part of the cut.
 
-**It still discourages work.** VAT reduces what a wage will buy, so its effect on the reward for work resembles that of income tax.
-
-**It invites fraud and creates thresholds.** Fraud schemes exploit the reclaim system, and businesses below the UK registration threshold of £90,000 often limit their growth to stay under it.
-
-## Assessment
-
-VAT is one of the less damaging ways to raise large sums and a sensible part of any tax mix. Its regressive effect is better offset by targeted rebates or cash support than by exemptions, which narrow the base and push up the standard rate.
+Prefer a broad rate with advance, accessible support where households can reliably be reached. Retain targeted price protection where missed payments would put essentials out of reach and alternatives are worse. Compare actual take-up and prices with [the case for broadening VAT](https://ifs.org.uk/books/9-broadening-vat-base). Where compensation cannot be delivered, [a progressive income tax](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) can be the better way to raise the last pound.

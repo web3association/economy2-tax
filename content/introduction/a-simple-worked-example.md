@@ -1,48 +1,37 @@
 ---
-description: >-
-  The same £1,000 raised from wages, land value and tobacco, and what each one
-  changes.
+description: "How a clinic could raise £1,000, who might lose access and what happens when expected payments fall short."
 ---
 
 # A simple worked example
 
-A town needs an extra £1,000 a year for its health clinic. It can raise the money in three ways. The figures are illustrative, but the pattern holds for real taxes.
+A town needs an extra £1,000 each year to keep its clinic open on Saturdays. Compare three taxes, then consider charging patients. The figures are illustrative. Assume the town can collect each bill without extra expense for now.
 
-## Option 1: a higher tax on wages
+| Proposal | If nothing changes | What could change? |
+| --- | --- | --- |
+| Collect £10 from each of 100 extra shifts | £1,000 | People decline ten shifts, leaving £900 |
+| Collect £100 a year on each of ten equally valuable sites | £1,000 | One owner defers the bill, leaving £900 in cash and a £100 claim |
+| Collect £1 on each of 1,000 packs of cigarettes | £1,000 | Sales fall to 700 packs, leaving £700 |
 
-The town raises its tax on earnings until it collects another £1,000.
+## What has the town gained or lost?
 
-1. Every worker keeps less of each extra hour they work.
-2. Ana is offered a Saturday shift. Before the increase it was just worth her time; after it, the take-home pay is no longer enough, so she turns it down.
-3. The shift does not happen. Ana loses the pay, her employer loses the work and the town collects nothing from it.
+**Shifts.** A worker would gain £8 after travel and childcare. A £10 charge turns that into a £2 loss. If a nurse declines the shift, opening the clinic could also become harder.
 
-The lost shift is a cost on top of the £1,000. Multiplied across many workers and decisions, it is the hidden cost of taxing work.
+**Sites.** An owner who adds a room still pays £100. An owner with little cash can stay if payment is deferred, but owes more when the property is sold. The clinic needs £100 from another source today.
 
-## Option 2: an annual charge on land value
+**Cigarettes.** If people stop smoking, a smaller tax base can accompany a gain in health. If buyers travel to another town, the smaller base tells us little. The clinic still needs staff this Saturday.
 
-The town charges £1,000 a year on the value of its land, excluding buildings. Ben owns an empty plot near the high street.
+## Why not charge patients?
 
-1. The plot's value comes from its location, and the charge does not change the location.
-2. Ben pays the same whether he builds on the plot or leaves it empty, so building is no longer penalised. Leaving it idle now costs money, so using or selling it becomes more attractive.
-3. Ben cannot pass the charge on to future tenants, because what they will pay depends on the location, which is unchanged. Instead, the expected charge lowers the price the plot would sell for.
+A £10 payment for each of 100 appointments also gives £1,000 before collection costs. If 20 people stay away, receipts fall to £800. A shorter queue could hide untreated illness. Protect access to care and compare reminders and easy cancellation for unused bookings. [A company register](../public-service-fees-and-responsible-use/company-registration-and-annual-fees.md) illustrates a service where charging the applicant can make more sense.
 
-No useful activity is lost. If anything, the plot is more likely to be used.
+## Which would you choose?
 
-## Option 3: a higher tax on tobacco
+Suppose the town can spare £100 every year without cutting another service. Add that £100 to each option. The shift and site proposals both reach £1,000. The tobacco duty leaves £200 to find. Patient fees leave £100 to find and 20 appointments unused.
 
-The town raises tobacco duty until it brings in another £1,000.
+If comparable rents justify the site bills, prefer them where losing shifts could leave the clinic without a nurse. Record the deferred debt separately. If it is eventually paid, use the money for other public goods or services once commitments are met.
 
-1. Cigarettes cost more, so some smokers cut down or quit and fewer young people start.
-2. Here the lost activity is the point. Less smoking means less second-hand smoke and fewer smoking-related illnesses for the clinic to treat.
-3. Smokers pay, and those on low incomes pay the largest share of their income. As smoking falls, the revenue falls too.
+Now suppose checking site values and hearing appeals would cost an extra £80 each year, while the town could collect through the existing payroll at no extra cost. Only £920 reaches the clinic under the site plan. If the town can staff the clinic and the lost shifts are less valuable than the cost of replacing that £80, payroll can be the better choice. If neither option can keep the clinic open, identify another source or change the proposal.
 
-## Comparing the three
+Choose [tobacco duty](../corrective-and-natural-resource-taxes/tobacco-duties-and-smoking.md) on its own merits. If the clinic still needs £200, that gap alone gives no reason to increase the duty. If the town lacks the spare £100 or cannot measure site rent fairly, compare [other ways to fill the gap](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) before it promises Saturday opening.
 
-|                        | Wages                     | Land value         | Tobacco                   |
-| ---------------------- | ------------------------- | ------------------ | ------------------------- |
-| Who bears it           | Workers, partly employers | Landowners         | Smokers                   |
-| What it discourages    | Work                      | Leaving sites idle | Smoking                   |
-| Is that change wanted? | No                        | Yes                | Yes                       |
-| Is the revenue stable? | Yes                       | Yes                | It falls as smoking falls |
-
-Real taxes are more complicated. Taxes on wages are spread across millions of decisions, land has to be valued, and tobacco duty raises questions of fairness and addiction. The rest of this documentation takes each of these up, starting with [why we tax](../the-main-types-of-tax/why-we-tax.md) and [how to compare taxes](../the-main-types-of-tax/how-to-compare-taxes.md).
+The [larger example](../designing-a-better-tax-mix/a-worked-tax-shift.md) adds collection costs, support for households and a national government that could lose revenue while the town gains. Follow [the same country through a downturn](../designing-a-better-tax-mix/a-national-budget.md) to see which services it can keep paying for.

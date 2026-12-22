@@ -6,38 +6,34 @@ description: >-
 
 # Tariffs and excise duties
 
-Both are taxes on specific goods. Tariffs fall on imports and are mainly used to protect domestic producers. Excise duties fall on particular products such as fuel, tobacco and alcohol, and are used either to raise revenue or to change behaviour.
+A tariff charges for bringing goods across a border. An excise duty can apply to the same product wherever it was made. A tonne of fuel can cause the same harm whether a local supplier or a foreign competitor sells it. Protecting local jobs and reducing pollution call for different tests.
 
 ## Tariffs
 
-A tariff is a tax on goods when they enter a country. Before income taxes, tariffs were a main source of government revenue. Today they raise little in most rich countries and are used mainly to protect domestic industries or as a bargaining tool in trade disputes.
+If imported parts cost £100 and the tariff is 10%, an importer who pays the bill spends £110. A domestic supplier charging £108 can now win the sale. The importer pays £8 more, while the government receives no tariff on that purchase. Check the cost to firms that need the parts and the value of keeping a supplier close at hand.
 
 **What they do well**
 
-* **Collect easily** at the border.
+* **Concentrate collection.** Where most goods enter through a few ports, a customs service can check large shipments even if small shops keep few records.
 * **Protect particular industries and jobs** from foreign competition, at least in the short term.
 
 **Their problems**
 
-* **Domestic buyers pay.** Studies of the 2018–19 US tariffs found that their cost was passed almost entirely to US importers and consumers.
+* Importers can bear much of the cost initially. [Research on US tariffs](https://www.nber.org/papers/w26396) found a large effect on import prices at the border and more varied changes on shop shelves. A shop can absorb some of the cost through smaller margins.
 * **They raise costs for other domestic firms** that use imported parts and materials.
-* **They invite retaliation**, which harms exporters.
-* **They shift purchases to less efficient suppliers**, so consumers pay more for the same goods.
+* Retaliation by trading partners can cost exporters sales.
+* The switch to a costlier domestic supplier can use labour and materials another firm would have put to better use.
+
+## When could a tariff be worth keeping?
+
+A country may depend on a single foreign source for essential parts. A tariff can make a domestic supplier viable while raising the cost of every repair. Price a reserve, a contract for spare capacity and a second overseas source against the same interruption. Suppose 10,000 parts a year switch to the £108 producer. Buyers pay £80,000 more in all, with no tariff receipts on those parts. A £50,000 standby contract financed from taxes would cost payers less if it guaranteed the same supply when imports failed and raising the funds cost less than the £30,000 difference. A standby plant that needs six months to restart cannot meet a one-week deadline. Check actual labour, storage and equipment costs under each plan. Some of the £8 premium could be profit retained locally.
+
+An emerging industry may learn through production. Require evidence of falling costs and a point at which protection ends. Otherwise incumbent firms can turn a public need into a permanent claim.
+
+Where ports are the only practical collection points, an import duty may sustain essential services. Compare collecting a broad consumption tax on imports and domestic sales, with credit for inputs, as records improve. Replace the tariff when the new source can meet the same commitments. A charge on the carbon in imports has a separate justification only to the extent it reaches emissions left unpriced after comparable domestic and foreign measures.
 
 ## Excise duties
 
-An excise duty is a charge per unit or per value on a specific product: fuel, tobacco, alcohol, sugary drinks or gambling. A small number of producers and importers pay it, which makes it cheap to collect. Excise duties serve two different purposes:
+A duty on tobacco, alcohol or fuel can be collected from relatively few producers or importers. Apply comparable treatment to domestic and imported goods causing the same harm. Tax the closest measurable cause. Litres of fuel may approximate carbon emissions but do little to distinguish a busy urban road from a quiet one.
 
-1. **Revenue.** Demand for these products changes little when prices rise, so the duty raises dependable sums.
-2. **Correction.** The products impose costs on other people and on public services, so the duty adds that cost to the price.
-
-The two purposes pull in opposite directions. A duty that succeeds in cutting consumption raises less over time. A duty set only for revenue may be too low to change behaviour, or charged on products that harm no one but the buyer.
-
-**Their problems**
-
-* **They take a larger share of low incomes**, because poorer households spend a larger share of their income on these products.
-* **High rates encourage cross-border shopping and smuggling.**
-
-## Assessment
-
-Tariffs are a costly way to raise revenue and a blunt way to protect industry. Excise duties are useful when they are designed around the harm a product causes. The [corrective taxes section](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md) develops that use.
+A higher duty can raise receipts even as consumption falls. A larger fall or a switch to untaxed alternatives can reverse that result. Compare [harm actually prevented](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md), costs to households, enforcement and the effect on neighbouring markets before relying on [future receipts](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md).

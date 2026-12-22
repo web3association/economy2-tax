@@ -1,49 +1,54 @@
 ---
-description: >-
-  How company profits are taxed, the damage done by international and platform
-  companies, and why small businesses' tax should go first and large platforms'
-  last.
+description: "How to reward investment, share risks, prevent earnings being relabelled and collect income from scarce rights."
 ---
 
 # Taxes on company profits
 
-Corporate income tax is popular because it appears to fall on businesses rather than people. In practice its cost is shared between shareholders, workers and customers, and its base is the most mobile of all the major taxes. It also treats very different businesses alike: a local bakery and a global online marketplace pay the same kind of tax, although they play very different roles in the economy.
+A local bakery may be the only firm allowed to sell at a station. A large manufacturer may face rivals on every order. Both report £100,000 of profit. Only the bakery can count on an exclusive right. Find out what the profit rewards before deciding which tax to cut.
 
-## How it works
+## What is in the profit?
 
-Companies pay tax on their profits after deducting costs, including wages, interest and an allowance for the wear of equipment. In the UK, companies with profits up to £50,000 pay 19 per cent and those with profits above £250,000 pay the main rate of 25 per cent. Since 2024, many countries have applied a [global minimum rate of 15 per cent](https://www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html) to large multinational groups.
+Profit is what remains of sales after recognised expenses. Tax rules determine when a machine can be deducted and how losses, borrowing and payments to owners are treated. Profit can pay for the owner's own labour, delay and risk, a successful invention or control of a scarce opportunity. An **economic rent** is the amount above what was needed to secure the activity. One successful year cannot establish how much of it was rent.
 
-## What it does well
+A tax on profit can reach owners abroad and limit the advantage of leaving personal earnings in a company. Where additional investment becomes less attractive, the cost can reach employees or customers. [Fuest, Peichl and Siegloch](https://www.aeaweb.org/articles?id=10.1257/aer.20130570) estimated workers bore about half the burden of the German municipal changes they studied. The estimated burden was heavier for younger workers, women and those with fewer skills. A local change with alternative sites nearby differs from a charge on an exclusive licence that cannot move.
 
-* **Captures some unearned profit.** Part of company profit comes from market power, licences or scarce locations rather than effort or risk. Taxing profits reaches some of this.
-* **Backs up personal income tax.** Without it, owners could leave income inside a company indefinitely and pay no tax on it.
-* **Collects from foreign owners.** Profits earned locally by foreign-owned firms would otherwise leave the country untaxed.
+## Which tax lets a worthwhile project proceed?
 
-## Its problems
+A machine costs £100 now and yields £110 after operating costs in one year, with no resale value. The investor requires 10% for this project. Assume a 20% tax and no borrowing. The benchmark is illustrative. The cost of idle money, competing investments and genuine risks can all change it.
 
-**Profits move.** Multinationals can book profits in low-tax countries by charging subsidiaries for brands, patents and loans. The OECD has estimated that this shifting cost governments [USD 100–240 billion a year](https://www.oecd.org/en/topics/policy-issues/base-erosion-and-profit-shifting-beps.html) before its recent reforms.
+| Design | Outlay today after relief | Receipt next year after tax | Return |
+| --- | ---: | ---: | ---: |
+| No tax | £100 | £110 | 10% |
+| Deduct the £100 cost next year | £100 | £108 | 8% |
+| Deduct cost and allow £10 for the required return next year | £100 | £110 | 10% |
+| Deduct the cost immediately with a usable £20 credit, then tax the full receipt | £80 | £88 | 10% |
 
-**Workers pay part of it.** A higher tax reduces investment, which reduces productivity and wages. Using German local tax changes, [Fuest, Peichl and Siegloch](https://econpapers.repec.org/RePEc:aea:aecrev:v:108:y:2018:i:2:p:393-418) found that workers bear about half of the burden.
+If the machine yields £130, the allowance design taxes £20 of surplus and collects £4 next year. Under immediate relief the public contributes £20 now and receives £26 next year. Allowing £2 for the public's cost of advancing £20 at the same illustrative 10% also leaves £4. A government with a different funding cost should price the difference.
 
-**It discourages investment.** The tax falls on the ordinary return needed to make an investment worthwhile, not just on surplus profit. Projects that would have gone ahead do not.
+## What if the machine fails?
 
-**It favours debt.** Interest is deductible but returns to shareholders are not, so the tax rewards borrowing over equity finance.
+A new firm with no taxable profit may get nothing from an immediate deduction. Receiving £20 in five years is worth only £12.42 now at 10%. A transferable or refundable credit, or a verified loss carried forward with an uplift, can restore value. A carry-forward still fails a firm that closes. Protect the public against invoices between related parties at inflated prices and claims on old spending. Show what the treasury could lose across many failures.
 
-## The damage done by international and platform companies
+Prefer prompt recovery of genuine investment costs and comparable treatment of gains and losses. Compare an allowance for the return needed on equity with a cash-flow tax that deducts investment immediately and excludes financing flows. Giving both a full immediate deduction and an unrestricted second deduction for interest can subsidise borrowing. Distinguish a tax calculation from a guarantee that every investor deserves a positive return. The [Mirrlees Review](https://ifs.org.uk/books/18-corporate-taxation-international-context) compares company tax designs.
 
-Large international companies, and especially those that own digital platforms, do harm that a small local business does not.
+## Should small local companies pay nothing first?
 
-1. **They collect platform rents.** Online marketplaces, app stores, search engines and social networks become valuable because everyone else uses them. Their owners collect that value through fees on sellers, advertising and control of data, much as a landowner collects the value a community creates around a site.
-2. **They lock users in.** Sellers and users cannot easily leave, because their customers, contacts and histories are tied to the platform.
-3. **They drain local economies.** Fees and profits from local trade flow to shareholders elsewhere, the same leakage that a local land value tax stops for land.
-4. **They shift profits.** Booking profits in low-tax countries lets them undercut local competitors who pay tax in full.
+The strongest case is a small business facing a large fixed filing cost or a lack of finance. Simplify accounts, make losses usable and compare relief on new investment. A complete exemption on the first £50,000 of profit at a 20% rate also saves an established local monopoly up to £10,000 without any new work. If each separate company gets that allowance, splitting £100,000 of profit between two can remove the entire remaining £10,000 bill. A rule that takes away the whole exemption on crossing a threshold is worse for the next order.
 
-Some governments already tax platform revenue where users are. The UK's [digital services tax](https://www.gov.uk/government/publications/introduction-of-the-digital-services-tax/digital-services-tax) charges 2 per cent on UK revenue of large social media services, search engines and online marketplaces.
+Compare a worker paid £40,000 taxed at 25% with an owner doing identical work who can take tax-free profit as a dividend taxed at 10%. The difference is £6,000. If the company instead pays 20% and the owner pays 10% on the £32,000 left, total tax is £11,200, £1,200 more than on wages. To match the £10,000 on wages, the company could pay £8,000 and the owner £2,000, or 6.25% of £32,000. Give the company an exemption while leaving that personal rate unchanged and the owner pays just £2,500 on £40,000. Align the **combined** treatment of equivalent earnings, including payroll charges and gains on sale. [Small business taxation](https://ifs.org.uk/books/19-small-business-taxation) examines this boundary.
 
-## Long-term direction: two tracks
+A [registration or annual filing fee](../public-service-fees-and-responsible-use/company-registration-and-annual-fees.md) falls due even if a new business earns nothing. A firm with a loss gains no immediate cash from an exemption on positive profit. If the obstacle is the cost of getting started, reduce the filing work or help with that first payment. In the £100,000 example, one extra £10 registration would still leave £9,990 of the £10,000 tax saving before other costs. Fix the exemption directly.
 
-**Small and local businesses first.** Corporation tax on small and local businesses can go quickly. The largest companies pay most corporation tax, so removing it for small firms costs comparatively little revenue, while giving the fastest relief to the businesses that keep profits circulating locally. A practical route is to raise, step by step, the level of profit below which no corporation tax is paid.
+## What about retained profits?
 
-**Other domestic companies next.** During the transition, two designs reduce the damage: a tax on **distributed profits only**, as in [Estonia](../objections-evidence-and-open-questions/tax-shifts-in-practice.md), which leaves reinvested earnings untaxed, and a tax on **above-normal profits**, which allows for the ordinary return on capital and taxes only the surplus. The remaining tax is then phased out.
+[Estonia](https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/income-tax-and-basic-exemption) generally taxes corporate profits on distribution, with rules also covering benefits and some other payments. Deferral gives a growing firm more cash. A mature owner can also retain funds for unrelated investments or seek to extract value through loans. Compare outcomes at distribution, sale, migration and winding up. A tax on distributions can simplify collection where those events can be tracked. It does not separate an ordinary return from a monopoly profit by itself.
 
-**Large international companies and platforms last.** Tax on these companies stays, with the global minimum enforced and platform revenue taxed where users are, until open networks have replaced the rent-seeking platforms. Keeping it narrows the advantage centralised platforms hold over open protocols funded by [network coin taxes](../non-distortionary-taxes/web3-network-coin-taxes.md), so it speeds up the replacement. As the platforms are replaced and their rents shrink, the tax can fall away. [The long-term goal](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md) shows where each track sits in the order of removal.
+## When can the tax go?
+
+Remove the tax on marginal investment where possible. Keep a means to reach persistent rents, income sheltered inside companies and profits that would otherwise escape entirely. Where competition, licence charges and taxation of owners already do those jobs, reduce the company tax further. Test [platforms and cross-border groups](taxing-platforms-and-cross-border-profits.md) by the same standard. Check what happens if a new competitor later leaves and the privilege returns.
+
+## Should a change of ownership qualify?
+
+If the bakery passes to its staff, the right to trade at the station may remain exclusive. If the manufacturer keeps its owners, new machinery can still deserve full cost recovery. Apply the same rules to both. Where a sale would improve accountability, establish [whose tax affects the sale](../tax-and-ownership/a-workshop-changes-hands.md) before offering relief. A lower company bill may do little for a seller facing a tax on the gain.
+
+Give separate reasons for [ending each part of corporation tax](../tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md). The [worked budget](../designing-a-better-tax-mix/a-national-budget.md) removes the wider charge while retaining a tax on rents.
