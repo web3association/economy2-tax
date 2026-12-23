@@ -49,6 +49,18 @@ An auction bid will reflect expected royalties and taxes. Adding yesterday's ful
 
 A quarry may pay an [administrative fee](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) for processing its permit, a royalty for stone taken and a charge for dust reaching neighbours. A restoration bond secures future work. Identify what each payment covers. Credit any inspection cost already paid through the permit and keep refundable security out of spendable income.
 
+## How fast should a mine be emptied?
+
+Rain can refill an aquifer. A tonne of copper ore taken today is gone for everyone who comes later. Suppose that tonne would leave a £10 surplus after all costs now. Invested at a 2% real return, the money becomes about £12.19 in ten years. If the tonne is likely to leave £15 by then, wait. If £11 is more likely, extract it now and save the proceeds. Include lasting damage and the chance that a cheap substitute leaves the deposit worth little. Superintelligence could push either way, by raising demand for materials or by finding replacements for them.
+
+The design of the tax can change the timing.
+
+* **A fixed charge per tonne** makes waiting more attractive and leaves poorer ore in the ground.
+* **A steady tax on the surplus** keeps the comparison the same. At 40%, £10 now becomes £6 and £15 later becomes £9.
+* **An announced rise** can speed extraction up. If the rate is 20% now and will be 60% in ten years, the owner keeps £8 today or £6 later. Digging now pays the owner even though waiting would leave more for everyone together.
+
+Keep the rate on the surplus steady where possible. If the pace itself matters, limit it through licences. Spending the proceeds at once uses up the deposit as surely as mining it does, so [save or invest them for later residents](#who-decides-and-who-benefits).
+
 ## What if the exploration fails?
 
 Two wells cost £100 each. One returns £240 and one returns nothing. Ignore time and financing. The pair earns £40 before tax.

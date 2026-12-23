@@ -14,6 +14,14 @@ People might exchange their pay immediately for a different currency. A minimum 
 
 Yet someone could hold exactly the minimum and do every other transaction elsewhere. An owner with ample savings can comply easily while someone without them may lose access. A future dividend cannot pay today's deposit. Keep ordinary public services available without a compulsory balance. Compare reliable payments, acceptance for recurring bills and the cost of alternative currencies before attributing demand to a deposit.
 
+## Do taxes already support the currency?
+
+Yes, to a degree. A tax payable only in the national currency gives everyone with a bill a reason to obtain some, and gives businesses a reason to accept it. Nobody has to lock money away before they can use a service. If £100 billion of taxes is collected evenly each month, people need about £8.3 billion for each payment.
+
+That demand can be brief. Someone paid in another currency can buy what they owe on the day it is due. If payers instead hold each month's money for half a month, their balances average about £4.2 billion. Taxes therefore support everyday use of the currency more surely than they support large savings in it.
+
+Prefer this to a general deposit. Ask what a deposit would add beyond it before excluding anyone who cannot pay one.
+
 ## Revenue and household costs
 
 Suppose 10,000 residents place £500 each at a reduced 2% annual charge. The £5 million remains theirs. At constant balances £100,000 a year reaches the budget before costs. If the same money would otherwise have paid 5%, receipts fall by £150,000. To recover that loss at 5% the rule must preserve another £3 million of ordinary liable balances, or an equivalent amount of purchasing power, after allowing for people who switch. Count only what would have left without the rule. Compare the [larger example](../designing-a-better-tax-mix/a-worked-tax-shift.md).
@@ -34,7 +42,7 @@ A borrower taking an expensive item of public equipment may reasonably give secu
 
 Match the currency, availability and value to the obligation. A £500 investment that can be sold for only £400 when needed leaves £100 uncovered. A lender cannot promise immediate access to funds already committed elsewhere without separate backing. Publish who bears a shortfall and allow proof of cover without disclosure of unrelated spending.
 
-Require security only where a specific risk warrants it and less restrictive options fall short. Review unrecovered losses, valid applications abandoned, costs to people with few savings and time to obtain a refund. [Money](https://money.economy2.org) examines the wider effect on currency demand.
+Require security only where a specific risk warrants it and less restrictive options fall short. Review unrecovered losses, valid applications abandoned, costs to people with few savings and time to obtain a refund. The [Money documentation](https://money.economy2.org) examines the wider effect on currency demand.
 
 ## Who covers the cost during a dispute?
 

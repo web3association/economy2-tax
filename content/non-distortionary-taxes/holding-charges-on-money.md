@@ -1,10 +1,37 @@
 ---
-description: "How demurrage affects the cost of waiting, the purchasing power of savings and the receipts available to public services."
+description: "Why charge for holding money, who would pay, what could go wrong and how much the receipts could fund."
 ---
 
 # Holding charges on money
 
-A national holding charge collects a percentage of qualifying currency balances over time. Its value as a tax depends on how much reaches the public budget, who bears the charge and which existing taxes the receipts could replace. Money explains [how demurrage changes the incentive to hold a balance](https://money.economy2.org/money/demurrage). A separate chapter covers [charges collected by Web3 networks](web3-network-coin-taxes.md).
+Demurrage is a recurring charge for holding money. At 5% a year, keeping an average of £1,000 costs £50. Someone who spends their pay within days owes very little. Someone who leaves a large balance idle for years owes far more. The Money documentation explains [how it changes the incentive to hold a balance](https://money.economy2.org/money/demurrage). A separate page covers [charges collected by Web3 networks](web3-network-coin-taxes.md).
+
+There are two reasons to consider one even when public services are fully funded. Money that is cheap to keep lets its holder wait while other people cannot. It may also stop homes and machines being built when their return is low but still worthwhile. A charge would raise revenue that could replace other taxes as well.
+
+The effect on a whole economy is untested. Adopt the charge where it curbs a lasting advantage at lower cost than [the alternatives](../designing-a-better-tax-mix/how-much-should-we-collect.md#what-advantage-does-a-money-charge-remove), and make sure people can still afford the reserves they need.
+
+## Why charge for holding money?
+
+A buyer can wait while fruit spoils or a worker's rent falls due. [Silvio Gesell](https://money.economy2.org/money/demurrage) traced part of that advantage to how cheaply people can keep money ready to spend. Income from other taxes can pay every public bill while leaving the advantage intact. Use the lowest predictable charge on balances over time that curbs this advantage enough to justify the cost while keeping necessary reserves affordable. This gives holders a continuing reason to spend, lend or invest. Whether payments become steadier or more frequent depends on the opportunities people have.
+
+How much difference could one day make? At a simple annual rate of 5% the cost of keeping £1,000 for one extra day is about 14p. A buyer expecting to save £20 by waiting until tomorrow still has a reason to wait. If a grower can keep the fruit for £2 and sell it to another buyer for the original price tomorrow, storage can do more for this sale. A wider effect on trade would require enough competing buyers to come forward or better terms of finance. Test those changes separately from the cost of holding money for years.
+
+Money left for payroll incurs the same charge as idle savings of the same size and duration. Test what households and employers can keep available safely. At £50 left each month after bills, a £50 annual cost absorbs a month's saving. Compare targeted support with a lower rate, including the cost of eligibility checks and the ease of splitting balances.
+
+## Could it lower the return new homes must earn?
+
+Suppose homes in a town cost £200,000 each to build and let for £6,000 a year after costs, a return of 3%. Another home would pull the rent of similar homes down to £5,000, or 2.5%. If people with money want at least 3% before giving up ready access to it, nobody pays for that home. Rents stay where they are.
+
+Gesell argued that this floor comes from [money itself](https://money.economy2.org/money/consequences-of-low-cost-storable-money). Because it costs almost nothing to keep, its holder can refuse anything less. A 1% annual charge changes the comparison. If holders still want to be three points better off than they would be by keeping the money, they now accept 2%. Building can continue until similar homes let for £4,000. Tenants pay less, and the owners of existing homes lose a return that came from scarcity. Repairs, management and the risk of loss still have to be paid for on top.
+
+[Keynes](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) thought the idea behind the charge sound. He objected that other things would take money's place, including bank deposits, foreign currency, jewellery and precious metals. Four conditions decide whether the argument works and who gains if it does.
+
+* **Close substitutes are covered.** If savers can hold an uncharged claim that is just as safe and ready to spend, the floor stays where it was.
+* **Interest set by the central bank falls too.** A central bank that pays 3% on safe balances sets a floor of its own.
+* **Site rent is shared.** A lower required return raises the price of anything with a steady rent. A site yielding £6,000 a year is worth £200,000 to a buyer requiring 3% and £300,000 to one requiring 2%. Without a [site charge](land-value-taxation.md), much of the gain could go to landowners.
+* **Finance is what holds building back.** A lower return builds nothing where permission, skilled workers or suitable sites are missing.
+
+The argument also makes a prediction people can check. Inflation already imposes a cost on idle money. Periods when safe savings earned less than inflation should therefore have brought extra building where land and permission were available. If they did not, after allowing for other causes, this part of the case is weak. The advantage of waiting would then have to justify the charge by itself.
 
 ## What do people gain from keeping cash?
 
@@ -14,21 +41,29 @@ A finding about one balance need not hold for the whole economy. [Andersen and c
 
 Use [the distribution of returns and spending](preventing-wealth-from-concentrating-in-land-and-money.md#can-a-charge-shrink-a-balance-without-reducing-concentration) to judge that result. A charge that leaves the strongest buyer's options intact while exhausting a worker's reserve fails this test. Keep [a budget without the proceeds](../designing-a-better-tax-mix/a-national-budget.md#how-much-of-the-income-tax-cut-can-survive) available.
 
+## Would it fall hardest on people with little wealth?
+
+It could. The same percentage of everyone's money can be a very different percentage of their wealth. Compare two households with one adult each and a 5% charge.
+
+| Rule | £10,000 of wealth, all in money | £1 million of wealth, £50,000 in money | Left for public services |
+| --- | ---: | ---: | ---: |
+| Flat charge | Pays £500, or 5% of wealth | Pays £2,500, or 0.25% | £3,000 |
+| First £10,000 per person free | Pays nothing | Pays £2,000, or 0.2% | £2,000 |
+| Flat charge, with £1,000 paid to each adult | Gains £500 | Pays £1,500, or 0.15% | £1,000 |
+
+Euro area figures point the same way. The wealthiest tenth of households held [around 45% of deposits](https://www.ecb.europa.eu/press/economic-bulletin/focus/2022/html/ecb.ebbox202203_03~46c0614d5f.en.html) in the third quarter of 2021 and the poorest half 17%. A later estimate puts that half's share of net wealth at [only about 5%](https://www.ecb.europa.eu/press/economic-bulletin/articles/2024/html/ecb.ebart202405_02~50a620f16b.en.html). Most of the receipts from a flat charge would come from better-off households. Poorer households would still give up a larger share of what they own.
+
+An allowance is the more direct protection and costs less here. It has to follow each person across every account, or people can split their savings to claim it several times. An equal payment needs no record of who holds what, but it takes most of the receipts in this example. Prefer an allowance where accounts are already tied to a verified person. Prefer the payment where linking accounts would expose people's affairs, and make it before the charge falls due. Count either cost before using the receipts to cut another tax.
+
+The wealthier household's other £950,000 lies outside the charge. [Site bills](land-value-taxation.md) and [taxes on large gains and transfers](../the-main-types-of-tax/taxes-on-wealth-inheritance-and-gifts.md) have to reach it. A charge on money cannot make a tax system progressive by itself.
+
 ## Estimating receipts
 
 For a full year, multiply the average balance in each rate band by its annual rate, then add the receipts. For example, £1 million of qualifying balances at 5 per cent and £2 million at 2 per cent would yield about £90,000 before relief, collection costs or changes in behaviour. The figures illustrate the calculation.
 
 Moving £200,000 from the 5% band to the 2% band cuts annual receipts by £6,000, from £90,000 to £84,000. A transfer between holders both paying 5% leaves the total unchanged. Compare [holding decisions](https://money.economy2.org) with [what receipts buy](../superintelligence-and-tax/holding-charge-revenue.md).
 
-A [tax on bank payments](../the-main-types-of-tax/taxes-on-payments-and-trades.md) would instead depend on how often money changed hands. At 5 per cent a year, someone holding an average of £1,000 would pay about £50. Money spent within days or weeks incurs very little. Large balances left idle for years incur much more.
-
-## What changes even if the budget balances?
-
-A buyer can wait while fruit spoils or a worker's rent falls due. [Gesell](https://money.economy2.org/money/demurrage) traced part of that advantage to how cheaply people can keep money ready to spend. Income from other taxes can pay every public bill while leaving the advantage intact. Use the lowest predictable charge on balances over time that curbs this advantage enough to justify the cost while keeping necessary reserves affordable. This gives holders a continuing reason to spend, lend or invest. Whether payments become steadier or more frequent depends on the opportunities people have.
-
-How much difference could one day make? At a simple annual rate of 5% the cost of keeping £1,000 for one extra day is about 14p. A buyer expecting to save £20 by waiting until tomorrow still has a reason to wait. If a grower can keep the fruit for £2 and sell it to another buyer for the original price tomorrow, storage can do more for this sale. A wider effect on trade would require enough competing buyers to come forward or better terms of finance. Test those changes separately from the cost of holding money for years.
-
-Money left for payroll incurs the same charge as idle savings of the same size and duration. Test what households and employers can keep available safely. At £50 left each month after bills, a £50 annual cost absorbs a month's saving. Compare targeted support with a lower rate, including the cost of eligibility checks and the ease of splitting balances.
+A [tax on bank payments](../the-main-types-of-tax/taxes-on-payments-and-trades.md) would instead depend on how often money changed hands.
 
 ## Can a saver still earn a return?
 
@@ -48,7 +83,7 @@ Agree who sets the rate, which provider collects, where to appeal and whether th
 
 ## Who holds the money after a transfer?
 
-If the buyer purchases a plot, the seller holds the money. Both the stock and receipts may stay constant while land prices rise. [Keynes raised the prospect of substitution](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm). A site charge can share some of the gain. It leaves other assets and currencies available.
+If the buyer purchases a plot, the seller holds the money. Both the stock and receipts may stay constant while land prices rise. A site charge can share some of the gain. It leaves other assets and currencies available.
 
 Where lenders can secure committed funds for worthwhile loans on reasonable terms, prefer an equal amount of settlement money set aside for spending balances payable immediately at face value. Charge once across the account and its backing. The borrower spends existing units and repayment transfers them back.
 

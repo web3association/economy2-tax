@@ -6,6 +6,8 @@ description: "How taxing a payment, a securities trade or a balance changes who 
 
 The school pays a builder £10,000. The builder pays a merchant £7,000. The merchant pays a timber supplier £5,000. A small tax each time money leaves an account is easy to imagine collecting. It could reach payments made by people who declare little income. Why bother with millions of accounts of costs, profits and gains?
 
+Usually because the small tax hits the wrong thing. It follows how often money moves, whatever the payer earns, owns or damages. Keep it for places where bank entries are the only records an authority can rely on.
+
 ## What does the rate apply to?
 
 | Rule | What does the builder pay? |

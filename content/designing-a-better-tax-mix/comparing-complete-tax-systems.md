@@ -6,6 +6,8 @@ description: "Five ways to pay the same bills, what happens in a downturn and wh
 
 A family wants to move near the school. A builder can convert a shop into a home. The clinic needs a nurse to take another shift. Giving each of them a tax cut is easy on paper. Who would pay the teachers and nurses afterwards?
 
+All five plans below pay the same bills, so the choice depends on which obstacle matters most. Where site rents are substantial and can be measured, start with the smaller shift to sites. It ends the tax on moving, halves the tax on buildings and shares more of the rent. Go further only if the last cut would change someone's decision. Where sites cannot yet be valued reliably, repair the existing taxes first.
+
 Start from the [same £100 billion country](a-worked-tax-shift.md). Give every option a further £1 billion for five million household payments of £200, the same insurance rights, service standards, access to reserves and right to have a bill corrected. Allow each to adopt any improvement in administration. Compare the actual cost of its extra work. These are hypothetical budgets, in annual billions of pounds. They illustrate choices a country could make with its existing currency and ownership rules.
 
 ## What would each government do?

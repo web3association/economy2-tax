@@ -18,7 +18,11 @@ The [original UK levy](https://www.gov.uk/government/publications/soft-drinks-in
 | 5 g to under 8 g | 18p |
 | 8 g or more | 24p |
 
-Moving from 5 g to 4.9 g saves 18p a litre. Moving from 7 g to 5 g saves nothing. Use bands where a clear target makes reformulation easier or tests can only distinguish broad ranges. A charge per gram above an allowance rewards each further reduction while the drink remains taxable. Use it where measurement is reliable and the smaller changes matter.
+The rates [rose to 20.8p and 27.8p](https://www.gov.uk/guidance/check-if-your-drink-is-liable-for-the-soft-drinks-industry-levy) on 1 April 2026.
+
+At the launch rates, moving from 5 g to 4.9 g saves 18p a litre. Moving from 7 g to 5 g saves nothing. Use bands where a clear target makes reformulation easier or tests can only distinguish broad ranges. A charge per gram above an allowance rewards each further reduction while the drink remains taxable. Use it where measurement is reliable and the smaller changes matter.
+
+A threshold rewards changes only as far as the line. The UK government [plans to lower its first threshold](https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper) to 4.5 g from 1 January 2028 and to include many milk and plant-based drinks with added sugar. A drink reformulated to 4.9 g would become taxable again. Moving the line can restart reformulation. It also tells producers that a target they have met may not last.
 
 ## What changed in Britain?
 

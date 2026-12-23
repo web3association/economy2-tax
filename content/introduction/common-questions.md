@@ -34,7 +34,11 @@ Yes. A buyer can offer less today after hearing about future bills. A recent buy
 
 ## Will the site bill stop an owner buying up the town?
 
-The owner may keep less rent while the price of the next site falls just as far. In [a town of 100 plots](../non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money.md#can-site-rent-still-buy-more-land), a landlord saving all the rent from 25 plots can buy another in a year under either of two rates. A newcomer saving a fixed sum from work can compete more easily at the lower price. A right of access can still be needed if one owner controls the only route.
+Not by itself, unless it takes the whole rent. The owner may keep less rent while the price of the next site falls just as far. In [a town of 100 plots](../non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money.md#can-site-rent-still-buy-more-land), a landlord saving all the rent from 25 plots can buy another in a year under either of two rates. A newcomer saving a fixed sum from work can compete more easily at the lower price, and [the advantage grows as the share rises](../non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money.md#what-share-of-the-rent-would-end-the-advantage). A right of access can still be needed if one owner controls the only route.
+
+## Why not tax only future rises in land value?
+
+That protects people who have just paid for existing rents. It also raises nothing until rents go up and leaves today's rents with today's owners. On 100 plots whose rent rises from £12,000 to £15,000, it collects £300,000 a year where half of all the rent would collect £750,000. [Compare both rules](../non-distortionary-taxes/land-value-taxation.md#why-not-tax-only-future-increases). It can make a good first step.
 
 ## What happens to a pensioner with little cash?
 
@@ -51,6 +55,10 @@ It could. A rise in the tax-free allowance gives no cash to someone already belo
 ## Why charge money people are saving for a repair?
 
 A readily available balance gives its holder time to wait, whatever the owner's intention. At an illustrative 5% a year, keeping an average £1,000 costs £50. That can matter to someone saving £50 a month. [Protect necessary reserves](../non-distortionary-taxes/holding-charges-on-money.md) and test whether exemptions can be repeated across accounts to shelter large passive balances. [Reconsider the charge](../superintelligence-and-tax/can-people-still-use-the-proceeds.md) if only people unable to leave the payment system would still pay.
+
+## Would a charge on money hit small savers hardest?
+
+It could take a larger share of what they own. Someone whose whole £10,000 of wealth is money would pay 5% of it at a 5% charge. Someone with £1 million who keeps £50,000 as money would pay 0.25%. [An allowance or an equal payment](../non-distortionary-taxes/holding-charges-on-money.md#would-it-fall-hardest-on-people-with-little-wealth) can reverse that. Either leaves less for public services.
 
 ## Could a bank and a wallet both charge for holding the same money?
 

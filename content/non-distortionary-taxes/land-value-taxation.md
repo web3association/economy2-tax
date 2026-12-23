@@ -4,12 +4,12 @@ description: "How to charge for the value of a location while leaving private im
 
 # Land value taxation
 
-A land value tax charges for the site, excluding buildings and other privately funded improvements. It can share the value of access to a location even when existing public services are fully funded. [Land](https://land.economy2.org/) develops the case in depth.
+A land value tax charges for the site, excluding buildings and other privately funded improvements. It can share the value of access to a location even when existing public services are fully funded. The [Land documentation](https://land.economy2.org/) develops the case in depth.
 
 ## Why separate the site from improvements?
 
 1. **A location cannot move.** Charging for it leaves the physical area in place. The land ready for use still depends on access, drainage, permission and the work of making it suitable.
-2. Access to jobs, transport, schools and services can make an otherwise identical plot more valuable. An owner may also have paid for drainage, remediation or access. Separate those contributions from the [value of the location](https://land.economy2.org/).
+2. **Other people create much of its value.** Access to jobs, transport, schools and services can make an otherwise identical plot more valuable. An owner may also have paid for drainage, remediation or access. Separate those contributions from the [value of the location](https://land.economy2.org/).
 3. **The same bill can apply to different uses.** Holding permitted uses and the assessment date fixed, the owner keeps the benefit of adding a room. A site bill can prompt a sale, but it need not change which use pays best. An assessment that includes improvements can deter the work.
 
 ## A tax for local and regional communities
@@ -37,7 +37,22 @@ Take 100 privately owned plots, each with £12,000 of annual site rent. A £3,00
 
 [Half is an illustrative public choice](../designing-a-better-tax-mix/how-much-should-we-collect.md#how-much-of-a-sites-rent). It takes £6,000 to secure that share, even if the defences eventually cost less. Put any remainder towards other public goods or services. If the only purpose were funding the defences and their cost fell to £180,000, £5,000 per site would now suffice, including the same £20,000 of extra costs.
 
-Before going further, ask what another pound would achieve. If a cheaper payroll levy funds the defences just as reliably, weigh its effect on work against extra valuation costs, errors and losses for existing owners. If the aim is to curb accumulation, check [how much of the next site the remaining rent can buy](preventing-wealth-from-concentrating-in-land-and-money.md#can-site-rent-still-buy-more-land). That test can overturn the case for a particular increase.
+Before going further, ask what another pound would achieve. If a cheaper payroll levy funds the defences just as reliably, weigh its effect on work against extra valuation costs, errors and losses for existing owners. If the aim is to curb accumulation, [half is unlikely to be enough](preventing-wealth-from-concentrating-in-land-and-money.md#what-share-of-the-rent-would-end-the-advantage). When bids fall in step with the bill, an owner who saves all the remaining rent can still buy land as fast as before. Go further where valuations are reliable or add a different rule.
+
+## Why not tax only future increases?
+
+John Stuart Mill [proposed taxing future rises](../background/a-short-history-of-tax-thinking.md) in land value. A family that has just spent its savings on a plot would keep what it paid for. Owners would give up gains that had yet to happen. It is a serious rival to sharing all site rent.
+
+Apply it to the same 100 plots. Suppose a new station raises the rent of each from £12,000 to £15,000 a year.
+
+| Rule | Receipts before the station | Receipts afterwards | Site rent left with owners afterwards |
+| --- | ---: | ---: | ---: |
+| Collect half of all site rent | £600,000 | £750,000 | £750,000 |
+| Collect only the increase from today | £0 | £300,000 | £1.2 million |
+
+The second rule pays for nothing until rents rise. The original £12,000 can go on buying more land. The rule also depends for ever on a starting valuation that every owner has a reason to push up. Inflation blurs the result too. At 2% a year, a £12,000 rent that merely keeps its buying power reaches about £14,628 in ten years. Unless the starting figure rises with prices, most of a later rise to £15,000 would be inflation. Nor does the rule spare every buyer. Someone who paid extra because they expected the station loses that part of the price.
+
+Begin with increases where a public investment is about to raise rents, or where the losses of recent buyers would otherwise block any reform. Then [phase in a share of existing rent](../designing-a-better-tax-mix/phasing-in-a-tax-shift-and-keeping-it-accountable.md) with notice. Stopping at increases would leave the value earlier generations created with whoever holds the land today.
 
 ## What if the evidence is weak?
 

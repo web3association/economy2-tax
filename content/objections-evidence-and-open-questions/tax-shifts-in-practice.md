@@ -30,6 +30,20 @@ Why disagree? Areas with more holiday homes tended to receive larger tax cuts. A
 
 [Pennsylvania's split rates](https://www.lincolninst.edu/publications/articles/property-tax-reform-smart-growth/) put heavier charges on land than on buildings. Evidence about construction in Pittsburgh is suggestive. Other investment and local conditions changed too. Check planning consent, credit and demand before attributing a building boom to tax rates.
 
+## Why did Pittsburgh give up its split rate?
+
+Pittsburgh taxed land more heavily than buildings for almost ninety years and stopped in 2001. [Mark Alan Hughes's account](https://www.lincolninst.edu/app/uploads/2024/04/1275_hughes_final.pdf#page=15) traces the decision to a revaluation. A court had ordered new values for every property in the county after years of frozen assessments. In the autumn of 2000 owners were told one combined value for their land and buildings. In January 2001 they saw the two values separately, along with the tax due.
+
+Assessed land values in the city had risen 81% and building values 43%. The city had set its rates expecting land to be about a fifth of the total, and taxed it at almost six times the rate of buildings. One owner's combined value rose 28%, from $123,000 to $158,000. The land within it went from $8,200 to $68,000 and the city tax bill doubled. After less than four weeks of public debate the split rate was gone. A later calculation found that 54% of homeowners paid more under the single rate that replaced it.
+
+The design of the tax had not changed. The valuations had, all at once and without a clear explanation. A town that taxes sites can learn from that.
+
+* **Revalue often** so that no single notice has to correct decades of drift.
+* **Show the land value, building value and bill together** in the first notice.
+* **Set the rate after the total is known,** so that a rise in values does not become an unannounced rise in tax.
+* **Limit how fast one bill can rise** and say when that protection ends.
+* **Explain why two homes with the same total value can owe different amounts.** That comparison drove the public argument.
+
 ## Estonia
 
 The Estonian authority explains its [land tax](https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax) and [company income tax](https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/income-tax-and-basic-exemption) separately. A company can generally retain profit without paying the distribution tax at that point. Distributions, fringe benefits and certain other expenses can trigger liability.

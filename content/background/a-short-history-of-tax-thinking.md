@@ -14,13 +14,13 @@ Two questions run through the history of tax. How can a community raise what it 
 
 **David Ricardo (1817)** explained how a site with better soil or access could earn a surplus over land that only just justified cultivation. A tax confined to that surplus can fall on the owner. A charge on each bushel can also change which land is worth farming.
 
-**John Stuart Mill (1848)** observed that landlords grow richer in their sleep, without working or taking risks, and proposed taxing future increases in land value.
+**John Stuart Mill (1848)** observed that landlords grow richer in their sleep, without working or taking risks, and proposed taxing future increases in land value. Compare [what that would leave with existing owners](../non-distortionary-taxes/land-value-taxation.md#why-not-tax-only-future-increases).
 
 ## Land and money
 
 **Henry George (1879)** argued in _Progress and Poverty_ that rising land values absorb the gains of economic progress, and proposed a single tax on land value to replace all others. The [Land documentation](https://land.economy2.org/background/henry-george-and-progress-and-poverty) covers his work.
 
-**Silvio Gesell (1916)** proposed in _The Natural Economic Order_ both a holding charge on money and public ownership of land, treating idle money and land held for speculation as related problems. **John Maynard Keynes (1936)** called the idea behind Gesell's stamped money sound, while warning that other assets would take money's place.
+**Silvio Gesell (1916)** proposed in _The Natural Economic Order_ both a holding charge on money and public ownership of land, treating idle money and land held for speculation as related problems. **John Maynard Keynes (1936)** called the idea behind Gesell's stamped money sound, while warning that other assets would take money's place. Much turns on [whether money that is cheap to keep holds back investment](../non-distortionary-taxes/holding-charges-on-money.md#could-it-lower-the-return-new-homes-must-earn).
 
 **Milton Friedman (1969)** examined how to remove the cost of holding extra money when providing it costs very little. Compare the value of ready access with the bargaining advantage of waiting.
 

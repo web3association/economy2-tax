@@ -148,7 +148,11 @@ Page 38 compares the reduction in transfer duty with changes in sale prices. The
 
 [**What would a land value tax actually do?**](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) **(2026), Dan Neidle, Tax Policy Associates**
 
-A detailed model of replacing UK council tax and stamp duty with a land value tax, including effects on different regions and households. A real-world companion to [a worked tax shift](../designing-a-better-tax-mix/a-worked-tax-shift.md). Model outputs depend on assumptions and are not observed results.
+A detailed model of replacing council tax and residential stamp duty in England with a land value tax, including effects on different regions and households. Compare [its national and regional rates](../designing-a-better-tax-mix/a-worked-tax-shift.md#what-would-this-look-like-in-england). Model outputs depend on assumptions and are not observed results.
+
+[**Why So Little Georgism in America**](https://www.lincolninst.edu/app/uploads/2024/04/1275_hughes_final.pdf) **(2006), Mark Alan Hughes, Lincoln Institute of Land Policy**
+
+Follows debates over taxing land more than buildings in Pennsylvania's cities. See [why Pittsburgh stopped](../objections-evidence-and-open-questions/tax-shifts-in-practice.md#why-did-pittsburgh-give-up-its-split-rate).
 
 [**The petroleum tax system**](https://www.norskpetroleum.no/en/economy/petroleum-tax/)**, Norwegian Petroleum**
 
@@ -171,6 +175,10 @@ Connects withdrawals to expected returns over time. Compare a [fund after losses
 [**Household Behavior Below the Zero Lower Bound (2026), Asger Lau Andersen and colleagues**](https://www.ifo.de/DocDL/cesifo1_wp12732.pdf)
 
 Traces deposits, investment and inferred consumption in Denmark. Consider [how the alternatives available to depositors differ](../non-distortionary-taxes/holding-charges-on-money.md) under a general holding charge.
+
+[**Introducing the Distributional Wealth Accounts for euro area households**](https://www.ecb.europa.eu/press/economic-bulletin/articles/2024/html/ecb.ebart202405_02~50a620f16b.en.html) **(2024), European Central Bank**
+
+Estimates how much of each kind of wealth different households hold. Use it to ask [who would pay a flat charge on money](../non-distortionary-taxes/holding-charges-on-money.md#would-it-fall-hardest-on-people-with-little-wealth).
 
 [**The Rates and Revenue of Bank Transaction Taxes (2006), J. Baca-Campodónico, L. de Mello and A. Kirilenko**](https://www.oecd.org/en/publications/the-rates-and-revenue-of-bank-transaction-taxes_652416621832.html)
 
@@ -241,6 +249,10 @@ Recipients describe how the location and timing of collection change the value o
 [**Global tax revenues, OECD**](https://www.oecd.org/en/topics/sub-issues/global-tax-revenues.html)
 
 Provides comparable revenue categories. Use the national accounts for the income series behind a particular scenario.
+
+[**Public Finance in the Age of AI: A Primer**](https://www.nber.org/papers/w34873) **(2026), Anton Korinek and Lee Lockwood**
+
+Considers which taxes could keep working as machines displace paid work and later absorb more of what is produced. Compare [taxes on pay and on spending](../superintelligence-and-tax/tax-bases-and-automation.md#would-a-tax-on-spending-outlast-a-tax-on-pay).
 
 [**Generative AI at Work (2025), Erik Brynjolfsson, Danielle Li and Lindsey Raymond**](https://academic.oup.com/qje/article/140/2/889/7990658)
 

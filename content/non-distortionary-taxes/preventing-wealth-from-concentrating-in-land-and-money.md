@@ -51,6 +51,27 @@ What if prices hardly change? At the old £225,000 price, the new £150,000 of r
 
 Now let the owner spend £60,000 a year. Before the rise, £165,000 buys about 73% of a plot. Afterwards £90,000 buys 60%. The effect depends on what the owner can save and how far prices adjust. Collecting all the rent accurately removes that income, but leaves the existing owner able to refuse a sale. A right of access or a lease open to competing users can matter more where control of one site blocks entry.
 
+## What share of the rent would end the advantage?
+
+Follow the first owner's wealth instead of the number of plots. If bids fall in proportion, the 25 plots are worth £5.625 million at the £3,000 bill and £3.75 million at £6,000. The rent left after the bill is 4% of either figure. A higher bill lowers the amount that compounds. It leaves the rate at which it compounds unchanged.
+
+Now raise the bill further. Assume the same constant rents, willing sellers and buyers requiring 4%.
+
+| Annual bill per plot | Share of rent | Price of one plot | Plots the rent from 25 can buy | Plots 25 workers can buy with £6,000 of savings each |
+| ---: | ---: | ---: | ---: | ---: |
+| £3,000 | 25% | £225,000 | 1 | 0.67 |
+| £6,000 | 50% | £150,000 | 1 | 1 |
+| £9,600 | 80% | £60,000 | 1 | 2.5 |
+| £11,400 | 95% | £15,000 | 1 | 10 |
+
+The landlord can buy one plot a year in every row. What changes is how many other people can compete for it. If bids fall by less than this, a partial charge slows the landlord too and gives newcomers less help with the price. The right share therefore depends on the aim.
+
+* **To fund services or share what the school adds,** any share that can be collected reliably helps in proportion.
+* **To let people who save from work compete,** go as high as reliable valuations allow. The last steps matter most. Going from 80% to 95% cuts the price of a plot from £60,000 to £15,000.
+* **To stop rent buying land at all,** collect all of it. That is risky where valuers cannot tell rent from the return on drainage or access the owner paid for. Taking that return deters useful work. Where full collection would be unreliable, combine a high share with a limit on holdings, public leases or a right to use the site that matters.
+
+Where few other people can save, or one site controls access to the rest, even a 95% charge is not enough by itself. The 4% that buyers require also depends on what they could earn elsewhere. [A charge on holding money](holding-charges-on-money.md#could-it-lower-the-return-new-homes-must-earn) might lower it.
+
 ## What if other taxes fall first?
 
 Removing a tax on earnings can help a worker build a reserve. Removing a tax on investment income can also increase the amount a large owner can reinvest. Compare the actual distribution after each [change in the tax mix](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md). Check who controls scarce inputs outside both bases, including platforms and exclusive licences. A charge on sites or money can help even if the other reform never happens.

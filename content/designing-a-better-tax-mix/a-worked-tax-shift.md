@@ -60,6 +60,14 @@ Suppose towns collect site and building taxes and pay the extra £0.2 billion in
 
 Agree the transfer, reduce existing grants by that amount where feasible or transfer services worth £4.5 billion with their staff and obligations. If none is possible, the nation cannot promise those cuts on the strength of town bills. Even with agreement, check [differences between towns](when-regions-cannot-cover-the-same-services.md).
 
+## What would this look like in England?
+
+[A 2026 model by Tax Policy Associates](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) replaces council tax and residential stamp duty in England with an annual charge on the land under homes. A single national rate of 1.28% of estimated land value raises the same money. A £520,000 home in Islington would owe about £5,000 a year where council tax is £2,000. After allowing for help to recent buyers and for deferral, the model finds that at least 63% of people would pay less in the first year.
+
+It also shows what changes when each region keeps its own receipts. To raise the same money locally, the rate would have to be 3.4% in the North East and 0.82% in London. Land worth £100,000 would then owe £3,400 in one and £820 in the other. The single national rate would charge £1,280 in both and move money out of London. A country that wants local taxes and similar services everywhere needs [an agreement on sharing](when-regions-cannot-cover-the-same-services.md) before it sets the rates.
+
+The author expects the direction of these results to be right and the precise figures to be wrong. The model covers homes only, assumes how much of each price is land and leaves out any fall in land prices. [Test that fall](after-the-first-revaluation.md) before relying on the rate.
+
 ## Stress tests
 
 Keep the rate unchanged. Assume the new assessment and collection problems below occur in the same year. Each row starts afresh and gives both plans £1 billion of household help. Plan A keeps its original £4 billion income tax cut here.

@@ -4,15 +4,7 @@ description: "How demand, exemptions, redemption and purchasing power limit what
 
 # What can a holding charge reliably fund?
 
-| Base | What changes the receipts? | Which decision stays with people? |
-| --- | --- | --- |
-| Money balances | Redemption, bands, exemptions and purchasing power | Which balances to charge and how much funding to rely on |
-| Network coins | Eligible positions, demand for coins and the cost of network services | Which rules the network authorises and what its treasury funds |
-| Site value | Rents, permitted uses, valuation dates and appeals | Whether to target revenue or a share of site value |
-| Natural resources | Use, depletion and scarce alternatives | Which limits apply even if users are willing to pay more |
-| Harm | Exposure and the response to the charge | Which harm to reduce and what to do when receipts fall with it |
-
-Commit only the share of a holding charge that still buys the promised service under adverse conditions. Keep a currency budget and a network treasury separate.
+Rely only on the part that would still buy the promised service after people move their balances, prices rise or some holders gain an exemption. Keep a currency budget and a network treasury separate.
 
 A funding gap and an advantage for passive holders are separate problems. If fees pay every bill, check whether large owners can still accumulate spending power with little risk. If a rise in the charge would make necessary reserves unaffordable, cover the remaining costs another way. Spend national proceeds on essential public services first. Fund network operation, maintenance and improvements to the network and its ecosystem before wider public goods.
 

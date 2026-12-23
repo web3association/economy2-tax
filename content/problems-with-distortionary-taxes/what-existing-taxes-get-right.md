@@ -4,6 +4,8 @@ description: "How far simplifying current taxes could go and which protections a
 
 # When is it better to repair an existing tax?
 
+Repair a tax when that would achieve the same results at lower cost. Replace it when the problem would survive even a perfect repair.
+
 Suppose a town's annual property bills are unfair because it last valued homes thirty years ago. A current valuation with regular updates could remove that unfairness. Where adding a room still increases the bill, it leaves the penalty on improvements. Decide whether separating the site is worth the extra valuation work by examining projects that would actually change.
 
 ## Give the existing system its best chance

@@ -20,6 +20,8 @@ Prefer a funded common minimum for essentials that communities undertake to guar
 | Equalisation | Contributes £400,000 | Receives £400,000 | Paying every reported shortfall can reward undercollection |
 | Common service | Pays into a shared budget | Receives the same service standard | A central provider can overlook local costs and preferences |
 
+The gap can be large. In [a model of England](a-worked-tax-shift.md#what-would-this-look-like-in-england), a site charge on homes that kept its receipts in each region would need a rate in the North East about four times London's.
+
 An agreement to share a base gives local autonomy a firmer financial foundation. Base transfers on what a region could raise at an agreed reference rate and what it costs to meet the minimum. If Hill chooses to collect only £500,000, leave its transfer at £400,000. It owes the remaining £100,000. If verified transport needs cost another £100,000, both towns together now need £2.1 million. A better formula cannot supply the missing £100,000.
 
 Suppose Harbour's capacity falls to £1.2 million. The agreement still promises £1 million in each town. Keeping the transfer at £400,000 moves a £200,000 shortfall to Harbour. Reducing it to £200,000 leaves Hill £200,000 short. A common government could draw £200,000 from a reserve while the shock lasts. If the loss is permanent, it needs [another source](when-the-preferred-taxes-fall-short.md) or must seek agreement to change the promise.

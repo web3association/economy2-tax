@@ -58,10 +58,4 @@ Use a smaller funded service where residents agree that it still meets the need.
 
 Restore [a charge on money](../non-distortionary-taxes/holding-charges-on-money.md) only where it still curbs a material advantage of passive ownership at reasonable cost, ordinary and wealthy holders can be assessed fairly, families can keep adequate emergency reserves and mistakes can be corrected without following every purchase. If those tests keep failing, remove the expected receipts from future budgets and reconsider any tax cut that depended on them.
 
-## Could the country live on charges for land, resources and harm?
-
-With £45 billion from those three sources and £36 billion of protected payments, only £9 billion remains to provide services that used to cost £65 billion. [The full calculation](../designing-a-better-tax-mix/when-pay-falls-before-costs.md#could-the-country-live-on-charges-for-land-resources-and-harm) separates the cost of doing the work from what people are owed. It applies even when every payment works.
-
-## What if success removes the receipts?
-
-When a new process eliminates pollution, receipts from it can disappear too. Keep [the deterrent where needed](../designing-a-better-tax-mix/when-pay-falls-before-costs.md#what-if-success-removes-the-receipts) and replace the lost revenue before promising a cut. A more efficient payment system cannot deliver a promise the budget no longer covers.
+Check too [how far costs would have to fall](../designing-a-better-tax-mix/when-pay-falls-before-costs.md#could-the-country-live-on-charges-for-land-resources-and-harm) before charges on land, resources and harm could pay for everything. That limit applies even when every payment works.
