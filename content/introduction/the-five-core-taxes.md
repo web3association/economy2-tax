@@ -1,100 +1,71 @@
 ---
-description: >-
-  Land, natural resources, money, network coins and harm: what each core tax
-  funds, and which level of government sets, collects and spends it.
+description: "How to decide who sets, collects and spends each charge when services, shared assets and harm cross boundaries."
 ---
 
 # The five core taxes and who is responsible for them
 
-The five core taxes are not interchangeable. Each falls on a different base, and deciding which level of government is responsible for it, whether global, national, regional or local, is a choice in its own right. Two principles guide that choice: keep revenue circulating within the community that creates it, and give each responsibility to the level best able to carry it.
+A town can decide where to build a school. A river basin can extend across several towns. A payment network can serve people in many countries. Give people control as close as possible to those affected, with a wider agreement where decisions impose costs elsewhere.
 
 ## The five core taxes
 
-| Tax                                                                                          | Base                                                             | What it funds                                                                                         | Main level                                        |
-| -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| [Land value tax](../non-distortionary-taxes/land-value-taxation.md)                          | The right to occupy and use a location                           | Local and regional services, including schools, transport, planning and support for residents in need | Local and regional                                |
-| [Money tax](../non-distortionary-taxes/holding-charges-on-money.md)                          | Holding the national currency                                    | National government, defence, international relations, national infrastructure and national law       | National                                          |
-| [Web3 network coin tax](../non-distortionary-taxes/web3-network-coin-taxes.md)               | Holding a network's coin                                         | Network operation, open protocols and global digital infrastructure                                   | Global                                            |
-| [Natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) | The right to extract or use the natural resources the land holds | Conservation, public services and savings for future generations                                      | Regional and national                             |
-| [Corrective taxes](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md)  | Use of harmful products and activities                           | Services that deal with the harm                                                                      | National framework; regional and local allocation |
+| What is charged | Main reason | Who should take the lead? |
+| --- | --- | --- |
+| [Site value](../non-distortionary-taxes/land-value-taxation.md) | Share the rent of scarce locations while leaving improvements rewarding | Towns and regions that provide local services |
+| [National money](../non-distortionary-taxes/holding-charges-on-money.md) | Reduce the lasting advantage of keeping money idle or earning a secure return merely by holding it | The community responsible for the currency |
+| [Network money](../non-distortionary-taxes/web3-network-coin-taxes.md) | Address the same problem where a network coin serves as money | People governed by the network's rules |
+| [Natural resources](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) | Conserve scarce supplies and share extraction rents | The authority covering the deposit, stock or catchment, together with affected communities |
+| [Harm](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md) | Bring costs to other people into the decision that causes them | The smallest jurisdiction that covers the harm and can enforce the rule |
 
-The funding shown is a general intention rather than a fixed rule. [What each core tax could fund](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md#what-each-core-tax-could-fund) gives fuller lists and explains why corrective revenue is the exception.
+A town need not wait for a new currency to share the rent of its sites. A country can protect a river without reforming company ownership. A network that lets people settle directly in national money may have no separate monetary balance to charge.
 
-## Two kinds of core tax
+## Who answers for the bill?
 
-**Three are non-distortionary.** Land value taxes, money taxes and network coin taxes fall on bases that cannot shrink when taxed. They discourage only idle holding, which blocks useful activity rather than being part of it.
+One workable division of responsibilities is set out below. An agreement can share a valuation or collection service across towns without transferring the power to set the rate. Publish each delegation and how to withdraw it.
 
-**Two are desirable distortions.** Natural resource taxes and corrective taxes are meant to reduce usage. This includes resources that are finite or slow to renew or for products that harm people and increase the cost of providing public services. The distortion is the point. Both raise revenue that rises and falls with use, and both need rules and planning alongside the price, because a price alone cannot decide which uses are worthwhile.
+| Charge | Who sets the rule and rate? | Who collects? | Who allocates the proceeds? |
+| --- | --- | --- | --- |
+| Sites | Town council within agreed assessment and appeal rules | Local revenue office using a shared register | Council and any partners under a published transfer agreement |
+| National money | The body accountable to users of the currency under public law | Issuer or designated payment providers, once per balance | National budget or participating countries under a shared currency agreement |
+| Network coins | Participants under a rule they can amend | Network operators applying that rule | Accountable network treasury |
+| Resources | Authority responsible for the stock, with affected communities | Licensing or revenue office | Communities under the settlement for restoration, public services and future use |
+| Harm | Representatives covering the affected area | The office able to verify production, sale or use | Public bodies responsible for prevention, care and other agreed services |
 
-## Who sets, collects and spends
+Give the body that hears an appeal power to correct the record, require repayment and order a wider review. Keep it independent of collection targets. [Follow a site bill](../accountability-and-correction/reading-and-challenging-a-bill.md) from the original map to the school budget.
 
-A tax can involve more than one level: one sets the rules, another collects and another decides how the money is used.
+## What if every service already has funding?
 
-| Core tax               | Sets the framework                                                                                                        | Sets rates and collects                                                                                                           | Decides how revenue is used                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Land value tax         | National: valuation standards, appeals and baseline rules                                                                 | Local or regional                                                                                                                 | Local or regional                                                                     |
-| Money tax              | National                                                                                                                  | National                                                                                                                          | National                                                                              |
-| Network coin tax       | The network's global governance                                                                                           | The protocol, automatically                                                                                                       | The network's treasury                                                                |
-| Natural resource taxes | National: ownership of resources, limits on extraction, priorities for use and rules against waste                        | National for scarce or strategic resources; regional or local for more abundant resources                                         | Which ever level that collects the tax, with part of non-renewable revenue saved      |
-| Corrective taxes       | National: which products, minimum rates, formal processes and guidance; international coordination for cross-border harms | Usually collected at import or manufacture and passed to regions according to where products are sold; local levies can add to it | Regional and local, trying different approaches to support people and reduce the harm |
+[Ask what a lower rate would change](../designing-a-better-tax-mix/how-much-should-we-collect.md). Would more site rent stay with people who contributed nothing to the increase? Could a buyer wait out a supplier again? Would a factory resume a damaging discharge? Compare the lowest rate that achieves the agreed purpose with other ways of securing it. [A public lease](../non-distortionary-taxes/land-value-taxation.md#what-if-the-town-already-pays-every-bill) can already collect the site's rent. A water limit can protect a river while leaving the holder of a scarce licence with all the financial gain.
+
+Keep each charge still needed, even if essential services now cost very little. Put surplus receipts towards other public goods or services. Show the public what each additional service costs and which receipts can reliably sustain it.
+
+## Where do public service fees fit?
+
+The five core taxes address income from scarce locations, advantages from holding spendable balances, depletion and harm. An office that checks applications also has to decide [how much of that work applicants should pay for](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md).
+
+A national register can charge companies for filings while keeping public searches free. A town can charge for extra waste collections while funding a basic collection for everyone. Give the authority responsible for each service a clear budget. Publish what users pay, what shared funds cover, who sets the fee and where to challenge it. Check [how much tax the fee can replace](../public-service-fees-and-responsible-use/what-can-service-fees-fund.md) before promising a cut.
+
+For national and network money alike, ask what owners can still earn or withhold simply by retaining the balance. Cheaper production could let a community provide many services directly. A failure of digital payments could make other forms of money indispensable. [Reconsider the charge](../non-distortionary-taxes/holding-charges-on-money.md#should-the-charge-survive-a-lasting-change-in-how-people-pay) if the advantage has disappeared or only households with no alternative can still be made to pay.
 
 ## How to choose the level
 
-1. **Can the base move?** An immobile base, such as land, can be taxed locally. A mobile one needs a wider level, or local rates differ and the base moves to wherever they are lowest.
-2. **Who bears the costs and receives the benefits?** Revenue should fund services at the level where the people who create the base live and use them.
-3. **Does consistency matter?** Where different rates would push purchases across a boundary or start a race to the bottom, a higher level sets a framework or minimum rate.
-4. **Who has the capacity?** Valuation, collection and enforcement may need the scale of a region or nation.
-5. **Where is experiment useful?** Lower levels can try different approaches, and the successful ones can spread.
+Ask who benefits, who can avoid the charge, who bears the damage and who can challenge a mistake. Setting a rate, collecting a bill and deciding how to spend the proceeds are separate powers. Publish who holds each, how residents can replace the decision makers and who must cover a shortfall.
 
-## Land value taxes: local and regional communities
-
-The value of a site comes from its surroundings: nearby jobs, transport, schools, safety and the community itself. Collected locally, that value pays for the local services that created it. Without the tax, much of it leaves the community as rent and rising prices paid to owners, investors and funds based elsewhere. Collecting it locally keeps the wealth a community creates circulating within that community.
-
-A reliable revenue of their own also lets regions make their own choices. The Nationalism documentation notes that limited [fiscal capacity](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy) is one of the main practical limits on regional autonomy. A land value tax gives each area a base it controls, supporting [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities). Some baseline services could be funded nationally so that poorer areas are not left behind, but only if the nation's regions are willing to support each other. That is not guaranteed, as [sharing between regions](the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee) explains.
+* **Sites.** Communities can set local bills, share a valuation service and use independent appeals. Fund schools, transport, care and other local commitments. Agree how a rail line that raises rents across a boundary will be paid for.
+* **National money.** Set common coverage and rates for the currency. Payment providers can [collect once across equivalent claims](../non-distortionary-taxes/holding-charges-on-money.md#can-banks-collect-once-under-existing-arrangements) on behalf of the issuer. Use the public share for essential services such as courts, infrastructure, defence and agreed support for residents. Use any surplus for wider public goods or services. A currency shared across nations needs an agreement on distribution. [Suspend accrual](../non-distortionary-taxes/holding-charges-on-money.md) where disputed records prevent fair assessment.
+* **Network money.** Network participants can authorise collection and hold the treasury to account. Pay for dependable operation, maintenance and improvements to the network and its ecosystem first. Only the surplus is available for wider public goods. A national government using that network still needs its own budget.
+* **Resources.** A catchment authority can cap total withdrawals while local suppliers allocate water to households. A national licence can share mineral rents more widely. Reserve funds for restoration and account for what the affected region gives up.
+* **Harm.** A local road charge can reflect local delays. A common tobacco duty can make it harder to avoid paying by shopping in the next town. Collect where quantities can be checked. [Fund services by need](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md), including people exposed far from the point of sale.
 
 ## Sharing between regions is a choice, not a guarantee
 
-Funding baseline services for every resident nationally, or moving revenue from richer regions to poorer ones, depends on a shared willingness to support each other. That willingness cannot be assumed. Regions within a nation can disagree deeply about how society should be run, as a nationalist region and a liberal one might. People in one may not want their land value tax revenue spent in the other, or the money tax used to fund services there, if they believe its political system is not working.
+Local income gives a community room to choose services its neighbours would decline. Keeping all the revenue where it arises can also leave a poorer place unable to offer basic care at the same rate. If a nation promises everyone a minimum, give it the means to pay directly or agree transfers based on needs and what each region could raise at a common rate.
 
-The system therefore does not rely on large transfers between regions:
+A region that chooses extra services should explain how it will pay for them. Where there is no agreement to share, state which promises can still be met locally and which need another source. The [two towns example](../designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md) compares these choices.
 
-1. **Regions fund most services themselves.** Schools, healthcare, social care, housing and support for people who are unemployed, disabled or on low incomes can all be provided through regional structures funded by land value tax.
-2. **The money tax can be kept narrow.** It can fund only national responsibilities, such as national government, defence, international relations and national infrastructure, with few or no national welfare services.
-3. **Wider sharing is agreed, not required.** Regions can choose to fund a national minimum, such as a small equal dividend or baseline services, but no region is obliged to support another whose policies it rejects.
+## What lies outside the five?
 
-This protects communities with deep disagreements from having to fund political arrangements they believe are failing elsewhere, and lets each set its own priorities, as the Nationalism documentation discusses in [pluralism between and within political communities](https://docs.nationalism.io/political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities). Each region is responsible for its own choices: it is not the responsibility of one community to support another that will not change the policies the first believes are failing. The cost is that poorer regions can fall behind if others are unwilling to support them, and the support people receive can differ from one region to another.
+The five charges address particular problems. They leave open who receives an organisation's future gains and who can appoint its leaders. Apply [rules for remaining rents and disguised pay](../tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md) under any ownership structure. People may also need rights they can enforce if an owner refuses to share a decision. A [national budget](../designing-a-better-tax-mix/a-national-budget.md) must cover the cost of services however many organisations change hands.
 
-## Money taxes: the nation
+## Who pays when responsibilities change?
 
-A currency belongs to the nation that issues it and is held by the nation's members. A holding charge on it therefore suits national responsibilities: national government, defence, international relations, national infrastructure and national law. A nation can choose to fund more from it, such as state pensions, national standards for healthcare or a small equal dividend for every resident, but only where its regions agree to share in that way. Linking full access to national public services to a [deposit in the currency](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) connects membership of the national system with contributing to it.
-
-## Network coin taxes: global networks
-
-A Web3 network serves everyone who uses it, wherever they live. A holding charge on its coin funds the network's operation and the open protocols built on it, which can replace services now run by a few large companies. See [Web3 network coin taxes](../non-distortionary-taxes/web3-network-coin-taxes.md).
-
-## Natural resource taxes: regional and national
-
-Land gives two different rights: to occupy a location, and to extract or use the resources it holds. Natural resource taxes charge for the second. They are deliberately distortionary: society does not want resources used without limit, wastefully, or for purposes that do little for the collective good. They also collect for the public a value that nature created.
-
-A price alone is not enough. Someone may be willing to pay a high charge for a use that does little for society, and some resources collapse past a threshold. Policy and planning set limits, priorities and the uses that qualify, and the tax works within them. Scarce and strategic resources, such as oil, gas and critical minerals, are a national concern; local resources, such as water, quarried stone and timber, can be managed regionally or locally within a national framework. See [natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md).
-
-## Corrective taxes: a national framework, local and regional allocation
-
-A corrective tax raises more when more people use the taxed product, and less when fewer do. If many people smoke, more people pay the tax and more money is available for the healthcare and prevention efforts that smoking makes necessary. As smoking falls, the need and the tax revenue fall together.
-
-Responsibility is split between levels:
-
-* **The national level** decides which products are taxed, sets minimum rates, and provides formal processes and guidance. Consistent minimum rates matter: when Philadelphia introduced a city tax on sweetened drinks in 2017, sales in the city fell sharply, but [part of the fall](https://pmc.ncbi.nlm.nih.gov/articles/PMC6822675) was offset by shoppers buying just outside the city.
-* **Regional and local governments** decide how the revenue raised in their area is used, and try different ways to support people and reduce the harm. They could potentially add their own levies above the national minimum.
-* **International coordination** is needed where the harm crosses borders, such as with carbon.
-
-See [setting the rate and using the revenue](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md).
-
-## Why matching taxes to levels helps
-
-* **It is circular.** Each community funds itself from the value it creates, and the money it spends circulates back within it.
-* **It is accountable.** People can see what their tax pays for, and decisions are taken close to those affected.
-* **It supports plurality.** Different regions, nations and networks can choose their own rates and priorities, including how much support they provide and whether they share revenue with others.
-* **It is resilient.** A failure at one level is contained, rather than affecting every other.
-
-Each level needs clear responsibilities, so that services are neither funded twice nor left unfunded. Any level could return part of its revenue as a dividend. A dividend from land value tax is paid by the region that raises it, so it can be higher where a community has made its area more valuable, and it need not be the same across the nation. A nation can also choose to pay a small equal dividend to every resident from the money tax.
+A national government can cut a tax it collects when local receipts rise only if it can cover the resulting gap. Agree a transfer, move a responsibility with its funding or find an independent saving. The [worked accounts](../designing-a-better-tax-mix/a-worked-tax-shift.md#can-each-government-pay-its-own-bills) show why the combined total can conceal the entire problem.

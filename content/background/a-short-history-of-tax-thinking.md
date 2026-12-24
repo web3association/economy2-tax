@@ -6,23 +6,23 @@ description: >-
 
 # A short history of tax thinking
 
-Some ideas in this documentation are centuries old. Economists have argued for taxing land and charging for harm for more than two hundred years, and a holding charge on money was proposed more than a century ago. Other ideas are recent. They have been set out in the last few years, in this documentation and the [Money documentation](https://money.economy2.org), and have not yet been tested or widely debated. This page separates the two.
+Two questions run through the history of tax. How can a community raise what it needs while disturbing useful activity as little as possible? When would changing what people do be a reason to levy the charge in the first place?
 
 ## Classical foundations
 
-**Adam Smith (1776)** set out four maxims for a good tax in _The Wealth of Nations_: it should match ability to pay, be certain, be convenient to pay and cost little to collect. He judged ground rents a particularly suitable subject of taxation, because taxing them would not discourage any industry.
+**Adam Smith (1776)** proposed four tests in [The Wealth of Nations](https://www.econlib.org/library/Smith/smWN.html). Consider ability to pay, certainty, convenience and the cost of collection. He saw ground rents as especially suitable for taxation because landowners could receive them without producing the land.
 
-**David Ricardo (1817)** explained rent as the surplus that better or better-placed land earns over the least productive land in use. A tax on that surplus, he showed, falls on the landowner and cannot be passed on.
+**David Ricardo (1817)** explained how a site with better soil or access could earn a surplus over land that only just justified cultivation. A tax confined to that surplus can fall on the owner. A charge on each bushel can also change which land is worth farming.
 
-**John Stuart Mill (1848)** observed that landlords grow richer in their sleep, without working or taking risks, and proposed taxing future increases in land value.
+**John Stuart Mill (1848)** observed that landlords grow richer in their sleep, without working or taking risks, and proposed taxing future increases in land value. Compare [what that would leave with existing owners](../non-distortionary-taxes/land-value-taxation.md#why-not-tax-only-future-increases).
 
 ## Land and money
 
 **Henry George (1879)** argued in _Progress and Poverty_ that rising land values absorb the gains of economic progress, and proposed a single tax on land value to replace all others. The [Land documentation](https://land.economy2.org/background/henry-george-and-progress-and-poverty) covers his work.
 
-**Silvio Gesell (1916)** proposed in _The Natural Economic Order_ both a holding charge on money and public ownership of land, treating idle money and land held for speculation as related problems. **John Maynard Keynes (1936)** called the idea behind Gesell's stamped money sound, while warning that other assets would take money's place.
+**Silvio Gesell (1916)** proposed in _The Natural Economic Order_ both a holding charge on money and public ownership of land, treating idle money and land held for speculation as related problems. **John Maynard Keynes (1936)** called the idea behind Gesell's stamped money sound, while warning that other assets would take money's place. Much turns on [whether money that is cheap to keep holds back investment](../non-distortionary-taxes/holding-charges-on-money.md#could-it-lower-the-return-new-homes-must-earn).
 
-**Milton Friedman (1969)** argued the opposite case: because money costs nothing to create, holding it should cost nothing too.
+**Milton Friedman (1969)** examined how to remove the cost of holding extra money when providing it costs very little. Compare the value of ready access with the bargaining advantage of waiting.
 
 ## Correcting prices
 
@@ -32,44 +32,30 @@ Some ideas in this documentation are centuries old. Economists have argued for t
 
 ## Efficiency and equity
 
-**Frank Ramsey (1927)** showed that to raise revenue with least distortion, goods with less responsive demand should be taxed more heavily. The result is efficient but can conflict with fairness, since necessities are often the least responsive.
+**Frank Ramsey (1927)** asked how to raise a given sum while losing as little benefit from trade as possible. Under restrictive assumptions, including independent demands, taxing goods more heavily where demand responds less to price can help. Substitution between goods and the burden on people buying necessities change the answer. Compare the [Mirrlees discussion of taxing goods](https://ifs.org.uk/books/6-taxing-goods-and-services).
 
 **James Mirrlees (1971)** formalised the trade-off between redistribution and incentives in income tax. The **Mirrlees Review** (2011) applied modern economics to the whole UK system, recommending broader bases, fewer reliefs, the abolition of stamp duty and a land value tax on business and agricultural land.
 
-**Joseph Stiglitz and Richard Arnott (1979)** showed that, under certain conditions, the land rent a city generates equals the cost of the public goods that create it, a result known as the Henry George theorem.
+[**Richard Arnott and Joseph Stiglitz (1979)**](https://cooperative-individualism.org/arnott-richard-and-joseph-stiglitz_aggregate-land-rents-1979-nov.pdf) related aggregate land rents to spending on local public goods in models of an optimally sized city. This Henry George theorem gives a reason to examine the value that shared services create. A town with fixed boundaries, inherited debt and unequal needs cannot infer its [annual receipts](../non-distortionary-taxes/how-much-can-these-taxes-raise.md) from that result.
 
 **The Henry Review (2010)** in Australia recommended replacing stamp duties with land tax and introducing a resource rent tax, both of which shaped later reforms.
 
-## Demurrage: an old idea that stayed on the margins
+## Charging for money over time
 
-Land value taxation has been debated continuously and used in places such as Denmark, Pennsylvania and Australia. Demurrage has had far less attention in the century since Gesell.
+In the 1930s [the Austrian town of Wörgl](https://www.vwgh.gv.at/150-Jahre-VwGH/202620.html) issued local certificates to pay for municipal work. Keeping a certificate at face value required a stamp costing 1% each month. Exchanging it for banknotes through the municipality cost 5%. A holder expecting to wait six months would spend 6% of face value on stamps, more than the immediate exchange cost. A shopkeeper able to pass it on before the next stamp fell due could avoid either expense. The municipality also put people to work. A change in employment there cannot isolate the effect of the stamp charge.
 
-* **Local experiments in the 1930s.** The Austrian town of Wörgl issued stamped notes in 1932 and 1933 until the national bank stopped it, and Irving Fisher campaigned for stamp scrip in the United States in 1933.
-* **Regional currencies.** A few local currencies, such as Germany's Chiemgauer since 2003, have used a holding charge on a small scale.
-* **Occasional academic proposals.** After 2008, a few economists, such as [Willem Buiter](https://www.nber.org/papers/w15118), discussed taxing currency so that interest rates could fall below zero. They treated it as a tool of monetary policy, not as a permanent source of public revenue.
+Germany's [Chiemgauer](https://www.chiemgauer.info/mitmachen/unsere-zahlungsmittel) uses stamps to keep notes current alongside the euro. These cases raise questions about the cost of waiting and what people use instead. They cannot tell us the response of a whole economy using a single national schedule.
 
-No national currency has used a holding charge. One practical obstacle was that paper notes had to be stamped by hand. Digital money and Web3 networks remove that obstacle, because a ledger can apply the charge automatically.
+[Willem Buiter](https://www.nber.org/papers/w15118) examined a charge on currency as a way of allowing nominal interest rates to fall below zero. The [standing charge discussed here](../non-distortionary-taxes/holding-charges-on-money.md) serves a different purpose. The advantage of holding money can persist when market rates are positive. Collecting the charge electronically can lower the cost of applying it while raising questions of privacy, reliable access and control over the rate.
 
-## Recent proposals
+## How the proposals fit together
 
-The following proposals are recent, developed in the last few years in the Money documentation and here. Some have small precedents, but none has been tried at scale.
+The [Mirrlees Review](https://ifs.org.uk/books/tax-design) and the [Henry Review](https://treasury.gov.au/review/the-australias-future-tax-system-review) show how far changes to familiar taxes might go. George's single tax asks how much of the job a community could do with location rents alone. Gesell raises a further question. Even if those rents paid for everything, who could afford to wait while others needed money?
 
-| Proposal                                                                                                                                                                                                              | Where it is developed                                                                                                                                                                                                                              | Nearest precedent                                                                                                                                                                         |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Money moving onto Web3 networks, where a holding charge is applied automatically by the protocol                                                                                                                      | Money documentation: [from physical exchange to Web3 exchange](https://money.economy2.org/web3-networks/from-physical-exchange-to-web3-exchange)                                                                                                        | Gesell's stamped notes, stamped by hand                                                                                                                                                   |
-| A holding charge on a Web3 network coin, paid into a treasury that funds node operation and open protocols able to replace centralised platforms, with reduced charges for lending, liquidity, staking and collateral | Money documentation: [why apply demurrage to the network coin?](https://money.economy2.org/web3-network-coins/why-apply-demurrage-to-the-network-coin); this documentation: [Web3 network coin taxes](../non-distortionary-taxes/web3-network-coin-taxes.md) | Freicoin, launched in 2012, charged about 5 per cent a year on a cryptocurrency but stayed small. Some networks fund development from new coin issuance, which dilutes all holders alike. |
-| A holding charge on a national currency as a permanent tax                                                                                                                                                            | [Holding charges on money](../non-distortionary-taxes/holding-charges-on-money.md)                                                                                                                                                                 | Proposed by Gesell; never adopted by a nation                                                                                                                                             |
-| A minimum deposit in the currency as the condition for full access to public services                                                                                                                                 | [Public services and collateral in the currency](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md)                                                                                                                     | Governments requiring taxes to be paid in their own currency                                                                                                                              |
-| Security deposits for visitors, and contract collateral held in the currencies and network coins a nation designates                                                                                                  | [Public services and collateral in the currency](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md)                                                                                                                     | Visa bonds, bail, tenancy deposits and performance bonds, held in ordinary money                                                                                                          |
+Each of the [five core taxes](../introduction/the-five-core-taxes.md) requires a separate case. A network that uses a coin as shared money can apply a related charge to its own balances and fund its own maintenance. Responsibility follows the decision and the obligation. A condition such as [requiring a deposit for public services](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) needs its own justification. It does not follow from accepting Gesell's argument.
 
-## What is new here
+Compare the [case for each recommendation](../objections-evidence-and-open-questions/what-the-research-establishes.md) with the [conditions for removing existing taxes](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md). Evidence for a charge on one base leaves the choice of the next tax to cut open.
 
-Each established idea has had its advocates, and some have been tried. What is new is the combination and a clear commitment:
+## Who should keep a claim on the surplus?
 
-1. **Five core taxes chosen together:** land, natural resources, national money, network coins and harm.
-2. **Each matched to a level of responsibility**, from local land value taxes to global network coin taxes. See [the five core taxes](../introduction/the-five-core-taxes.md).
-3. **A stated goal of phasing out income tax, capital gains tax and corporation tax**, gradually but without stopping, wherever the core taxes can carry the load. See [the long-term goal](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md).
-
-The nearest precedent is Henry George's single tax, which also aimed to replace other taxes but relied on land alone. Recent official reviews, such as the Mirrlees and Henry reviews, recommended moving towards land and away from transaction taxes, but kept income and corporation taxes as the main sources of revenue.
-
-Because the recent proposals are new, they lack the evidence behind land value and corrective taxes. [What the research establishes](../objections-evidence-and-open-questions/what-the-research-establishes.md) separates what is well supported from what still needs to be tested.
+The question of who owns a productive organisation leads to a different set of proposals. [Turnbull, Schweickart and Felber](../tax-and-ownership/alternatives-to-perpetual-ownership.md) consider gradual transfers, public investment funded by a charge on business assets and direct limits on concentration. Compare their answers with a [tax on the same profits](../the-main-types-of-tax/taxes-on-company-profits.md). Even when both arrangements share the income equally, different people may still decide the future of the organisation.

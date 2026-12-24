@@ -1,35 +1,31 @@
 ---
-description: >-
-  How contributions on wages fund social insurance, why they tax jobs, and how
-  they can be phased out.
+description: "Who gains from lower contributions, how hiring can respond and how to protect insurance and pension rights."
 ---
 
 # Payroll taxes and social insurance contributions
 
-Social security contributions were the largest single category of tax in the OECD in 2023, at [25.5 per cent of revenue](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en/full-report/tax-levels-and-tax-structures-1965-2024_2033f3ea.html). They fund pensions, unemployment benefits and, in many countries, health insurance. Because they fall only on earnings from work, they are in effect a second tax on jobs.
+A weekly wage of £500 with £50 paid by the employer on top and £25 deducted from the employee costs the firm £550. The worker receives £475 before other taxes. Compare that £75 difference with the value of any extra pension or insurance entitlement it secures. A separate payroll tax may buy no extra benefit for this worker.
 
-## How they work
+Social security contributions accounted for an average [25.5% of tax revenue in OECD countries in 2023](https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en.html). Removing a contribution does not remove the claims it financed.
 
-Contributions are charged as a percentage of wages. Employees pay a share through deductions from pay, and employers pay a further share on top of the wage. Some countries also charge separate payroll taxes that are not linked to any benefit.
+## Who benefits from a £20 cut?
 
-In the UK, employees and employers pay National Insurance contributions. Employees' contributions build entitlement to the state pension and some other benefits.
+At a fixed gross wage, cutting the employer charge by £20 reduces hiring costs to £530. Cutting the employee deduction by £20 raises take-home pay to £495. Both narrow the difference by £20. If employers must compete for scarce staff, some of the first cut can also reach workers. If wages are fixed by agreement or already at a minimum, employment or margins may respond instead.
 
-## What they do well
+[Gruber's study of Chile](https://www.nber.org/papers/w5053) found a shift into wages without a detectable employment effect among the manufacturing firms studied. A [Swedish cut for young workers](https://www.nber.org/papers/w23976) was associated with a rise of about two to three percentage points in their employment rate relative to slightly older workers, with little relative change in take-home wages. Most of the gain came from fewer people leaving jobs. A policy that helps existing workers stay may do less for someone seeking a first job. A targeted change can also shift opportunities between ages. Check hiring and retention across the whole workforce before treating it as an increase in jobs.
 
-* **They link paying in to receiving.** People can see what their contributions buy, which builds support for the system and fits the [benefit-received idea of fairness](why-we-tax.md).
-* **They pool risk across a working life.** Contributions in good years fund support in illness, unemployment and old age.
-* **They are cheap to collect.** Employers deduct and pay them alongside income tax.
+## Will the next Saturday shift pay more?
 
-## Their problems
+[Plan B](../designing-a-better-tax-mix/a-worked-tax-shift.md) cuts the employee rate by two percentage points on up to £15,000 of qualifying pay per worker. That is worth £300 a year to someone already earning £15,000. Their next £100 still faces the old contribution rate. For a worker on £14,950, only £50 of the next £100 qualifies, a gain of £1. For someone on £10,000, the whole shift qualifies, saving £2 before taxes and benefit withdrawal.
 
-**They tax hiring.** The employer's share raises the cost of every job. Over time most of that cost is passed back to workers as lower wages. [Gruber's study of a Chilean reform](https://www.nber.org/papers/w5053) found employer contributions fully shifted onto wages.
+If the clinic needs more people to take a first job, a cut near the bottom can help. If it needs an existing nurse above the limit to take another shift, compare [childcare, transport and withdrawal of help](taxes-on-personal-income.md#what-does-the-next-shift-pay). A gain in annual take-home pay alone gives little reason to expect the extra shift. If two employers each give the full relief, reconcile the claims without leaving the employee an unexpected year-end debt.
 
-**They fall only on work.** Rental income, dividends, capital gains and pensions usually pay no contributions. A worker and a landlord with the same income can pay very different amounts.
+## What happens to the insurance?
 
-**They are often regressive at the top.** Many systems cap contributions or cut the rate above a threshold. UK employees pay 8 per cent on most earnings but 2 per cent above an upper limit.
+Suppose a scheme owes £1 million in annual benefits and collects £1 million. A contribution cut of £150,000 needs £150,000 of continuing funding. A reserve of £300,000 covers two years at unchanged costs. If a recession lowers the remaining contributions by £50,000 and raises claims by £100,000 the reserve lasts one year. A region losing its main employer may need a [larger pool](../designing-a-better-tax-mix/when-regions-cannot-cover-the-same-services.md) precisely when local receipts fall.
 
-**The employer's share is hidden.** Workers rarely see it on their payslip, so its cost is less visible than income tax at the same rate.
+Preserve existing pension credits, portability on moving and protection during illness, care and unemployment. Decide how new rights accrue for carers and people with interrupted work. Retain contributions that buy valuable additional cover where the alternative would weaken participation or insurance. Replace the part that simply taxes a job where a better base is available.
 
-## Long-term direction
+Prefer cutting the employer side where the cost of hiring is the binding constraint. Favour the employee side or [refundable support](taxes-on-personal-income.md) where the problem is what a person keeps. If the next payroll date is too soon to renegotiate wages, that distinction matters immediately.
 
-Employer contributions are among the first taxes to reduce, because they fall directly on hiring. As revenue from land and money grows, contributions can fall in steps and eventually end. Insurance against unemployment and disability then becomes mainly a regional responsibility, funded from land value tax, and pensions are funded regionally or, where a nation's regions agree, from the money tax. Entitlements already built up are honoured in full. After that, each region sets the level of support, so it can differ between regions.
+The [national budget](../designing-a-better-tax-mix/a-national-budget.md#which-taxes-fill-the-gap) follows a reduction on the first part of each worker's qualifying pay and a later cut across the whole base. The cost of the insurance remains in the accounts.

@@ -1,42 +1,38 @@
 ---
-description: >-
-  How the UK's tiered levy changed recipes, and what sugar taxes have done in
-  the UK and Mexico.
+description: "How the original British levy encouraged new recipes and why the fall in sugar across all drinks was much smaller than in the highest band."
 ---
 
 # Sugar and sugary drinks
 
-Sugary drinks are a leading source of added sugar in many diets, especially children's. Taxes on them are newer than tobacco duties, and their design matters as much as their rate. The UK's levy shows that a tax can work mainly by changing the product rather than by raising its price.
+A drinks maker can keep selling the same number of bottles and cut the sugar in each. A duty on litres alone offers little reward for that change. A charge related to sugar content gives the producer a reason to change the recipe.
 
-## Two designs
+## How much difference does the design make?
 
-**A flat charge per litre** taxes all sugary drinks the same, whatever their sugar content. Mexico introduced a tax of one peso per litre in 2014, roughly 10 per cent of the price.
+Mexico introduced a peso per litre charge on qualifying drinks in 2014. A [study of urban households](https://pubmed.ncbi.nlm.nih.gov/26738745/) estimated that purchases of taxed drinks fell 6% on average that year and 12% in December against the expected trend. Purchases of untaxed drinks rose, particularly bottled water.
 
-**A tiered charge by sugar content** taxes drinks more heavily the more sugar they contain, and exempts those below a threshold. The UK's Soft Drinks Industry Levy, announced in March 2016 and in force from April 2018, charges producers and importers:
+The [original UK levy](https://www.gov.uk/government/publications/soft-drinks-industry-levy/soft-drinks-industry-levy) took effect in April 2018. These are the launch rates for drinks it covered.
 
-| Sugar per 100 ml | Levy per litre |
-| ---------------- | -------------- |
-| Under 5 g        | None           |
-| 5 g to under 8 g | 18p            |
-| 8 g or more      | 24p            |
+| Sugar per 100 ml | Original levy per litre |
+| --- | ---: |
+| Under 5 g | None |
+| 5 g to under 8 g | 18p |
+| 8 g or more | 24p |
 
-A flat charge works mainly through consumers buying less. A tiered charge gives producers a strong reason to cut sugar so that their drinks fall into a lower band or out of the tax altogether.
+The rates [rose to 20.8p and 27.8p](https://www.gov.uk/guidance/check-if-your-drink-is-liable-for-the-soft-drinks-industry-levy) on 1 April 2026.
 
-## What happened in the UK
+At the launch rates, moving from 5 g to 4.9 g saves 18p a litre. Moving from 7 g to 5 g saves nothing. Use bands where a clear target makes reformulation easier or tests can only distinguish broad ranges. A charge per gram above an allowance rewards each further reduction while the drink remains taxable. Use it where measurement is reliable and the smaller changes matter.
 
-* **Manufacturers reformulated**, many before the levy took effect. A [study of supermarket listings](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301890) found the share of drinks below the 5 g threshold rose and the share in the top band fell, with the change continuing to 2020.
-* **Households bought much less from the taxed bands.** A [study of household purchases](https://doi.org/10.1136/bmjopen-2023-077059) found that a year after the levy, sugar bought in top-band drinks was 43 per cent lower than expected. Across all soft drinks, the volume bought rose slightly, but the sugar in them fell by about 3 per cent. Purchases of confectionery and alcohol did not rise.
-* **Childhood obesity may have fallen.** A [study of school measurements](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004160) associated the levy with an 8 per cent relative fall in obesity among girls aged 10 to 11, largest in the most deprived areas. It found no change for boys or younger children, and the link is an association rather than proof.
-* **Revenue was lower than first forecast**, because so many drinks were reformulated. That is the measure of the levy's success.
+A threshold rewards changes only as far as the line. The UK government [plans to lower its first threshold](https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper) to 4.5 g from 1 January 2028 and to include many milk and plant-based drinks with added sugar. A drink reformulated to 4.9 g would become taxable again. Moving the line can restart reformulation. It also tells producers that a target they have met may not last.
 
-## What happened in Mexico
+## What changed in Britain?
 
-A [study in the BMJ](https://www.bmj.com/content/352/bmj.h6704) found that purchases of taxed drinks in 2014 were 6 per cent lower than expected on average, and 12 per cent lower by December. The fall was largest in low-income households. Purchases of untaxed drinks, mainly bottled water, rose.
+[Product listings](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301890) show changes in the drinks on offer. The [2023 analysis of household purchases](https://pubmed.ncbi.nlm.nih.gov/38052470/) compared March 2019 with the trend expected without the levy.
 
-## Household budgets
+* Households bought 42.6% less sugar in the highest band, a fall of 16.2 g per household a week. A reformulated drink could leave that band even if its customers kept buying it.
+* Across **all soft drinks**, volume rose 2.6% and sugar fell 2.7%, about 8 g per household a week. The estimated fall across all drinks was 8.2 g smaller than the fall in the highest band alone. Products moving into other bands can explain part of that difference. The 95% confidence interval for the total fall ran from 2.4 to 13.6 g. The researchers found no clear increase in purchases of confectionery or alcohol.
 
-Under a tiered design, consumers who switch to reformulated or low-sugar drinks pay nothing extra. The cost falls mainly on producers who do not reformulate and on consumers who keep buying the highest-sugar products.
+Purchases tell us little about who drank what outside the home. An [English study of school measurements](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004160) associated the levy with about 8% lower obesity prevalence in girls aged 10 to 11 relative to the expected level, a difference of 1.6 percentage points. It found no comparable overall reduction for boys of that age or younger children. Other changes over the period could have contributed.
 
-## Extending the idea to food
+## When to extend a levy
 
-Taxing food by its nutrient content is harder, because foods vary far more than drinks. Denmark introduced a tax on saturated fat in 2011 and repealed it in 2013, citing cross-border shopping and administrative cost. Reformulation targets and tiered levies on specific categories have proved more workable.
+A drink in a zero band attracts no duty. A firm could spread its costs across several products, so even families who switch could pay more. Compare the price of an affordable alternative, the whole diet and the outcome for those most exposed. If the aim is to protect children in school and most substitution occurs there, changing what schools supply may achieve more at lower cost. Evidence about soft drinks alone cannot justify a tax on every food containing sugar.

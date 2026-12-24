@@ -1,153 +1,58 @@
 ---
-description: >-
-  Which taxes to phase out, in what order, the five core taxes that replace
-  them, what each could fund, and the tests each step must pass.
+description: "Which taxes to reduce first, what each alternative could fund and when a remaining tax still serves a purpose."
 ---
 
 # The long-term goal: replacing harmful taxes
 
-The goal is to remove, over time, the taxes that do most harm, and to raise public revenue instead from five core taxes on land, natural resources, money, network coins and harmful activities. The change is gradual, but its direction is fixed: keep going until the harmful taxes can be removed wherever the core taxes can carry the load.
+Look first at charges on scarce locations, spendable balances in national and network currencies, natural resources and harm. They address problems that can persist even if a government has enough income. Use the dependable receipts to remove taxes that obstruct useful work, building, saving, exchange and enterprise. Take the next pound from the place where doing so solves the most pressing problem at the least cost to people.
 
-## Where the system ends up
+For each continuing charge, ask what would happen at a lower rate once people adapted. If the lower rate [preserves the same stock](how-much-should-we-collect.md), limits the advantage of holding money or secures the agreed share of rent just as well, use it. If a [public lease already collects the rent](../non-distortionary-taxes/land-value-taxation.md#how-much-should-the-public-collect) or a [binding limit already protects the supply](../corrective-and-natural-resource-taxes/natural-resource-taxes.md), identify the remaining purpose before collecting more. Use any surplus after existing commitments and justified tax reductions for other public goods or services.
 
-A mature system relies on five core taxes, with responsibility for each given to the level best able to carry it, as [the five core taxes](../introduction/the-five-core-taxes.md) explains:
-
-| Core tax                                                                                                                                                                            | Main level                                        | Funds                                                                                                 |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [Land value tax](../non-distortionary-taxes/land-value-taxation.md)                                                                                                                 | Local and regional                                | Local and regional services, including schools, transport, planning and support for residents in need |
-| [Natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md)                                                                                        | Regional and national                             | Conservation, public services and savings for future generations                                      |
-| [Money tax](../non-distortionary-taxes/holding-charges-on-money.md), with a [public-services deposit](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md) | National                                          | National government, defence, international relations, national infrastructure and national law       |
-| [Web3 network coin tax](../non-distortionary-taxes/web3-network-coin-taxes.md)                                                                                                      | Global                                            | Network operation, open protocols and global digital infrastructure                                   |
-| [Corrective taxes](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md)                                                                                         | National framework; regional and local allocation | Services that deal with the harm                                                                      |
-
-Any level can return part of its revenue as a **dividend**, which can differ between regions. Broad taxes such as VAT remain only if, and for as long as, the core taxes fall short.
+Start from [what each charge achieves when services are paid for](how-much-should-we-collect.md). Then [compare complete budgets](comparing-complete-tax-systems.md) before deciding how much income to surrender. A town can choose a smaller change while its valuers learn to distinguish sites from improvements.
 
 ## What each core tax could fund
 
-Each core tax funds the responsibilities of the level that collects it, and each base suits a different kind of spending. Land revenue is steady and grows with the economy, so it suits core local services. Money tax revenue reaches every holder of the currency, so it suits responsibilities the whole nation shares. Network coin revenue comes from users everywhere, so it suits shared global infrastructure and global public goods.
+| Source | First claim on the proceeds | What limits the commitment? |
+| --- | --- | --- |
+| [Site value](../non-distortionary-taxes/land-value-taxation.md) | Schools, transport, safety, housing, care and local support | Assessments, lease income already collected, appeals, deferrals and regional differences |
+| [National money](../non-distortionary-taxes/holding-charges-on-money.md) | Essential national public services, including payments, courts, infrastructure, defence and common commitments to residents | Affordable reserves, changes in demand and equivalent payment claims |
+| [Web3 network money](../non-distortionary-taxes/web3-network-coin-taxes.md) | Operation, maintenance and improvement of the network and its ecosystem, then wider public goods | The network governs this revenue. Only count transfers it has agreed to make |
+| [Natural wealth](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) | Monitoring, restoration, conserving scarce supplies and saving for future generations | Non-renewable assets run out. Deduct the cost of closures and guarantees |
+| [Harm](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md) | Prevention, treatment, cleaner alternatives and compensation for households facing unavoidable costs | The need for care can outlast the stream of receipts |
 
-**A general intention, not a fixed rule.** How much each core tax can raise is not yet well understood, and the amounts will differ between places and change over time. The lists below show the level each tax suits and the responsibilities that fit it, not a rule on how its revenue must be spent. A level whose own tax raises more than its responsibilities need can choose to help fund wider concerns. Land value tax revenue could support national priorities, and money tax revenue could support regional services, but only where people are willing to share it. Regions that disagree deeply may keep their revenue for their own services, so a level whose tax raises less cannot count on help from others, as [sharing between regions](../introduction/the-five-core-taxes.md#sharing-between-regions-is-a-choice-not-a-guarantee) explains. What matters is that each responsibility is clearly assigned to a level that can fund it.
+Schools can benefit from a public site lease, a national contribution or open teaching materials funded by a network. Show which part of the school budget each one actually covers. A freely available textbook is valuable. It cannot pay a teacher. Treat inherited obligations such as pensions, outstanding debt and guarantees as spending commitments before deciding on dividends.
 
-**Corrective taxes are the exception.** They are not meant to be a large or secure source of revenue. When a corrective tax works, use falls and its revenue falls with it, which is a success rather than a shortfall. Their revenue should therefore be tied firmly to the services that deal with the harm, and to rebates for those who bear the tax, not to services that need steady funding. The land, money and network coin taxes fall on bases that do not shrink in this way, so they provide the steady revenue that public services rely on. Natural resource revenue sits between the two. It is steadier than corrective revenue but still volatile, and non-renewable revenue runs out, which is why part of it is [saved](../corrective-and-natural-resource-taxes/natural-resource-taxes.md).
+## Which costs can service fees cover?
 
-[**Land value tax**](../non-distortionary-taxes/land-value-taxation.md)**: services that make a place valuable, and support for its residents**
+An applicant can pay for work they request, while everyone benefits from an accurate public register. Decide [which share users should fund](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) before calculating the remaining call on taxes. Prefer simple, low fees where they cover useful work and protect access. If the problem is a rush of requests, compare [fair limits](../public-service-fees-and-responsible-use/preventing-excessive-use.md) even when the service already pays for itself.
 
-Good schools, transport, safety and parks are reflected in the value of nearby land. A local land value tax collects part of that value to pay for them. Because most support for residents is regional, it also funds each region's own welfare system.
+Include applicants who stop using the service and businesses passing charges to customers. A £1 million fall in tax financed by £1 million of new fees shifts the bill. Include collection costs, the useful activity forgone and any waste avoided. A change can be fairer even if running the service costs the same. Use [the actual reduction in general funding](../public-service-fees-and-responsible-use/what-can-service-fees-fund.md) once, in the budget of the authority that bears the cost.
 
-* Local roads, pavements, street lighting, cycle routes and buses
-* Regional transport, such as trams, metro systems and regional rail
-* Schools and early years
-* Neighbourhood policing, and fire and rescue
-* Parks, libraries, leisure centres and local culture
-* Waste collection, street cleaning, drainage and local flood protection
-* Planning, building control and land valuation
-* Social housing and homelessness services
-* Support for people who are unemployed, disabled or on low incomes, through regional support structures
-* Healthcare, adult social care and public health, where the region provides them
-* A regional or local dividend, which can be higher where a community has made its area more valuable
+## Which tax should go first?
 
-[**Money tax**](../non-distortionary-taxes/holding-charges-on-money.md)**: responsibilities the whole nation shares**
+Suppose a town can collect another £1 million a year on sites without including improvements. A £1 million cut in transfer duty, a cut on buildings and a cut on entry into work are all affordable individually. Which would let people make a decision that is currently blocked?
 
-A nation's currency is held by all its members, so a charge on it suits the responsibilities they share, including running the currency itself. These responsibilities can be kept narrow. Where a nation's regions disagree deeply, the money tax may fund only the core national responsibilities, leaving welfare and most public services to regions.
+* **Start with moves** where a high charge on sale prevents families downsizing, moving near a carer or taking a new job. Prefer [recurring site bills](../the-main-types-of-tax/taxes-on-property-and-transactions.md) where valuations and recovery are reliable. If homes cannot be built and hardly anyone moves, a duty cut may mainly increase the prices sellers obtain.
+* **Start with improvements** where an extension is taxed heavily, permission and finance are available and duty is already low. Exempt new construction from assessment increases attributable to the work while preparing separate site valuations. Otherwise exemptions for today's projects can favour demolition over repair.
+* **Start with low earnings** where taxes, benefit withdrawals and work costs leave little from taking a shift. Compare a [refundable credit](../the-main-types-of-tax/taxes-on-personal-income.md) with lower contributions and access to childcare. A higher personal allowance misses someone already below it. Protect [insurance rights](../the-main-types-of-tax/payroll-taxes-and-social-insurance-contributions.md) under each option.
+* **Start with investment** where the tax system turns worthwhile projects into losses. Allow [proper recovery of costs and losses](../the-main-types-of-tax/taxes-on-company-profits.md) even at a large firm. Where compliance alone blocks entry, simplify filing. A small local owner can also control the only available site or marketplace. A blanket exemption rewards that position too.
 
-Core national responsibilities:
+For a numerical comparison, suppose replacing duty restores 100 moves with £3,000 of benefit each after moving costs. Cutting tax on new buildings by the same amount enables 20 projects with £12,000 net benefit each. On those assumptions the moves gain £300,000 and construction £240,000. At 25 such projects the benefits tie. At 26 the ranking reverses. If 30 of the moves would have happened next year anyway, count only the value of bringing them forward. At £500 each, the revised gain is £210,000 + £15,000 = £225,000. Even 20 projects now offer more. Count only additional activity, net of displaced projects, and apply the same allowance for collection costs and losses to existing users. A pound accruing to a family without safe housing may deserve more weight. Publish that choice.
 
-* National government, the legislature, national courts and national regulators
-* Defence, intelligence and national security
-* Foreign affairs, diplomacy and international aid
-* Borders, immigration and the [visitor-deposit system](../non-distortionary-taxes/public-services-and-collateral-in-the-currency.md)
-* National infrastructure: motorways, national rail, the energy grid, ports, airports and major flood defences
-* Running the currency: its ledger, the rules for deposits and collateral, and financial regulation
-* Interest on national debt during the transition
+## What if the new charges work perfectly?
 
-Only where the regions agree to share:
+Suppose annual site value reaches the community, holding money offers no lasting low-risk gain and pollution is within agreed limits. A family can still inherit a controlling interest in the only trading platform. An employee can still turn earnings into lightly taxed dividends. The platform can still deny a rival access. And a region with few valuable sites can still face a large care bill.
 
-* State pensions
-* National standards and baseline funding for healthcare, with specialist care and medical training
-* Universities and national research but some or most of this might be funded by global public goods funding from Web3 network coin taxes
-* Baseline funding for poorer regions
-* A small equal dividend for every resident
+Address the underlying right where possible. Open entry, tender scarce licences, separate ownership from control or share the return directly. Use a [tax on remaining rents](../the-main-types-of-tax/taxes-on-company-profits.md), [consistent treatment of gains and earnings](../the-main-types-of-tax/taxes-on-investment-income-and-capital-gains.md) or [a charge on large transfers](../the-main-types-of-tax/taxes-on-wealth-inheritance-and-gifts.md) where they solve problems the core charges leave open. Reconsider them when those problems disappear. Removing them simply because another source raises enough can reward a privileged owner.
 
-[**Web3 network coin tax**](../non-distortionary-taxes/web3-network-coin-taxes.md)**: shared digital infrastructure and global public goods**
+Even a competitive firm can give a retired founder a permanent veto over appointments. If the problem is a decision people cannot challenge, [change who can decide](../tax-and-ownership/who-keeps-the-right-to-decide.md). Where a sale would help but after-tax prices stand in the way, compare [conditional relief with a direct right to participate](../tax-and-ownership/a-workshop-changes-hands.md). Preserve funding and the [functions of each tax](../tax-and-ownership/when-can-taxes-on-profits-and-gains-fall.md) even if nobody changes ownership.
 
-A network serves users everywhere, so its tax funds infrastructure that no single nation or company should own. The network's treasury allocates the revenue, as the Treasuries documentation's page on [funding responsibilities](https://docs.web3treasuries.org) describes.
-
-* Running nodes and securing the network
-* Developing and maintaining protocols, including security audits
-* Open protocols that can replace centralised platforms: social networking, marketplaces, search, messaging, identity, payments and app distribution
-* Open-source tools, shared standards and developer education
-* Global public goods, such as open scientific and medical research, open data and environmental projects
-
-[**Natural resource taxes**](../corrective-and-natural-resource-taxes/natural-resource-taxes.md)**: the value of nature and the cost of using it**
-
-Resource revenue is volatile and, for non-renewable resources, temporary. It suits conservation, saving for the future and one-off costs better than permanent services.
-
-* Conservation and restoration of fish stocks, forests, aquifers and habitats
-* Monitoring and enforcing limits on extraction and the terms of licences
-* Cleaning up and decommissioning extraction sites
-* A wealth fund that saves part of non-renewable revenue for future generations, as Norway does
-* Support for communities when a resource runs out or extraction ends
-* Research into substitutes, efficiency and recycling
-* A resource dividend, such as the one Alaska pays from its oil revenue
-
-[**Corrective taxes**](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md)**: services that deal with the harm**
-
-Regions and localities decide how to use the revenue within the national framework, as [setting the rate and using the revenue](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md) explains.
-
-* **Tobacco:** treating smoking-related illness, free help to quit, prevention for young people, and enforcement against smuggling
-* **Alcohol:** addiction treatment, liver services, emergency care and policing of late-night disorder
-* **Sugary drinks:** dental care, diabetes and obesity services, and school sport and healthy meals. The UK used its soft drinks levy to [double the primary school PE and sport premium](https://www.gov.uk/government/news/pe-and-sports-premium-doubles-to-320-million) to £320 million a year and to fund breakfast clubs.
-* **Carbon and fuel:**[rebates](keeping-the-system-fair-to-low-incomes.md) to households, insulation for low-income homes, public transport and climate adaptation
-* **Congestion charges:** public transport, walking and cycling
-* **Pollution charges:** clean-up, monitoring and treating the health effects
-
-**Areas funded by more than one tax**
-
-| Area                 | Who funds what                                                                                                                                                                                                                                                                                          |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Healthcare           | **Land value tax:** healthcare provided by the region, local public health and social care. **Corrective taxes:** care for harm-related illness, and prevention. **Money tax:** national standards and baseline funding, only where the regions agree.                                                  |
-| Education            | **Land value tax:** schools and early years. **Money tax:** universities and national research, where the regions agree. **Network coin tax:** open learning tools.                                                                                                                                     |
-| Transport            | **Land value tax:** local and regional transport. **Money tax:** national roads, rail and ports. **Congestion and fuel charges:** public transport.                                                                                                                                                     |
-| Policing and justice | **Land value tax:** local policing. **Money tax:** national courts, serious crime and borders. **Security deposits:** the costs of offences by visitors.                                                                                                                                                |
-| Environment          | **Natural resource taxes:** conservation and limits on use. **Carbon and pollution taxes:** clean-up and adaptation. **Land value tax:** parks and local flood protection.                                                                                                                              |
-| Social protection    | **Land value tax:** support for unemployment, disability and low incomes through regional structures, and a regional dividend. **Natural resource taxes:** a resource dividend. **Corrective taxes:** rebates. **Money tax:** optionally, state pensions and a small equal dividend for every resident. |
-
-## What goes, and in what order
-
-Each tax below is removed before the one after it. Large taxes are reduced over several stages, so the reductions overlap: [a gradual transition](phasing-in-a-tax-shift-and-keeping-it-accountable.md) shows when each starts and ends.
-
-1. **Stamp duty and other transaction taxes.** They do the most damage per pound raised and are the easiest to replace with a recurring land charge.
-2. **Corporation tax on small and local businesses.** It raises comparatively little, falls on the least mobile businesses, and removing it gives the fastest relief to the businesses that keep profits circulating locally.
-3. **Employer payroll contributions.** A tax on every job created. Reduced, then ended, with existing pension entitlements honoured.
-4. **Taxes on buildings.** The land part of property taxes becomes the land value tax from the first stage, and the rate on buildings falls in steps until it reaches zero.
-5. **Corporation tax on other domestic companies.** First restricted to distributed or above-normal profits, then phased out.
-6. **Capital gains tax and taxes on interest and dividends.** Phased out as land and money charges reach the gains and balances they were aimed at.
-7. **Income tax.** The personal allowance rises first, then rates fall, then the tax is removed.
-8. **Corporation tax on large international companies and platforms.** Kept, with platform revenue taxed where users are, until open networks have replaced the rent-seeking platforms. See [taxes on company profits](../the-main-types-of-tax/taxes-on-company-profits.md).
-9. **VAT and any remaining broad taxes.** Reduced last, and kept only while needed.
-
-Tariffs can go at any stage. Wealth and inheritance taxes become less necessary once land and money are charged directly.
-
-## Why this order
-
-* **The most damaging taxes go first.** Transaction taxes rank among the [least efficient](../problems-with-distortionary-taxes/which-distortions-matter-most.md) of the major taxes. Taxes on small firms' profits fall on the most local and least mobile enterprise, and employer contributions tax every job created.
-* **Property taxes do little harm, so their building part goes in steps.** Recurring property taxes rank among the least harmful major taxes, and only the part that falls on buildings discourages anything useful. Moving them onto land begins in the first stage, because that is how the land value tax is introduced, but the tax on buildings is phased out gradually and ends after the more harmful taxes above. Pittsburgh and other Pennsylvania cities have used split-rate taxes of this kind, taxing land more heavily than buildings.
-* **Small taxes go quickly, and large ones wait for the core taxes to grow.** Removing corporation tax on small businesses costs little revenue. Income tax and VAT raise the most, so they go last.
-* **Some harm is removed before the tax goes.** Restricting corporation tax on other domestic companies to distributed or above-normal profits removes most of its effect on investment early. The rest goes later, because while income tax remains, a tax on company profits stops owners sheltering income inside companies.
-* **No step opens a route around a tax that remains.** While income tax exists, owners who take profits out of their own companies pay income tax on them, so removing corporation tax on small firms does not turn wages into untaxed profit. The UK learned this after setting a zero rate on the first £10,000 of company profits in 2002: many self-employed people incorporated to use it, and the rate was abolished in 2006.
-* **Progressivity is never lost.** Income tax, the main progressive tax today, goes late, after land and money charges and dividends are in place to do that job.
-* **Rent-seeking platforms are taxed until they are replaced.** Keeping corporation tax on large international and platform companies narrows their advantage over open networks and speeds the change.
+The [complete budget](a-national-budget.md) also tests the opposite case. If a reform removes an exclusive right, a tax on that right can disappear along with it. Allow for that loss before spending the proceeds.
 
 ## Three tests for every step
 
-Each reduction goes ahead only when the previous step has passed three tests:
+1. **Can each authority pay?** Compare continuing net receipts with continuing obligations. Distinguish losses from delays and check [the first bad year](a-worked-tax-shift.md#stress-tests) as well as the average. Identify the payer for any promised [common standard](when-regions-cannot-cover-the-same-services.md).
+2. **Can people meet their needs?** Calculate what each [household keeps and when](keeping-the-system-fair-to-low-incomes.md). Include people with no earnings, those unable to move and people unable to use a digital service. Fund a remedy before exposing them to an avoidable loss of essentials.
+3. **Does the change address the problem?** Count actual moves, work, investment and harm. Trace the next year's rents, control, passive returns and the position after a sale or inheritance. A falling bill can leave a durable advantage intact.
 
-1. **Revenue.** The new charges are raising, in cash, at least what the reduction removes.
-2. **Fairness.** Low-income households are no worse off across the whole package, as [keeping the system fair to low incomes](keeping-the-system-fair-to-low-incomes.md) describes.
-3. **Wealth.** Charges on land and money are in place before taxes on income and gains fall, so that removing those taxes does not let [wealth concentrate](../non-distortionary-taxes/preventing-wealth-from-concentrating-in-land-and-money.md) faster.
-
-If a test is not met, the next step waits. The direction does not change.
-
-## How fast
-
-The full shift could take from around a decade in a well-prepared region to several decades or more in a large nation, in stages announced well in advance. [A gradual transition](phasing-in-a-tax-shift-and-keeping-it-accountable.md) sets out the stages, and [a worked tax shift](a-worked-tax-shift.md) shows what the first one could look like.
+If all three tests are met, proceed with the [least costly workable transition](phasing-in-a-tax-shift-and-keeping-it-accountable.md). If a lasting gap remains, compare [broad consumption and progressive income taxes](when-the-preferred-taxes-fall-short.md) at the same net yield. Keep whichever remaining taxes do a job their replacement cannot yet do as well. A tax can have a strong case for removal even where a particular proposal to replace it fails.

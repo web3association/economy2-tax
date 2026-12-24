@@ -1,51 +1,59 @@
 ---
-description: >-
-  A holding charge on a Web3 network's coin that funds open protocols as
-  alternatives to centralised platforms.
+description: "When a Web3 network should charge for holding its coin, what the treasury should fund first and who can still control it."
 ---
 
 # Web3 network coin taxes
 
-A Web3 network is shared digital infrastructure: a ledger maintained by independent operators, on which people can hold assets, trade, communicate and run applications. A holding charge on the network's own coin can fund that infrastructure and the open services built on it, much as a land value tax funds a town. The Money documentation develops the design in [why apply demurrage to the network coin](https://money.economy2.org/web3-network-coins/why-apply-demurrage-to-the-network-coin).
+A Web3 network can let several providers use a shared record of balances and transfers. The users may pay in a national currency, the network's own coin or both. Find out what people need to hold and who can set the terms of access before choosing a charge.
 
 ## Who pays and who receives the proceeds?
 
-Coin holders fund the network treasury through a charge on balances. Transaction fees fall on users when they transact. Combining the two spreads costs between holders and active users. Receipts belong to the network treasury and should enter a national budget estimate only if an explicit arrangement transfers a share to government. Money sets out the [recommended collection and rate rules](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation).
+A subscription could pay every operator while letting passive owners accumulate the means of payment and dictate the terms on which others can obtain it. For a coin that serves as shared money, charge for holding it over time where this limits that advantage at reasonable cost. Protect emergency reserves and let holders challenge a bill. A predictable holding cost changes the incentive even when the budget balances.
+
+Now let the same users settle directly in a currency of their choice. If coin holders lose their power over payments, check whether they still control votes, entry or the only service that can move a balance. Change the rule conferring that power. End the charge if it no longer serves a sufficient purpose, making separate arrangements for any [maintenance still needed](../superintelligence-and-tax/holding-charge-revenue.md).
+
+If users only need a short reservation of computing capacity, compare charging for actual use, selling subscriptions and making providers post security against failure. The network may need no coin. A fee for using scarce capacity can also complement a holding charge where the coin has both roles. As with [a public register](../public-service-fees-and-responsible-use/preventing-excessive-use.md), a paying user can still occupy the whole queue. Give other users a turn. If usage fees cover half the cost of maintenance, allow for that income before drawing on the network treasury.
+
+## Which way of paying for the same work is cheapest?
+
+Suppose a network needs £120,000 a year to keep its record available. It has 10,000 users, six million transfers and an average of £12 million worth of coins. Assume constant prices and no collection costs at first.
+
+| Method | Price if use stays unchanged | What if users adjust? |
+| --- | --- | --- |
+| Subscription | £12 per user | Losing 2,000 users leaves £24,000 to find |
+| Transfer fee | 2p per transfer | Combining payments into four million transfers leaves £40,000 to find |
+| Annual holding charge | 1% of balances | A quarter fall in what the coins buy leaves £30,000 to find at the same supply |
+
+A person holding £20 and making ten transfers a year pays 20p under either variable charge. A business holding £100,000 and making 1,000 transfers pays £1,000 or £20. Ask whether the work is driven by access, the number of transfers or something else. A subscription may suit members with similar needs. Fee waivers can preserve light use. Price congestion separately where it arises. A holding charge needs its own case about passive ownership even if it balances the budget.
+
+If the network can process ordinary currency directly, include the cost of that service and the new reliance on its provider. If users can leave only by losing their trading history, they may have little real choice over any charge. Publish who receives the fees, whether a new operator can compete and [how the rule can be challenged or suspended](../superintelligence-and-tax/automatic-rate-changes.md).
 
 ## What determines the burden?
 
-At the same charge rate, two users holding the same balance for the same time contribute the same number of coins, even if one makes many more transactions. A reduced rate for qualifying uses shifts some of the funding burden towards holders who need liquid balances. Compare both the holding charge and any transaction fees when assessing who pays.
+Take an owner with 40% of a fixed supply. If the network collects 1% from every holder and spends the proceeds with others, the owner retains 39.6% of the total after a year. Returning 40% of receipts to that owner restores the full 40%. Proportionately cancelling every holder's coins also leaves the owner with 40% and funds no work.
 
-The condition is also the same: people must keep using the network. A rival can copy open-source code, so the sustainable rate is limited by the value the network delivers. Deep liquidity, useful applications and reduced charges for productive positions keep demand steady, as the Money documentation explains in [stable demand, incentives and network effects](https://money.economy2.org/web3-network-coins/stable-demand-incentives-and-network-effects).
+An operator may earn the money back by doing useful work. Separate its costs, risks and pay from what someone else can earn by delegating coins and renewing the position. Compare rewards, fees, losses, discounts and purchasing power. Remove a concession that sustains a continuing low-risk gain without a corresponding service. Limit a supplier's ability to veto rivals separately from deciding how much to pay it.
+
+## Which balance is charged?
+
+A custodian holds 1,000 coins for customers who can withdraw them on demand. A 1% annual charge costs ten coins if the balance stays constant. Collecting ten from the custodian and another ten on the identical customer claims doubles the intended amount. Reconcile the total with customer statements. If the custodian instead lends out the coins, identify the new holder, what backs the withdrawal promise and who bears a loss. A label such as staking cannot answer these questions.
+
+If each of the 1,000 units is simply a claim on £1 held exclusively for its redemption, apply the [national charge once](holding-charges-on-money.md#can-banks-collect-once-under-existing-arrangements). The network can still charge for the service of moving those pounds. If users also need a separate coin that can be sold without surrendering their pounds, test that coin independently. Shared infrastructure gives neither treasury a claim to the other's receipts.
 
 ## What it funds
 
-* **Node operation**, so transaction fees can stay low.
-* **Protocol maintenance, security reviews and research.**
-* **Open-source protocols and tools** that anyone can build on.
-* **Global public goods**, as the network grows. At a 1 per cent annual charge, a network coin with a total value of £10 billion would raise about £100 million a year, and one worth £1 trillion about £10 billion.
+Cover operation and maintenance first, including independent operators, security reviews and continuity through interruptions. Fund improvements to the network and its ecosystem, including open tools, training and shared protocols. Commit any surplus to wider public goods only after those needs are covered.
+
+At an illustrative 1% on eligible balances worth £10 billion throughout the year, receipts at the quoted price are worth £100 million. Paying suppliers can move the price. Count [how much maintenance the treasury can buy](../superintelligence-and-tax/holding-charge-revenue.md). A rise in the rate could leave it able to buy less. Use the lowest rate that addresses the advantage of holding the coin. If a dominant supplier keeps receiving the proceeds and can still exclude rivals, open the work to competing suppliers before asking every user to pay more.
 
 ## Open protocols instead of centralised platforms
 
-Today most social networking, online marketplaces, search and messaging are provided by a few companies, such as Facebook, Amazon and Google. They are funded by advertising, data collection and fees on sellers. Their value comes largely from network effects: people use them because others do, much as a location is valuable because of the community around it. The companies collect that value as a kind of digital rent, and users have little control over their data, their identity or the rules.
+A marketplace can fund a shared catalogue and portable seller records, letting competing applications serve the same traders. Compare the fees sellers pay, the time needed to transfer a shop and whether an excluded seller can appeal. If every application depends on the same operator to approve listings, common software alone does little to reduce its power.
 
-A network coin tax offers another way to fund the same services:
+An open protocol can attract users while leaving them little reason to keep the coin between purchases. Compare fees with the cost of holding a balance. Use [independent review of treasury spending](https://docs.web3treasuries.org) to check whether paying for a service improves entry or mostly rewards existing owners.
 
-1. The network treasury funds open protocols for social networking, marketplaces, identity and messaging, built on the network.
-2. Anyone can build applications on those protocols. Users keep control of their identity and data, so they can move between applications without losing their connections.
-3. Marketplaces charge little more than the cost of running the protocol, so sellers keep more and buyers pay less.
-4. Use of the services raises demand for the coin, which funds further development.
+## Who can spend the receipts?
 
-The value created by everyone's participation then funds shared infrastructure, instead of the profits of a single company, and people gain sovereignty over their digital lives.
+The network's rules govern its treasury. A national currency using the same infrastructure has its own balance and budget. Apply one charge to a currency balance and its equivalent payment claim. A provider paying for computing capacity with a different coin incurs a separate service cost. A national budget can count only a transfer it has actually secured. Agree [who may set rates](../superintelligence-and-tax/automatic-rate-changes.md) in each system.
 
-National tax policy can speed up this change. Keeping corporation tax on large international and platform companies, and taxing platform revenue where users are, until open networks have replaced the rent-seeking platforms narrows the advantage those platforms hold. See [taxes on company profits](../the-main-types-of-tax/taxes-on-company-profits.md).
-
-## A globally beneficial tax
-
-The network crosses borders. Anyone with an internet connection can use it, pays the charge only on what they hold, and benefits from what it funds. Nations can run their own money on the same network as tokens with their own policies, and local communities can build their own services on it. The network coin tax therefore sits at the global level, alongside the other core taxes at local, regional and national levels, as [the five core taxes](../introduction/the-five-core-taxes.md) describes.
-
-## Risks to manage
-
-* **Treasury capture.** A large recurring treasury attracts attempts to capture its spending. Funding should be released against milestones and paid directly to contributors, as the Treasuries documentation discusses in [funding responsibilities](https://docs.web3treasuries.org).
-* **Competition from copies.** The charge must stay below the value the network delivers.
-* **Untested at scale.** No large network has yet run this model for long, so it should start at a low rate and rise only with evidence.
+If two successor networks each carry forward the same treasury, establish which members can instruct it, which old liabilities each accepts and what contractors will take in payment. Two votes to offer the same reserve cannot double what the country receives. Where ownership is disputed, stop accruing new charges on the affected coins and [fund continuity and withdrawals separately](../superintelligence-and-tax/holding-charge-revenue.md).

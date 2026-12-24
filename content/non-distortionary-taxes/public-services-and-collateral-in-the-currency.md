@@ -1,73 +1,49 @@
 ---
-description: >-
-  Linking public services, visits and contracts to productive deposits in the
-  currency keeps people using it and gives the deposits a second role as
-  security.
+description: "When security for a specific obligation helps and why a general minimum deposit can raise little revenue while denying access."
 ---
 
 # Public services and collateral in the currency
 
-A government considering a minimum currency deposit for access to public services faces two decisions: which services the requirement covers and whether the charge collected on deposits justifies the cost to households. A refundable deposit remains the household's asset. Only the holding charge paid into the budget counts as recurring tax revenue.
+A government considering a minimum currency deposit for public services must decide what an applicant needs to provide and what happens if they cannot afford it. A refundable deposit remains the household's asset. Only the holding charge paid into the budget counts as recurring tax revenue.
 
-A visitor bond or a deposit securing a contract has a different purpose. Drawing on it to settle an established claim pays the party entitled to compensation. That payment should be accounted for separately from general tax receipts.
+A visitor bond or a deposit securing a contract protects against a specific loss. Drawing on it to settle an established claim pays the party entitled to compensation. That payment should be accounted for separately from general tax receipts.
 
-## The problem it solves
+## Would a minimum keep people using the currency?
 
-1. A holding charge makes idle balances costly.
-2. If an uncharged alternative is easy to hold, such as a fixed-supply token marketed as digital gold, people convert their income into it as soon as they are paid and keep almost nothing in the charged currency.
-3. The tax base shrinks to the few minutes where money is used between payments, and the currency loses the steady demand it needs to keep its value.
+People might exchange their pay immediately for a different currency. A minimum deposit for access to public services would give residents a reason to keep a balance. If enough people participated, businesses might accept the currency more readily. A predictable source of demand could also make the public budget easier to plan.
 
-Money explains [how collateral is held, valued and released](https://money.economy2.org/web3-tokens/collateral-liquidity-and-public-services-deposits), including the risk that a position cannot be withdrawn when needed.
+Yet someone could hold exactly the minimum and do every other transaction elsewhere. An owner with ample savings can comply easily while someone without them may lose access. A future dividend cannot pay today's deposit. Keep ordinary public services available without a compulsory balance. Compare reliable payments, acceptance for recurring bills and the cost of alternative currencies before attributing demand to a deposit.
 
-## The proposal
+## Do taxes already support the currency?
 
-Under the proposal, an adult registering for the full range of services would hold a minimum amount in an approved lending or liquidity position. The government would specify the qualifying amount, the services covered and how residents demonstrate eligibility.
+Yes, to a degree. A tax payable only in the national currency gives everyone with a bill a reason to obtain some, and gives businesses a reason to accept it. Nobody has to lock money away before they can use a service. If £100 billion of taxes is collected evenly each month, people need about £8.3 billion for each payment.
 
-A participant could withdraw the deposit on leaving the scheme, subject to any outstanding claim. The policy would need to say who bears a loss and how access continues if a qualifying provider delays withdrawal or fails.
+That demand can be brief. Someone paid in another currency can buy what they owe on the day it is due. If payers instead hold each month's money for half a month, their balances average about £4.2 billion. Taxes therefore support everyday use of the currency more surely than they support large savings in it.
+
+Prefer this to a general deposit. Ask what a deposit would add beyond it before excluding anyone who cannot pay one.
 
 ## Revenue and household costs
 
-For example, 10,000 participants each holding £500 at a reduced annual charge of 2 per cent would generate about £100,000 a year before relief and administration. The £5 million deposited would still belong to participants. If households would otherwise have held some of that money at a higher rate, count only the change in receipts when assessing the proposal.
+Suppose 10,000 residents place £500 each at a reduced 2% annual charge. The £5 million remains theirs. At constant balances £100,000 a year reaches the budget before costs. If the same money would otherwise have paid 5%, receipts fall by £150,000. To recover that loss at 5% the rule must preserve another £3 million of ordinary liable balances, or an equivalent amount of purchasing power, after allowing for people who switch. Count only what would have left without the rule. Compare the [larger example](../designing-a-better-tax-mix/a-worked-tax-shift.md).
 
-## A second role: security deposits
-
-A deposit held in a known place and a known currency can also guarantee good conduct. If its holder causes damage, breaks a contract or commits an offence, the deposit pays for what follows. People already accept security of this kind: tenants pay deposits against damage, courts grant bail against a sum of money, and contractors post performance bonds. A deposit in the currency does the same job while staying productive, because it remains lent or provided as liquidity until it is needed.
+A household borrowing £500 at 8% to qualify pays £40 a year in interest and £10 for holding the deposit. A household with the cash pays £10 and loses access to £500. An investment return might offset some of that cost. Ask who covers a loss or a delay when residents need the money back. Count a charge on [each qualifying balance once](../superintelligence-and-tax/holding-charge-revenue.md).
 
 ## Visitors and non-residents
 
-Tourists, business visitors and other non-residents use roads, policing, courts and emergency care, but do not hold the residents' deposit. They can be required to hold a security deposit in the currency for the length of their stay, and may also pay a visitor fee for the services they use. The fee is a charge and is kept. The deposit is security and is returned.
+Use a [fee for an identifiable service](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) where charging for use is fair. A refundable bond answers a different question. Is there a material risk of a claim that would be hard to recover once a visitor leaves? Compare insurance, a guarantee and ordinary recovery. Requiring every visitor to provide funds would exclude some while tying up money unrelated to their likely obligations.
 
-1. **On arrival**, the visitor places the required amount in a recognised lending or liquidity position in the currency.
-2. **During the stay**, it earns a return like any other deposit and pays the reduced charge.
-3. **On departure**, it is returned with its earnings, provided nothing is owed.
-4. **If the visitor commits an offence or causes damage**, the deposit pays compensation to those harmed, the legal costs of prosecuting them and, where a court orders it, the cost of removing them from the area or the country.
-
-A visitor who knows that misconduct will cost them money already held has a strong reason to avoid it, and the cost of enforcing the law against a visitor falls on the visitor rather than on residents. In 2025 the United States began a [pilot](https://www.jurist.org/news/2025/08/us-launches-pilot-program-requiring-bond-payment-for-business-and-tourist-visa-applicants/) requiring some visitor-visa applicants to post a refundable bond of up to $15,000, returned when they leave on time. A deposit in the currency works the same way, but the money is put to use rather than left idle.
+Suppose an equipment office collects £5 for administration and holds £50 against damage. With the item returned intact it owes £50 back. Only £5 is service income before costs. If it keeps £20 for a documented repair, account for that cost and return £30 promptly. Never budget the whole £55 as income.
 
 ## Collateral in contracts
 
-A private contract may also require security. The fiscal question is whether a pledged balance qualifies for a reduced rate and who receives any charge. Compensation paid to the other party should be recorded separately. Money covers [contract collateral and liquidity risks](https://money.economy2.org/web3-tokens/collateral-liquidity-and-public-services-deposits).
+A borrower taking an expensive item of public equipment may reasonably give security for its return. Limit the amount and duration to a credible loss. Where a guarantee protects the next user just as well, accept it. Require evidence, a right to challenge a deduction and prompt release of the rest. Keep access to essentials independent of a dispute.
 
 ## Which money qualifies
 
-Each nation decides which forms of money count as collateral in public-services deposits, visitor deposits and contracts made under its law: its own currency, and the coins of the Web3 networks it recognises.
+Match the currency, availability and value to the obligation. A £500 investment that can be sold for only £400 when needed leaves £100 uncovered. A lender cannot promise immediate access to funds already committed elsewhere without separate backing. Publish who bears a shortfall and allow proof of cover without disclosure of unrelated spending.
 
-This protects the qualifying money from being easily replaced. Every deposit and secured contract creates demand that an uncharged alternative cannot meet. People cannot avoid the money tax or the network coin tax simply by holding something else, because the security that public services, visits and contracts require must be held in the qualifying forms. The more of a nation's economic life that runs on secured contracts, the steadier the demand for its currency and the coins it recognises.
+Require security only where a specific risk warrants it and less restrictive options fall short. Review unrecovered losses, valid applications abandoned, costs to people with few savings and time to obtain a refund. The [Money documentation](https://money.economy2.org) examines the wider effect on currency demand.
 
-## Designing it fairly
+## Who covers the cost during a dispute?
 
-* **Nobody is excluded for lack of money.** The deposit can be built up from the citizen's dividend paid in their region, so every resident can meet it without saving from wages. See [keeping the system fair to low incomes](../designing-a-better-tax-mix/keeping-the-system-fair-to-low-incomes.md).
-* **Urgent care never depends on it.** Emergency treatment and the protection of vulnerable people remain available to everyone. The deposit governs registration for the full range of services, not treatment at the point of need.
-* **The minimum is modest and fixed in real terms**, so it stays affordable and does not tie up more of the currency than needed.
-* **Limit qualifying positions and publish who bears losses.** Audits and exposure limits can reduce risk, but a household should know whether it must replenish the deposit after a provider fails.
-* **Hardship withdrawals are allowed**, with time to rebuild the deposit afterwards. This could be implemented as a low or no interest loan in times of need instead of actually withdrawing the collateral.
-* **Only a court or an agreed process can take a security deposit.** A deposit is drawn on only after a court decision, or the dispute process a contract sets out, never at an official's discretion.
-* **Visitor deposits are proportionate and published**, so they do not deter ordinary tourism and business, and they are returned promptly on departure.
-
-## Access for households without savings
-
-A uniform minimum can cost a low-income household more in practice because it ties up a larger share of its available cash. Before introducing it, set out how a resident with no savings registers, what happens while a dividend builds up the balance, and how a resident challenges a suspension. Include the cost of those protections in the budget.
-
-## Questions to settle
-
-The link has not been tried at scale. The main design questions are the size of the minimum, how to limit the risk of the protocols that hold deposits, the size of visitor deposits and fees, which contracts should require collateral, and how people can prove they hold a deposit without revealing all their finances. The [worked tax shift](../designing-a-better-tax-mix/a-worked-tax-shift.md) shows the effect on revenue, and [preventing wealth from concentrating in land and money](preventing-wealth-from-concentrating-in-land-and-money.md) explains why a money charge is worth securing.
+A £500 bond held for six months at an annual 2% costs about £5 at a constant balance. Say whether the depositor must top it up or the authority will return the full amount at its own expense. If only £20 of the £500 is disputed, release £480 on time. At the same annual rate a further six months costs £0.20 on the disputed amount. A depositor who uses the £480 to repay an 8% loan also saves £19.20 in interest over those months. If the authority delays a valid refund, make it cover the extra holding and borrowing costs it causes. Publish the release date and give the depositor access to [independent correction](../superintelligence-and-tax/correcting-assessments.md).

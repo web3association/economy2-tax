@@ -1,50 +1,67 @@
 ---
-description: >-
-  What the ACT, Sweden, Estonia, British Columbia and Pennsylvania show about
-  moving revenue onto better bases.
+description: "What changes to transfer duties, site charges, company taxes and carbon prices can tell another community."
 ---
 
 # Tax shifts in practice
 
-Several governments have moved revenue from damaging taxes towards land, rents or harms. Their experience shows that gradual shifts can work, and how they can stall.
+A government can increase recurring bills while cutting a duty on moving. To judge the shift, follow both bills, the services they pay for and the behaviour of households that stay as well as those that move. None of the examples below tests the whole [proposed mix](../designing-a-better-tax-mix/an-order-of-preference-for-tax-bases.md).
 
-## The ACT: from stamp duty to land-based rates
+## The Australian Capital Territory
 
-In 2012 the Australian Capital Territory began a [20-year programme](https://www.treasury.act.gov.au/__data/assets/pdf_file/0004/1370344/ACT-Tax-Reform-Program.pdf) to abolish stamp duty and insurance duty and replace them with general rates based on land value. Insurance duty has gone and stamp duty has been cut in stages, with first-home buyers largely exempted. The rates use unimproved land value within a wider system of charges, so they are not a pure land value tax, but the direction matches the proposed shift.
+The [ACT Revenue Office](https://www.revenue.act.gov.au/about-the-act-revenue-office/tax-reform) describes a 20-year programme begun in 2012, with lower conveyance duty and a greater role for general rates. Insurance duty ended on 1 July 2016. The [programme design](https://www.treasury.act.gov.au/__data/assets/pdf_file/0004/1370344/ACT-Tax-Reform-Program.pdf) distinguishes the duties and the recurring charge.
 
-Progress has been slower than planned, and [critics argue](https://www.canberratimes.com.au/story/9303822/act-stamp-duty-phase-not-on-track-to-meet-timetable-review-says/) that rates have not risen enough to match the cuts in duty. It remains the only Australian government to have made a sustained shift from stamp duty to a broad property tax. The Land documentation covers [the ACT and New South Wales](https://land.economy2.org/real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition) in more detail.
+Did buyers need less money? The [2020 evaluation, page 38](https://www.treasury.act.gov.au/__data/assets/pdf_file/0006/1618413/natsem-ttpi-final-report-and-appendices.pdf#page=38) put the average duty saving at about 1.5% of the house price. It judged a fall in the combined cost of price and duty unlikely. But estimates of price changes varied enough with the comparison areas and methods that a fall remained possible.
 
-**Lesson:** a long, scheduled transition works, but needs a public measure of progress to stay on track.
+Consider an illustrative A$500,000 house. Saving A$7,500 of duty while paying A$10,000 more for the house raises the combined cost by A$2,500. If the lender finances 90% of the higher price but none of the duty, cash needed at purchase falls by A$6,500. The buyer borrows A$9,000 more. Easier entry can coexist with a higher cost, even before interest and recurring rates.
 
-## Sweden: broad reform and a carbon tax
+The [2026–27 ACT Budget Outlook](https://www.treasury.act.gov.au/__data/assets/pdf_file/0003/3080667/2026-27-Budget-Outlook.pdf#page=176) forecasts residential conveyance duty at 9.1% of the territory's own tax revenue, against an average 17% before reform. The share can decline as other receipts grow. This forecast cannot tell us how many households moved because of the change.
 
-Sweden's 1990–91 tax reform cut marginal income tax rates sharply, taxed capital income at a flat 30 per cent, broadened the bases of VAT and company tax, and introduced a carbon tax. The carbon tax has since risen from about SEK 250 to about SEK 1,500 per tonne.
+A recent buyer can pay much of the old duty and then face higher annual rates. A long-standing owner may face the higher bill without moving at all. Compare cumulative payments for each group, concessions, prices and service funding. An announced end date is no measure of how much duty has actually been replaced.
 
-**Lesson:** lower rates on income, combined with a rising corrective tax, can be sustained across governments.
+## Denmark and Pennsylvania
 
-## Estonia: land and distributed profits
+[A Danish study](https://dors.dk/oevrige-publikationer/faglige-indlaeg/land-tax-changes-and-full-capitalisation) used local tax changes associated with the 2007 reform. Under plausible assumptions about discount rates the estimates were consistent with buyers reducing their bids by the full present value of future land tax changes. This matters for existing owners. It tells us much less about the number of new homes.
 
-Estonia taxes land value, not buildings, and since 2000 has taxed company profits only when they are distributed. Reinvested profits pay nothing.
+[Nielsson, Wroblewski and Yding](https://ckwroblewski.github.io/research/LVT_draft.pdf) studied the same Danish reform. Their main estimates for residential prices were close to zero and precise enough to reject full capitalisation at the discount rates they considered. They also found little change in development or mobility. Under those conditions a buyer can pay almost the old price as well as the higher bill. Any burden on tenants depends on the rental market and the rules governing rents.
 
-**Lesson:** a country can remove much of the damage of corporation tax and build its property tax on land alone.
+Why disagree? Areas with more holiday homes tended to receive larger tax cuts. A change in demand for those homes could then look like a response to tax. The later authors exclude holiday homes and account for their local share. In [Appendix C](https://ckwroblewski.github.io/research/LVT_draft.pdf#page=61) they get much closer to the earlier estimates when they change both choices. Neither comparison determines what would happen under a much larger national shift. Local price trends, comparable sales, changes in services and the dates buyers learnt about the reform all matter.
 
-## British Columbia: a carbon tax that ended
+[Cost the same cut both ways](../designing-a-better-tax-mix/after-the-first-revaluation.md). A large price fall puts recent borrowers and receipts based on selling prices at risk. Little price movement leaves new buyers with more of the cost. Both cases warrant an appeal against bad valuations and a plan for owners with little cash.
 
-British Columbia introduced a carbon tax in 2008, returned the revenue through tax cuts and rebates, and raised the rate to C$80 a tonne. It [removed the consumer charge](https://www.cbc.ca/news/canada/british-columbia/bc-consumer-carbon-tax-1.7493181) in April 2025, after the federal requirement for one was dropped.
+[Pennsylvania's split rates](https://www.lincolninst.edu/publications/articles/property-tax-reform-smart-growth/) put heavier charges on land than on buildings. Evidence about construction in Pittsburgh is suggestive. Other investment and local conditions changed too. Check planning consent, credit and demand before attributing a building boom to tax rates.
 
-**Lesson:** returning revenue through general tax cuts made the benefit hard to see, while the charge was visible at every fill-up. Visible rebates and clear reporting matter.
+## Why did Pittsburgh give up its split rate?
 
-## Pennsylvania: taxing land more than buildings
+Pittsburgh taxed land more heavily than buildings for almost ninety years and stopped in 2001. [Mark Alan Hughes's account](https://www.lincolninst.edu/app/uploads/2024/04/1275_hughes_final.pdf#page=15) traces the decision to a revaluation. A court had ordered new values for every property in the county after years of frozen assessments. In the autumn of 2000 owners were told one combined value for their land and buildings. In January 2001 they saw the two values separately, along with the tax due.
 
-Several Pennsylvania cities have taxed land at higher rates than buildings, Pittsburgh for most of the twentieth century. The Land documentation examines [their record and the reversals](https://land.economy2.org/real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development).
+Assessed land values in the city had risen 81% and building values 43%. The city had set its rates expecting land to be about a fifth of the total, and taxed it at almost six times the rate of buildings. One owner's combined value rose 28%, from $123,000 to $158,000. The land within it went from $8,200 to $68,000 and the city tax bill doubled. After less than four weeks of public debate the split rate was gone. A later calculation found that 54% of homeowners paid more under the single rate that replaced it.
 
-## The UK soft drinks levy
+The design of the tax had not changed. The valuations had, all at once and without a clear explanation. A town that taxes sites can learn from that.
 
-A small, well-designed corrective tax that changed products more than prices. See [sugar and sugary drinks](../corrective-and-natural-resource-taxes/sugar-and-sugary-drinks.md).
+* **Revalue often** so that no single notice has to correct decades of drift.
+* **Show the land value, building value and bill together** in the first notice.
+* **Set the rate after the total is known,** so that a rise in values does not become an unannounced rise in tax.
+* **Limit how fast one bill can rise** and say when that protection ends.
+* **Explain why two homes with the same total value can owe different amounts.** That comparison drove the public argument.
 
-## Common lessons
+## Estonia
 
-1. Announce a schedule and keep to it.
-2. Make the benefits as visible as the charges.
-3. Report results publicly.
-4. Design the tax around the base, not around exemptions.
+The Estonian authority explains its [land tax](https://www.emta.ee/en/private-client/taxes-and-payment/other-taxes/land-tax) and [company income tax](https://www.emta.ee/en/business-client/taxes-and-payment/income-and-social-taxes/income-tax-and-basic-exemption) separately. A company can generally retain profit without paying the distribution tax at that point. Distributions, fringe benefits and certain other expenses can trigger liability.
+
+Postponing the bill can help a growing firm finance a machine. It can also favour keeping funds in an established company when a new entrant could make better use of them. Compare what happens on withdrawal and reinvestment elsewhere with [deducting the cost of new investment](../the-main-types-of-tax/taxes-on-company-profits.md).
+
+## The UK and sales to employee trusts
+
+[HM Revenue and Customs](https://www.gov.uk/government/publications/capital-gains-tax-employee-ownership-trusts/capital-gains-tax-employee-ownership-trusts-relief-reduction) reported that relief for qualifying sales had cost considerably more than originally expected. For qualifying sales from 26 November 2025, [section 35 of the Finance Act 2026](https://www.legislation.gov.uk/ukpga/2026/11/section/35) makes half the gain chargeable to the seller and carries the other half forward by reducing the trustees' acquisition cost. The published costing projected an extra £185 million for 2026 to 2027 and £775 million the following year.
+
+These are forecasts of receipts. To judge the loss of worthwhile transfers, compare sales that went ahead under each set of terms, bids refused, changes in timing, the price paid by employees and who eventually controlled the business. The [workshop example](../tax-and-ownership/a-workshop-changes-hands.md) shows why the amount of relief and the change in receipts can differ.
+
+## Sweden and British Columbia
+
+[Sweden introduced a carbon tax in 1991](https://www.government.se/government-policy/taxes-and-tariffs/swedens-carbon-tax/). Coverage interacts with emissions trading. [British Columbia ended its consumer carbon tax in April 2025](https://news.gov.bc.ca/releases/2025FIN0014-000280). These histories establish that a price can last across budgets and that a government can remove one.
+
+To judge the causes, compare energy prices, transport alternatives, industrial measures and what happened to the proceeds. A repeal alone cannot identify which rebate, if any, would have preserved support. Check [what keeps working when receipts stop](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md).
+
+## What can be transferred?
+
+Copy a mechanism only where it addresses the same choice. Publish annual figures for rates and bases, revenue after protection, actual tax cuts and service outcomes against a realistic alternative. A successful shift away from a duty in one territory cannot establish how much national money people would keep under [demurrage](../non-distortionary-taxes/holding-charges-on-money.md).

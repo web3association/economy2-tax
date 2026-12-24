@@ -1,45 +1,35 @@
 ---
-description: >-
-  Why taxes on land, money and network coins discourage nothing useful, and the
-  one condition that applies to money.
+description: "Why a fixed quantity can coexist with changing revenue and why a useful change in behaviour may justify a charge."
 ---
 
 # What makes a tax non-distortionary
 
-A tax distorts when it discourages something valuable, such as work, saving, building or exchange. A tax that discourages nothing valuable raises revenue without the hidden cost described in the previous section. Taxes on land, on national money and on Web3 network coins meet that test.
+A town can charge the same sum for a plot whether its owner builds or waits. Adding a room then brings no extra site bill. A bank account charged on its daily balance works differently. Keeping money ready for a repair costs more than spending it today. Each pound still belongs to someone. That fact alone tells us little about the repair.
 
-## What land and money have in common
+## Which decision changes?
 
-1. **Neither base can shrink.** The supply of land is fixed, and every unit of money in circulation is always held by someone. Selling land or spending money passes the charge to the next holder rather than removing the base.
-2. **Both charges fall on holding, not on producing.** Nobody has to work less, invest less or trade less to reduce the total collected.
-3. **The only thing discouraged is idle holding.** A site left empty and a balance left idle both block activity that others could undertake. Discouraging idleness is not a loss.
+An extension brings £1,100 a year after the builder has allowed for maintenance and finance. Both the empty site and the extended property attract the same £900 site bill. The extension still adds £1,100. If a building tax adds £1,200 a year only on completion, the extension now loses £100. Someone unable to pay the first £900 may still have to sell before they can build.
 
-## How each reaches that result
+A tax is non-distortionary in respect of a choice when it leaves the relative rewards of the options unchanged. A tax that alters behaviour can be worthwhile if the change addresses a real problem. Compare alternatives raising the same net revenue and paying for the same services.
 
-**Land.** The bill depends on the value of the location, not on what the owner does with it. Building, improving or leaving the site empty makes no difference to the charge, so no decision about its use changes. The [land value taxation](land-value-taxation.md) page explains what follows.
+| Charge | What can stay fixed | What can change |
+| --- | --- | --- |
+| [Site value](land-value-taxation.md) | The area and the bill on a site before and after a private improvement | The purchase price, the owner's ability to stay and the assessed rent |
+| [National money](holding-charges-on-money.md) | The outstanding stock during a transfer | The time each party can afford to wait, demand for the currency and the share charged at each rate |
+| [Network coins](web3-network-coin-taxes.md) | The number issued under a fixed supply rule | What a coin buys, who holds it and which services users choose |
 
-**Money.** The charge falls on balances held over time. Holders can reduce what they personally pay by spending, lending or investing sooner, but the money then passes to someone else and the total stock subject to the charge is unchanged. The [holding charges on money](holding-charges-on-money.md) page explains what follows.
+An accurate charge on the underlying location comes closest to leaving the decision to improve it alone. Suppose the assessor mistakes £1,500 of the room's annual rental value for a better location. Collecting half that amount raises the bill by £750 and leaves £350 of the £1,100 gain. Collecting three quarters raises it by £1,125 and turns the same project into a £25 loss. A higher share makes the boundary between site and improvement more consequential. A charge for holding money deliberately changes the cost of waiting, even if everyone continues using the currency.
 
-**Network coins.** The same holds for a Web3 network's own coin. Its supply is set by the protocol, every coin is always held by someone, and the charge discourages only idle holding. See [Web3 network coin taxes](web3-network-coin-taxes.md).
+## What would make that change worthwhile?
 
-## The one difference: a condition on money
+A worker may have to accept a poor offer before rent falls due while the buyer can wait and earn a return. Charging for holding money can reduce that advantage. It can also eat into the worker's reserve. Compare the terms people can refuse, the cost of keeping a reserve and [who still earns a lasting return at little risk](preventing-wealth-from-concentrating-in-land-and-money.md).
 
-Land has no substitute. No other site can stand in for a particular location, so a land value tax is non-distortionary without conditions.
+A general requirement to [hold money for access to services](public-services-and-collateral-in-the-currency.md) could increase demand while excluding people with few savings. It cannot establish that the charge leaves useful choices unaffected. An equal bill per adult could also be hard to avoid while bearing most heavily on people with the least income.
 
-Money and network coins have substitutes: other currencies, other networks and assets that can be held instead. A holding charge stays non-distortionary only as long as people keep using the charged money. If an uncharged alternative is easy to switch to, the charge distorts which money people choose, and the base begins to leak away.
+## Can a fee that just covers costs still deter useful activity?
 
-For national money, linking full access to public services to a productive deposit in the currency secures that condition, as [public services and collateral in the currency](public-services-and-collateral-in-the-currency.md) explains. For network coins, the network's usefulness and reduced charges for productive positions do the same job.
+A register with £1 million of fixed costs and 100,000 users can recover those costs with £10 each. Suppose one more user would gain £6 from joining and cost the register £1. The £10 charge excludes someone whose participation would have been worth £5 after the extra work. Where that happens often, compare [funding the fixed costs together](../public-service-fees-and-responsible-use/when-to-charge-for-a-public-service.md) with the cost of raising those taxes and the value of deterring needless requests.
 
-## Needed, not just tolerable
+## Why charge for harm and extraction?
 
-Land and money are also the assets in which wealth concentrates, because they can be accumulated without limit and held at little cost. Charging them is therefore not only less harmful than taxing work: it is what keeps a system without income and capital taxes fair. See [preventing wealth from concentrating in land and money](preventing-wealth-from-concentrating-in-land-and-money.md).
-
-## The other two core taxes are meant to distort
-
-Not every core tax aims to leave behaviour unchanged. [Natural resource taxes](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) and [corrective taxes](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md) are desirable distortions: they reduce the use of finite resources and harmful products, which society wants less of. They are judged by a different test: not whether they change behaviour, but whether the change is worth having.
-
-## Efficiency is not the only test
-
-A poll tax, which charges every adult the same amount, also discourages nothing: there is no way to reduce the bill by changing behaviour. It fails on fairness instead, because it ignores ability to pay. The UK's community charge of 1990 was abandoned within three years after widespread protest.
-
-Land and money charges pass both tests. They fall on holdings of valuable assets, which are concentrated among people with more wealth, rather than on every person equally.
+For [harm](../corrective-and-natural-resource-taxes/when-prices-leave-out-costs.md) and the depletion of scarce resources, reducing use can itself be a benefit. Compare avoided damage with lost benefits, collection costs and alternatives such as a direct limit. Lower receipts can accompany a better outcome.

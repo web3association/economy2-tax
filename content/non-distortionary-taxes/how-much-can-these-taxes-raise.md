@@ -1,37 +1,49 @@
 ---
-description: >-
-  The scale of land, money, resource and corrective revenue, and what it means
-  for replacing other taxes.
+description: "How to convert asset values and tax rates into spendable annual amounts without counting the same income twice."
 ---
 
 # How much can these taxes raise?
 
-Land and other rent-bearing assets make up a large share of national wealth, so the potential revenue is substantial. How much can actually be collected depends on valuation, exemptions, transition and how other taxes change. That is why the transition moves in stages: each stage relies only on revenue that has actually arrived.
+A country that spends £100 billion a year needs a flow of receipts every year. The value of its land, its money supply and its mineral deposits are stocks. None tells us how much can be spent next April.
 
-## Land
+## What can enter the budget?
 
-In the UK, the Office for National Statistics' [national balance sheet](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) put land at more than 60 per cent of the country's £11.8 trillion net worth in 2021.
+* **Sites.** Start with annual rent for permitted, feasible uses, excluding improvements. Deduct amounts already received through public leases or existing site bills when estimating extra receipts. The [UK national balance sheet](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) measures wealth. Applying a new rate to an unchanged sale value misses [how prices adjust](land-value-taxation.md).
+* **National money.** A 5% annual charge on average eligible balances of £100 billion gives £5 billion before costs. A transfer at the same rate leaves the total unchanged. Redemption, relief and prices can change [what it buys](../superintelligence-and-tax/holding-charge-revenue.md). A compulsory deposit can even [lower the receipts](public-services-and-collateral-in-the-currency.md).
+* **Network money.** A 1% charge on average eligible coins worth £10 billion implies £100 million at the quoted price. The [network](web3-network-coin-taxes.md) has its own obligations. Count only a transfer it has agreed and can afford.
+* **Resources.** Use sustainable income from the [public share](../corrective-and-natural-resource-taxes/natural-resource-taxes.md) after restoration, losses and provision for depletion. Never add the value of a licence to site income and count the same rights at auction.
+* **Harm.** Allow for the [decline in the activity](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md) and costs that continue. A disappearing base can be a sign of success.
 
-In the US, the Land documentation's [revenue estimates](https://land.economy2.org/policy-design-and-transition/revenue-potential-and-the-single-tax-proposal) apply an illustrative annual rent of 4–5 per cent to estimates of land's sale value. The result is roughly 5–10 per cent of GDP, against total US tax revenue of about 26 per cent of GDP in 2020.
+## Could these cover everything?
 
-These are measures of scale, not forecasts. Sale value is not annual rent, a new tax lowers sale values, and exemptions and relief reduce what is collected.
+Take the £100 billion of existing services, administration and obligations in [the first tax shift](../designing-a-better-tax-mix/a-worked-tax-shift.md). Keep the new £1 billion household payment separate for the moment. The figures below are annual cash in £ billion after extra costs, including existing receipts from each named source. No national transfer from a network has been agreed.
 
-## Money
+| Annual source | Central case | Lower receipts |
+| --- | ---: | ---: |
+| Site charges and public ground rents | 32 | 27 |
+| National holding charge | 5 | 3 |
+| Sustainable resource income | 6 | 4 |
+| Duties on harm | 7 | 4 |
+| Network transfers | 0 | 0 |
+| Total | 50 | 38 |
+| Still required | 50 | 62 |
 
-The revenue from a holding charge is the rate multiplied by the balances subject to it. A 5 per cent charge on £100 billion of balances would raise about £5 billion a year before any switching to other money. How much switching occurs is the main unknown. A [public-services deposit](public-services-and-collateral-in-the-currency.md) reduces it by keeping every participant's minimum balance in the currency, which is why the [worked tax shift](../designing-a-better-tax-mix/a-worked-tax-shift.md) shows the money charge with and without one.
+The [full national budget](../designing-a-better-tax-mix/a-national-budget.md#what-could-the-five-sources-yield) shows how one country could reach these illustrative amounts. Initially it already collects £3 billion from sites, £4 billion from resources and £8 billion from harm. Moving from £15 billion to £50 billion adds £35 billion. Deduct any losses on other taxes, for example when a site bill reduces taxable profit, before promising cuts.
 
-## Network coins
+Conversely, a community needing £40 million a year with £43 million in reliable net public ground rents can cover its commitments from those leases alone. That leaves £3 million for other public goods or services. If instead only £40 million is reliable and the rest depends on one lease coming up for renewal, wait for the extra payment and use it for a one-off improvement. The community still has reasons to prevent harm and address any persistent advantage from holding money. Using either charge to raise as much as possible would put the budget ahead of the original purpose.
 
-A network coin tax raises in proportion to the value of the network. At a 1 per cent annual charge, a coin with a total value of £10 billion would raise about £100 million a year, and one worth £1 trillion about £10 billion. The revenue funds global networks rather than national budgets, so it adds to the other core taxes rather than replacing them. See [Web3 network coin taxes](web3-network-coin-taxes.md).
+## Where do public service fees enter?
 
-## Natural resources
+The table counts the five core sources alone. Suppose its £100 billion requirement includes £600 million for services that could collect £450 million in fees at an extra cost of £50 million. With use and quality unchanged, fees release £400 million of general funding. The central gap falls from £50 billion to £49.6 billion. The lower-receipts gap falls from £62 billion to £61.6 billion only if the fees hold up too.
 
-Revenue depends on the resources a country has. For Norway it is large; for most countries it is modest. It is also volatile, which is why resource-rich countries often save it in a fund.
+If the £100 billion already reflects those net receipts, there is nothing more to deduct. [A company register's accounts](../public-service-fees-and-responsible-use/what-can-service-fees-fund.md) show how volumes, collection costs and waivers change the calculation.
 
-## Corrective taxes
+The new £1 billion household payment raises the sums still needed to £50.6 billion and £62.6 billion respectively. Compare [which taxes cover them](../designing-a-better-tax-mix/a-national-budget.md#which-taxes-fill-the-gap) with the much smaller question of [how to find the next £1 billion](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md). Taxable incomes and spending can change as rates rise.
 
-Corrective taxes raise more when use of the taxed product is high and less as it falls. Their revenue therefore tracks the services they fund rather than providing a fixed foundation, as [setting the rate and using the revenue](../corrective-and-natural-resource-taxes/setting-the-rate-and-using-the-revenue.md) explains.
+## What decides the answer locally?
 
-## How far the replacement can go
+Reconcile assessments with cash received, timing, disputes and the services each authority pays for. Recalculate rents and earnings after the other taxes change. A rise in take-home pay can feed into rents where housing is scarce. Count that rent once, and check what the tenant retains. Publish the range and compare [ways to close a lasting gap](../designing-a-better-tax-mix/when-the-preferred-taxes-fall-short.md) before promising the next reduction.
 
-Henry George argued that a tax on land could replace all other taxes. Whether the core taxes together can replace every harmful tax depends on their size relative to public spending, which varies by country and over time. The goal does not wait for an answer. The most damaging taxes, such as [stamp duty](../the-main-types-of-tax/taxes-on-property-and-transactions.md) and corporation tax, can be replaced first, and each later stage goes as far as the revenue allows. Any remaining gap is met by the least damaging broad tax, not by taxes on income and profits.
+Where the same policy both increases the bill and lowers its assessed base, [recalculate the selling price](../designing-a-better-tax-mix/after-the-first-revaluation.md). A separate [test of the public share and the money receipts](../designing-a-better-tax-mix/a-national-budget.md#how-much-of-the-income-tax-cut-can-survive) leaves a gap even after the country retains its original income tax. A government should know which charge it would keep before giving it up.
+
+A [calculation for the United States in 2020](../designing-a-better-tax-mix/a-us-revenue-check.md) compares two estimates of land value with taxes actually collected. It shows how much hinges on the annual rent and the share that can reach the budget.
